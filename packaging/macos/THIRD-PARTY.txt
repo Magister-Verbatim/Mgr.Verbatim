@@ -1,0 +1,51 @@
+Magister Verbatim — składniki pakietu macOS Apple Silicon
+
+Kod własny aplikacji jest na licencji MIT. Instalator pobiera CPython
+od Astral, biblioteki z PyPI oraz narzędzia FFmpeg od Jellyfin.
+Elementy te oraz dołączony llama.cpp mają odrębne licencje. Teksty i noty są
+w Contents/Resources/resources/licenses w MagisterVerbatim.app oraz
+w katalogach *.dist-info wewnątrz aplikacji. PYTHON-VERSIONS.txt podaje
+przypięte wersje kół użytych przy budowie.
+
+Qt, PySide6 i Shiboken 6.9.3
+  Copyright The Qt Company i współtwórcy. Aplikacja używa bibliotek
+  Qt ładowanych dynamicznie na warunkach LGPLv3. Teksty LGPLv3 i GPLv3
+  są w katalogu Qt w zestawie licencji. Zachowujesz prawo do modyfikacji
+  i wymiany objętych bibliotek oraz do inżynierii odwrotnej potrzebnej
+  do debugowania tych zmian. Zmodyfikowaną aplikację można zbudować
+  z tych samych źródeł i zgodnych bibliotek według docs/MACOS.md.
+  Źródła Qt 6.9.3: https://download.qt.io/archive/qt/6.9/6.9.3/single/
+  Źródła PySide6 i Shiboken 6.9.3:
+  https://download.qt.io/official_releases/QtForPython/pyside6/PySide6-6.9.3-src/
+
+FFmpeg
+  Instalator pobiera ffmpeg i ffprobe 8.1.3-2 dla arm64 bezpośrednio
+  z wydania Jellyfin FFmpeg. Kompilacja jest objęta GPL i działa
+  jako osobne programy uruchamiane przez aplikację.
+  https://github.com/jellyfin/jellyfin-ffmpeg/releases/tag/v8.1.3-2
+  Odtwarzacz używa bibliotek FFmpeg 7.1.5 na LGPL-2.1-or-later.
+  Instalator pobiera je z oficjalnego koła PySide6 Addons 6.11.3
+  z PyPI. Qt Multimedia 6.9.3 pozostaje zgodne z Sonomą.
+  https://pypi.org/project/PySide6-Addons/6.11.3/
+  https://doc.qt.io/qt-6.11/qtmultimedia-attribution-ffmpeg.html
+  https://ffmpeg.org/releases/ffmpeg-7.1.5.tar.xz
+  https://ffmpeg.org/legal.html
+
+SoundFile i libsndfile
+  SoundFile 0.13.1 jest na BSD-3-Clause. Biblioteka libsndfile 1.2.2
+  jest na LGPL-2.1-or-later. Pełny tekst licencji i odnośniki są
+  w katalogu libsndfile w zestawie licencji.
+  https://github.com/bastibe/python-soundfile/tree/0.13.1
+  Kompilacja biblioteki:
+  https://github.com/bastibe/libsndfile-binaries/tree/a3e6f9769d0c7e91d2d036cf0fdbe5b4bbf18b87
+  https://github.com/libsndfile/libsndfile/tree/1.2.2
+
+CPython, llama.cpp i python-docx
+  Instalator kopiuje tekst licencji PSF ze zweryfikowanego archiwum
+  środowiska uruchomieniowego i oznacza go wersją pobranego Pythona.
+  Skrypt budowy zachowuje licencję MIT i przypięte źródło llama.cpp b11815. python-docx 1.2.0
+  jest na licencji MIT, której tekst towarzyszy metadanym biblioteki.
+
+Modele
+  Wagi modeli użytkowych pobiera osobno kreator „Modele…”.
+  Licencje i atrybucje zapisano w katalogu models zestawu licencji.

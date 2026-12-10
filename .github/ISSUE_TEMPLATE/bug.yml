@@ -1,0 +1,45 @@
+name: Błąd / Bug report
+description: Opisz problem na danych syntetycznych. Polish and English accepted.
+body:
+  - type: markdown
+    attributes:
+      value: "Użyj danych syntetycznych. Luki bezpieczeństwa i sprawy poufne zgłaszaj e-mailem na mgr.verbatim@pm.me. Email security vulnerabilities and other confidential matters to mgr.verbatim@pm.me."
+  - type: input
+    id: version
+    attributes:
+      label: Wersja / Version
+      description: Wersja aplikacji i instalatora, np. 0.7.2 lub 0.7.2+setup.20261210.1.
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: System i modele / Environment
+      description: Wersja Windows lub macOS, procesor, pamięć, wybrane modele i profil. Przy CUDA podaj też GPU, VRAM i wersję sterownika. Pomiń nazwę konta i ścieżki prywatne.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Kroki odtworzenia / Steps to reproduce
+      description: Krótki przykład syntetyczny i etap, na którym występuje problem.
+    validations:
+      required: true
+  - type: textarea
+    id: behavior
+    attributes:
+      label: Oczekiwane i rzeczywiste zachowanie / Expected and actual behavior
+    validations:
+      required: true
+  - type: textarea
+    id: diagnostics
+    attributes:
+      label: Oczyszczony fragment diagnostyki / Redacted diagnostics
+      description: Opcjonalnie krótki fragment. Sprawdź także ścieżki, identyfikatory i załączniki.
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Prywatność / Privacy
+      options:
+        - label: Zgłoszenie i załączniki nie zawierają rzeczywistych wywiadów, danych osobowych ani sekretów.
+          required: true

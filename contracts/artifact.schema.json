@@ -1,0 +1,384 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "artifact_type",
+    "artifact_id",
+    "recording_id",
+    "run_id",
+    "created_at",
+    "inputs",
+    "data"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0"
+    },
+    "artifact_type": {
+      "enum": [
+        "recording",
+        "asr",
+        "diarization",
+        "transcript_asr",
+        "clean",
+        "changes",
+        "manifest",
+        "queue"
+      ]
+    },
+    "artifact_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "recording_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "run_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "created_at": {
+      "type": "string",
+      "minLength": 10
+    },
+    "inputs": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "sha256",
+          "artifact_id"
+        ],
+        "properties": {
+          "sha256": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          },
+          "artifact_id": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "data": {
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "artifact_type": {
+            "const": "recording"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "data": {
+            "type": "object",
+            "required": [
+              "source_sha256",
+              "duration",
+              "channels",
+              "working_audio"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "artifact_type": {
+            "const": "asr"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "data": {
+            "type": "object",
+            "required": [
+              "words",
+              "segments",
+              "result_kind",
+              "model"
+            ],
+            "properties": {
+              "words": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "required": [
+                    "word_id",
+                    "segment_id",
+                    "start",
+                    "end",
+                    "text"
+                  ],
+                  "properties": {
+                    "word_id": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "segment_id": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "start": {
+                      "type": "number",
+                      "minimum": 0
+                    },
+                    "end": {
+                      "type": "number",
+                      "minimum": 0
+                    },
+                    "text": {
+                      "type": "string"
+                    }
+                  },
+                  "additionalProperties": true
+                }
+              },
+              "segments": {
+                "type": "array"
+              },
+              "result_kind": {
+                "enum": [
+                  "speech",
+                  "no_speech"
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "artifact_type": {
+            "const": "diarization"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "data": {
+            "type": "object",
+            "required": [
+              "regular",
+              "exclusive",
+              "model"
+            ],
+            "properties": {
+              "regular": {
+                "type": "array"
+              },
+              "exclusive": {
+                "type": "array"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "artifact_type": {
+            "const": "transcript_asr"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "data": {
+            "type": "object",
+            "required": [
+              "words",
+              "turns",
+              "result_kind"
+            ],
+            "properties": {
+              "words": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "required": [
+                    "word_id",
+                    "segment_id",
+                    "start",
+                    "end",
+                    "text"
+                  ],
+                  "properties": {
+                    "word_id": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "segment_id": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "start": {
+                      "type": "number",
+                      "minimum": 0
+                    },
+                    "end": {
+                      "type": "number",
+                      "minimum": 0
+                    },
+                    "text": {
+                      "type": "string"
+                    }
+                  },
+                  "additionalProperties": true
+                }
+              },
+              "turns": {
+                "type": "array"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "artifact_type": {
+            "const": "clean"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "data": {
+            "type": "object",
+            "properties": {
+              "units": {
+                "type": "array"
+              },
+              "status": {
+                "enum": [
+                  "completed",
+                  "partial",
+                  "failed"
+                ]
+              },
+              "variants": {
+                "type": "object",
+                "minProperties": 2
+              },
+              "profiles": {
+                "type": "array",
+                "minItems": 2,
+                "uniqueItems": true
+              }
+            },
+            "oneOf": [
+              {
+                "required": [
+                  "units",
+                  "profile",
+                  "model",
+                  "status"
+                ],
+                "not": {
+                  "required": [
+                    "variants"
+                  ]
+                }
+              },
+              {
+                "required": [
+                  "variants",
+                  "profiles",
+                  "status"
+                ],
+                "not": {
+                  "required": [
+                    "units"
+                  ]
+                }
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "artifact_type": {
+            "const": "changes"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "data": {
+            "type": "object",
+            "required": [
+              "units",
+              "profile",
+              "algorithm"
+            ],
+            "properties": {
+              "units": {
+                "type": "array"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "artifact_type": {
+            "const": "manifest"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "data": {
+            "type": "object",
+            "required": [
+              "stages",
+              "configuration",
+              "status",
+              "requested_outputs",
+              "products"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "artifact_type": {
+            "const": "queue"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "data": {
+            "type": "object",
+            "required": [
+              "jobs"
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,142 @@
+{
+  "asr-G16": {
+    "label": "Whisper large v3",
+    "authors": "OpenAI; konwersja CTranslate2: Systran",
+    "license": "MIT",
+    "source": "https://github.com/openai/whisper",
+    "download_repository": "https://huggingface.co/Systran/faster-whisper-large-v3",
+    "revision": "edaa852ec7e145841d8ffdb056a99866b5f0a478",
+    "changes": "Konwersja do CTranslate2 wykonana przez dostawcę repozytorium; Magister Verbatim nie zmienia wag.",
+    "license_file": "Whisper-MIT.txt"
+  },
+  "asr-C16": {
+    "label": "Whisper medium",
+    "authors": "OpenAI; konwersja CTranslate2: Systran",
+    "license": "MIT",
+    "source": "https://github.com/openai/whisper",
+    "download_repository": "https://huggingface.co/Systran/faster-whisper-medium",
+    "revision": "08e178d48790749d25932bbc082711ddcfdfbc4f",
+    "changes": "Konwersja do CTranslate2 wykonana przez dostawcę repozytorium; Magister Verbatim nie zmienia wag.",
+    "license_file": "Whisper-MIT.txt"
+  },
+  "diarization": {
+    "label": "pyannote Community-1",
+    "authors": "pyannote",
+    "license": "CC-BY-4.0",
+    "source": "https://huggingface.co/pyannote/speaker-diarization-community-1",
+    "download_repository": "https://huggingface.co/pyannote/speaker-diarization-community-1",
+    "revision": "3533c8cf8e369892e6b79ff1bf80f7b0286a54ee",
+    "changes": "Magister Verbatim nie zmienia wag; model jest opcjonalny i wymaga osobistej akceptacji dostępu.",
+    "license_file": "CC-BY-4.0.txt"
+  },
+  "bielik-G16": {
+    "label": "Bielik 11B v3 Q8",
+    "authors": "SpeakLeash i ACK Cyfronet AGH",
+    "license": "Apache-2.0",
+    "source": "https://huggingface.co/speakleash/Bielik-11B-v3.0-Instruct-GGUF",
+    "download_repository": "https://huggingface.co/speakleash/Bielik-11B-v3.0-Instruct-GGUF",
+    "revision": "518fbbc2e677bf490776e4a98a300a822faca1a2",
+    "changes": "GGUF i kwantyzacja przez wskazanego dostawcę repozytorium; Magister Verbatim nie zmienia wag.",
+    "license_file": "Apache-2.0.txt"
+  },
+  "bielik-C16": {
+    "label": "Bielik 11B v3 Q4_K_M",
+    "authors": "SpeakLeash i ACK Cyfronet AGH",
+    "license": "Apache-2.0",
+    "source": "https://huggingface.co/speakleash/Bielik-11B-v3.0-Instruct-GGUF",
+    "download_repository": "https://huggingface.co/speakleash/Bielik-11B-v3.0-Instruct-GGUF",
+    "revision": "518fbbc2e677bf490776e4a98a300a822faca1a2",
+    "changes": "GGUF i kwantyzacja przez wskazanego dostawcę repozytorium; Magister Verbatim nie zmienia wag.",
+    "license_file": "Apache-2.0.txt"
+  },
+  "whisper-tiny": {
+    "label": "Whisper tiny",
+    "authors": "OpenAI; konwersja CTranslate2: Systran",
+    "license": "MIT",
+    "source": "https://github.com/openai/whisper",
+    "download_repository": "https://huggingface.co/Systran/faster-whisper-tiny",
+    "revision": "d90ca5fe260221311c53c58e660288d3deb8d356",
+    "changes": "Konwersja do CTranslate2 wykonana przez dostawcę repozytorium; Magister Verbatim nie zmienia wag.",
+    "license_file": "Whisper-MIT.txt"
+  },
+  "whisper-base": {
+    "label": "Whisper base",
+    "authors": "OpenAI; konwersja CTranslate2: Systran",
+    "license": "MIT",
+    "source": "https://github.com/openai/whisper",
+    "download_repository": "https://huggingface.co/Systran/faster-whisper-base",
+    "revision": "ebe41f70d5b6dfa9166e2c581c45c9c0cfc57b66",
+    "changes": "Konwersja do CTranslate2 wykonana przez dostawcę repozytorium; Magister Verbatim nie zmienia wag.",
+    "license_file": "Whisper-MIT.txt"
+  },
+  "whisper-small": {
+    "label": "Whisper small",
+    "authors": "OpenAI; konwersja CTranslate2: Systran",
+    "license": "MIT",
+    "source": "https://github.com/openai/whisper",
+    "download_repository": "https://huggingface.co/Systran/faster-whisper-small",
+    "revision": "536b0662742c02347bc0e980a01041f333bce120",
+    "changes": "Konwersja do CTranslate2 wykonana przez dostawcę repozytorium; Magister Verbatim nie zmienia wag.",
+    "license_file": "Whisper-MIT.txt"
+  },
+  "whisper-large-v2": {
+    "label": "Whisper large v2",
+    "authors": "OpenAI; konwersja CTranslate2: Systran",
+    "license": "MIT",
+    "source": "https://github.com/openai/whisper",
+    "download_repository": "https://huggingface.co/Systran/faster-whisper-large-v2",
+    "revision": "f0fe81560cb8b68660e564f55dd99207059c092e",
+    "changes": "Konwersja do CTranslate2 wykonana przez dostawcę repozytorium; Magister Verbatim nie zmienia wag.",
+    "license_file": "Whisper-MIT.txt"
+  },
+  "whisper-turbo": {
+    "label": "Whisper large v3 turbo",
+    "authors": "OpenAI; konwersja CTranslate2: mobiuslabsgmbh",
+    "license": "MIT",
+    "source": "https://github.com/openai/whisper",
+    "download_repository": "https://huggingface.co/mobiuslabsgmbh/faster-whisper-large-v3-turbo",
+    "revision": "0a363e9161cbc7ed1431c9597a8ceaf0c4f78fcf",
+    "changes": "Konwersja do CTranslate2 wykonana przez dostawcę repozytorium; Magister Verbatim nie zmienia wag.",
+    "license_file": "Whisper-MIT.txt"
+  },
+  "wav2vec2-pl": {
+    "label": "Meta XLSR-53 Wav2Vec2 Polish",
+    "authors": "Meta/Facebook AI: XLSR-53; dostrojenie polskie: Jonatas Grosman",
+    "license": "Apache-2.0",
+    "source": "https://huggingface.co/jonatasgrosman/wav2vec2-large-xlsr-53-polish",
+    "download_repository": "https://huggingface.co/jonatasgrosman/wav2vec2-large-xlsr-53-polish",
+    "revision": "6b1cea36bd8bc5f65ec8081667cd9c0207d51970",
+    "changes": "Dostrojenie XLSR-53 na polskim Common Voice przez Jonatasa Grosmana; Magister Verbatim nie zmienia wag.",
+    "license_file": "Apache-2.0.txt"
+  },
+  "bielik-4.5B": {
+    "label": "Bielik 4.5B v3 Q8",
+    "authors": "SpeakLeash i ACK Cyfronet AGH",
+    "license": "Apache-2.0",
+    "source": "https://huggingface.co/speakleash/Bielik-4.5B-v3.0-Instruct-GGUF",
+    "download_repository": "https://huggingface.co/speakleash/Bielik-4.5B-v3.0-Instruct-GGUF",
+    "revision": "3ee7b47bcd0ad7bc6a4c45bb7bad3e0b2fe066ad",
+    "changes": "GGUF i kwantyzacja przez wskazanego dostawcę repozytorium; Magister Verbatim nie zmienia wag.",
+    "license_file": "Apache-2.0.txt"
+  },
+  "mistral-7B": {
+    "label": "Mistral 7B Instruct v0.3 Q4_K_M",
+    "authors": "Mistral AI; kwantyzacja: Bartowski",
+    "license": "Apache-2.0",
+    "source": "https://huggingface.co/bartowski/Mistral-7B-Instruct-v0.3-GGUF",
+    "download_repository": "https://huggingface.co/bartowski/Mistral-7B-Instruct-v0.3-GGUF",
+    "revision": "61fd4167fff3ab01ee1cfe0da183fa27a944db48",
+    "changes": "GGUF i kwantyzacja przez wskazanego dostawcę repozytorium; Magister Verbatim nie zmienia wag.",
+    "license_file": "Apache-2.0.txt"
+  },
+  "mistral-nemo": {
+    "label": "Mistral Nemo 12B Instruct Q4_K_M",
+    "authors": "Mistral AI i NVIDIA; kwantyzacja: Bartowski",
+    "license": "Apache-2.0",
+    "source": "https://huggingface.co/bartowski/Mistral-Nemo-Instruct-2407-GGUF",
+    "download_repository": "https://huggingface.co/bartowski/Mistral-Nemo-Instruct-2407-GGUF",
+    "revision": "a2dd64a0a76ea1bdb2bb6ab6fa5496b003c7c908",
+    "changes": "GGUF i kwantyzacja przez wskazanego dostawcę repozytorium; Magister Verbatim nie zmienia wag.",
+    "license_file": "Apache-2.0.txt"
+  }
+}

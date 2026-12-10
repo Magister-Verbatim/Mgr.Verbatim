@@ -1,0 +1,8 @@
+DISTS w TorchMetrics 1.9.0
+
+Zasób w instalatorze: _internal/torchmetrics/functional/image/dists_models/weights.pt.
+SHA-256: f5e65c96230b7f6ca995691647d482237e4cab8a50c5c4a5784f219ef0748218.
+Plik ma tę samą sumę co zasób w TorchMetrics 1.9.0 i oryginalne wagi w repozytorium Keyana Dinga w rewizji 1267d8cb626c98706db3697422701c56a85ebf2e.
+https://github.com/dingkeyan93/DISTS/blob/1267d8cb626c98706db3697422701c56a85ebf2e/DISTS_pytorch/weights.pt
+https://github.com/Lightning-AI/torchmetrics/blob/v1.9.0/src/torchmetrics/functional/image/dists_models/weights.pt
+Oryginalne oznaczenie MIT jest w LICENSE w tym katalogu. Implementacja TorchMetrics zawiera również własne oznaczenie Apache 2.0.

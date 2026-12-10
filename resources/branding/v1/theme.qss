@@ -1,0 +1,67 @@
+/* Standard Windows theme. The system palette is used in High Contrast. */
+QMainWindow, QDialog { background: #F5F4F0; }
+QLabel#brandName { color: #102B40; }
+QLabel#brandSlogan, QLabel#muted { color: #4F606D; }
+QLabel#sectionTitle { color: #102B40; font-weight: 600; font-size: 18px; }
+QTabWidget::pane { border: 0; border-top: 1px solid #D4D9DA; background: #FFFFFF; }
+QTabBar::tab { background: transparent; color: #4F606D; border: 2px solid transparent; padding: 6px 12px; }
+QTabBar::tab:selected { color: #102B40; border-bottom-color: #102B40; font-weight: 600; }
+QTabBar::tab:hover { background: #EDF0ED; }
+QTabBar::tab:focus { border-color: #08658D; }
+QPushButton, QToolButton {
+    background: #FFFFFF; border: 1px solid #76838A; border-radius: 5px;
+    padding: 4px 9px; min-height: 20px;
+}
+QPushButton:hover, QToolButton:hover { background: #EDF0ED; }
+QPushButton:pressed, QToolButton:pressed { background: #DDE4D8; }
+QPushButton:focus, QToolButton:focus { border: 2px solid #08658D; padding: 3px 8px; }
+QPushButton#primary { color: #FFFFFF; background: #102B40; border-color: #102B40; font-weight: 600; }
+QPushButton#primary:hover { background: #23465F; }
+QPushButton#primary:pressed { background: #0A1D2D; }
+QPushButton#primary:focus { border: 2px solid #FFD980; }
+QPushButton:disabled, QToolButton:disabled, QPushButton#primary:disabled {
+    color: #5B6770; background: #E8EBE8; border-color: #C6CDCD;
+}
+QLineEdit, QComboBox, QListWidget, QTreeWidget, QPlainTextEdit {
+    background: #FFFFFF; border: 1px solid #76838A; border-radius: 5px;
+}
+QLineEdit, QComboBox { padding: 4px 8px; min-height: 20px; }
+QLineEdit:focus, QComboBox:focus { border: 2px solid #08658D; padding: 3px 7px; }
+QLineEdit:disabled, QComboBox:disabled { background: #E8EBE8; border-color: #C6CDCD; }
+QComboBox[widePopup="true"] { combobox-popup: 0; }
+QComboBox[widePopup="true"]::drop-down {
+    subcontrol-origin: padding; subcontrol-position: center right; width: 22px; border: 0;
+}
+QListView#choicePopup {
+    border: 1px solid #76838A; background: #FFFFFF;
+    selection-color: #102B40; selection-background-color: #DDE4D8;
+}
+QListWidget:focus, QTreeWidget:focus, QPlainTextEdit:focus { border: 2px solid #08658D; }
+QListWidget::item, QTreeWidget::item { padding: 5px 7px; }
+QListWidget::item:selected, QTreeWidget::item:selected { color: #102B40; background: #DDE4D8; }
+QTreeWidget { alternate-background-color: #F5F4F0; }
+QHeaderView::section {
+    background: #EDF0ED; color: #25313B; border: 0;
+    border-bottom: 1px solid #D4D9DA; padding: 6px; font-weight: 600;
+}
+QCheckBox { spacing: 6px; border: 2px solid transparent; }
+QCheckBox:focus { border-color: #08658D; }
+QCheckBox#llmToggle:disabled, QGroupBox#llmVariants:disabled QCheckBox {
+    color: #64737D;
+}
+QGroupBox {
+    background: #FFFFFF; border: 1px solid #D4D9DA; border-radius: 6px;
+    margin-top: 12px; padding: 13px 10px 8px; font-weight: 600;
+}
+QGroupBox::title { subcontrol-origin: margin; left: 10px; padding: 0 4px; }
+QGroupBox#llmVariants:disabled {
+    background: #EEEFEA; border-color: #DDE1DB;
+}
+QGroupBox#llmVariants::title:disabled { color: #64737D; font-weight: normal; }
+QLabel#statusSuccess { color: #25553C; }
+QLabel#statusWarning { color: #704700; }
+QLabel#statusDanger { color: #8E2424; }
+QProgressBar { background: #FFFFFF; border: 1px solid #76838A; border-radius: 4px; text-align: center; }
+QProgressBar::chunk { background: #25553C; border-radius: 3px; }
+QSplitter::handle { background: #F5F4F0; }
+QToolTip { color: #FFFFFF; background: #102B40; border: 1px solid #76838A; padding: 6px; }

@@ -1,0 +1,649 @@
+{
+  "schema_version": "1.0",
+  "models": {
+    "asr-G16": {
+      "repo": "Systran/faster-whisper-large-v3",
+      "revision": "edaa852ec7e145841d8ffdb056a99866b5f0a478",
+      "files": [
+        {
+          "path": "README.md",
+          "size": 2052,
+          "sha256": null,
+          "git_blob": "a84bfa7f20cac02ea5a99efa5eaf687ad58c1caf",
+          "url": "https://huggingface.co/Systran/faster-whisper-large-v3/resolve/edaa852ec7e145841d8ffdb056a99866b5f0a478/README.md"
+        },
+        {
+          "path": "config.json",
+          "size": 2394,
+          "sha256": null,
+          "git_blob": "75336feae814999bae6ccccdecf177639ffc6f9d",
+          "url": "https://huggingface.co/Systran/faster-whisper-large-v3/resolve/edaa852ec7e145841d8ffdb056a99866b5f0a478/config.json"
+        },
+        {
+          "path": "model.bin",
+          "size": 3087284237,
+          "sha256": "69f74147e3334731bc3a76048724833325d2ec74642fb52620eda87352e3d4f1",
+          "git_blob": null,
+          "url": "https://huggingface.co/Systran/faster-whisper-large-v3/resolve/edaa852ec7e145841d8ffdb056a99866b5f0a478/model.bin"
+        },
+        {
+          "path": "preprocessor_config.json",
+          "size": 340,
+          "sha256": null,
+          "git_blob": "931c77a740890c46365c7ae0c9d350ba3cca908f",
+          "url": "https://huggingface.co/Systran/faster-whisper-large-v3/resolve/edaa852ec7e145841d8ffdb056a99866b5f0a478/preprocessor_config.json"
+        },
+        {
+          "path": "tokenizer.json",
+          "size": 2480617,
+          "sha256": null,
+          "git_blob": "3a5e2ba63acdcac9a19ba56cf9bd27f185bfff61",
+          "url": "https://huggingface.co/Systran/faster-whisper-large-v3/resolve/edaa852ec7e145841d8ffdb056a99866b5f0a478/tokenizer.json"
+        },
+        {
+          "path": "vocabulary.json",
+          "size": 1068114,
+          "sha256": null,
+          "git_blob": "0adcd01e7c237205d593b707e66dd5d7bc785d2d",
+          "url": "https://huggingface.co/Systran/faster-whisper-large-v3/resolve/edaa852ec7e145841d8ffdb056a99866b5f0a478/vocabulary.json"
+        }
+      ],
+      "filename": null,
+      "gated": false,
+      "license": "mit",
+      "label": "Whisper large v3",
+      "ram_gb": 16,
+      "vram_gb": 6,
+      "role": "asr",
+      "engine": "whisper"
+    },
+    "asr-C16": {
+      "repo": "Systran/faster-whisper-medium",
+      "revision": "08e178d48790749d25932bbc082711ddcfdfbc4f",
+      "files": [
+        {
+          "path": "README.md",
+          "size": 2005,
+          "sha256": null,
+          "git_blob": "68a6ff5e20f337a8b4e27e4ea4cca73afb9a40fb",
+          "url": "https://huggingface.co/Systran/faster-whisper-medium/resolve/08e178d48790749d25932bbc082711ddcfdfbc4f/README.md"
+        },
+        {
+          "path": "config.json",
+          "size": 2257,
+          "sha256": null,
+          "git_blob": "242aa06a480a7b5509375c645097e87af5136774",
+          "url": "https://huggingface.co/Systran/faster-whisper-medium/resolve/08e178d48790749d25932bbc082711ddcfdfbc4f/config.json"
+        },
+        {
+          "path": "model.bin",
+          "size": 1527906378,
+          "sha256": "9b45e1009dcc4ab601eff815b61d80e60ce3fd8c74c1a14f4a282258286b51ae",
+          "git_blob": null,
+          "url": "https://huggingface.co/Systran/faster-whisper-medium/resolve/08e178d48790749d25932bbc082711ddcfdfbc4f/model.bin"
+        },
+        {
+          "path": "tokenizer.json",
+          "size": 2203239,
+          "sha256": null,
+          "git_blob": "7818adb6de9fa3064d3ff81226fdd675be1f6344",
+          "url": "https://huggingface.co/Systran/faster-whisper-medium/resolve/08e178d48790749d25932bbc082711ddcfdfbc4f/tokenizer.json"
+        },
+        {
+          "path": "vocabulary.txt",
+          "size": 459861,
+          "sha256": null,
+          "git_blob": "c9074644d9d1205686f16d411564729461324b75",
+          "url": "https://huggingface.co/Systran/faster-whisper-medium/resolve/08e178d48790749d25932bbc082711ddcfdfbc4f/vocabulary.txt"
+        }
+      ],
+      "filename": null,
+      "gated": false,
+      "license": "mit",
+      "label": "Whisper medium",
+      "ram_gb": 12,
+      "vram_gb": 4,
+      "role": "asr",
+      "engine": "whisper"
+    },
+    "diarization": {
+      "repo": "pyannote/speaker-diarization-community-1",
+      "revision": "3533c8cf8e369892e6b79ff1bf80f7b0286a54ee",
+      "files": [
+        {
+          "path": "README.md",
+          "size": 9978,
+          "sha256": null,
+          "git_blob": "8356d6634d7b1074581dd36e2225887ec809326e",
+          "url": "https://huggingface.co/pyannote/speaker-diarization-community-1/resolve/3533c8cf8e369892e6b79ff1bf80f7b0286a54ee/README.md"
+        },
+        {
+          "path": "config.yaml",
+          "size": 444,
+          "sha256": null,
+          "git_blob": "4022db43960736338378fdb6b5a85cfdae198910",
+          "url": "https://huggingface.co/pyannote/speaker-diarization-community-1/resolve/3533c8cf8e369892e6b79ff1bf80f7b0286a54ee/config.yaml"
+        },
+        {
+          "path": "embedding/README.md",
+          "size": 938,
+          "sha256": null,
+          "git_blob": "d71f943e00016652680bef1e6c49fbc842e0d4c4",
+          "url": "https://huggingface.co/pyannote/speaker-diarization-community-1/resolve/3533c8cf8e369892e6b79ff1bf80f7b0286a54ee/embedding/README.md"
+        },
+        {
+          "path": "embedding/pytorch_model.bin",
+          "size": 26646242,
+          "sha256": "6f10ff60898a1d185fa22e1d11e0bfa8a92efec811f11bca48cb8cafebefd929",
+          "git_blob": null,
+          "url": "https://huggingface.co/pyannote/speaker-diarization-community-1/resolve/3533c8cf8e369892e6b79ff1bf80f7b0286a54ee/embedding/pytorch_model.bin"
+        },
+        {
+          "path": "plda/README.md",
+          "size": 220,
+          "sha256": null,
+          "git_blob": "5c01ad2e673203fe32a82d7a140eb817db9930b7",
+          "url": "https://huggingface.co/pyannote/speaker-diarization-community-1/resolve/3533c8cf8e369892e6b79ff1bf80f7b0286a54ee/plda/README.md"
+        },
+        {
+          "path": "plda/plda.npz",
+          "size": 133852,
+          "sha256": "9b77bcd840692710dd3496f62ecfeed8d8e5f002fd991b785079b244eab7d255",
+          "git_blob": null,
+          "url": "https://huggingface.co/pyannote/speaker-diarization-community-1/resolve/3533c8cf8e369892e6b79ff1bf80f7b0286a54ee/plda/plda.npz"
+        },
+        {
+          "path": "plda/xvec_transform.npz",
+          "size": 134376,
+          "sha256": "325f1ce8e48f7e55e9c8aa47e05d2766b7c48c4b25b8de8dd751e7a4cc5fbe8f",
+          "git_blob": null,
+          "url": "https://huggingface.co/pyannote/speaker-diarization-community-1/resolve/3533c8cf8e369892e6b79ff1bf80f7b0286a54ee/plda/xvec_transform.npz"
+        },
+        {
+          "path": "segmentation/pytorch_model.bin",
+          "size": 5906507,
+          "sha256": "7ad24338d844fb95985486eb1a464e32d229f6d7a03c9abe60f978bacf3f816e",
+          "git_blob": null,
+          "url": "https://huggingface.co/pyannote/speaker-diarization-community-1/resolve/3533c8cf8e369892e6b79ff1bf80f7b0286a54ee/segmentation/pytorch_model.bin"
+        }
+      ],
+      "filename": null,
+      "gated": true,
+      "license": "cc-by-4.0",
+      "label": "pyannote Community-1",
+      "ram_gb": 8,
+      "vram_gb": 2,
+      "role": "diarization",
+      "engine": "pyannote"
+    },
+    "bielik-G16": {
+      "repo": "speakleash/Bielik-11B-v3.0-Instruct-GGUF",
+      "revision": "518fbbc2e677bf490776e4a98a300a822faca1a2",
+      "files": [
+        {
+          "path": "Bielik-11B-v3.0-Instruct.Q8_0.gguf",
+          "size": 11868811904,
+          "sha256": "b2b1b8cd2056638d83a257c1fc20e334e0129195e8aa41c878fef6f56f1e6724",
+          "git_blob": null,
+          "url": "https://huggingface.co/speakleash/Bielik-11B-v3.0-Instruct-GGUF/resolve/518fbbc2e677bf490776e4a98a300a822faca1a2/Bielik-11B-v3.0-Instruct.Q8_0.gguf"
+        },
+        {
+          "path": "README.md",
+          "size": 6256,
+          "sha256": null,
+          "git_blob": "90924ed1c53bd51a638f04e17775840f6fa7c800",
+          "url": "https://huggingface.co/speakleash/Bielik-11B-v3.0-Instruct-GGUF/resolve/518fbbc2e677bf490776e4a98a300a822faca1a2/README.md"
+        }
+      ],
+      "filename": "Bielik-11B-v3.0-Instruct.Q8_0.gguf",
+      "gated": false,
+      "license": "apache-2.0",
+      "label": "Bielik 11B v3 Q8",
+      "ram_gb": 24,
+      "vram_gb": 16,
+      "role": "llm",
+      "engine": "llama"
+    },
+    "bielik-C16": {
+      "repo": "speakleash/Bielik-11B-v3.0-Instruct-GGUF",
+      "revision": "518fbbc2e677bf490776e4a98a300a822faca1a2",
+      "files": [
+        {
+          "path": "Bielik-11B-v3.0-Instruct.Q4_K_M.gguf",
+          "size": 6724051584,
+          "sha256": "c16841621efe93c7c8ebf1b374709a96276f3741e649f83ed90131a7b5ad23a8",
+          "git_blob": null,
+          "url": "https://huggingface.co/speakleash/Bielik-11B-v3.0-Instruct-GGUF/resolve/518fbbc2e677bf490776e4a98a300a822faca1a2/Bielik-11B-v3.0-Instruct.Q4_K_M.gguf"
+        },
+        {
+          "path": "README.md",
+          "size": 6256,
+          "sha256": null,
+          "git_blob": "90924ed1c53bd51a638f04e17775840f6fa7c800",
+          "url": "https://huggingface.co/speakleash/Bielik-11B-v3.0-Instruct-GGUF/resolve/518fbbc2e677bf490776e4a98a300a822faca1a2/README.md"
+        }
+      ],
+      "filename": "Bielik-11B-v3.0-Instruct.Q4_K_M.gguf",
+      "gated": false,
+      "license": "apache-2.0",
+      "label": "Bielik 11B v3 Q4_K_M",
+      "ram_gb": 16,
+      "vram_gb": 10,
+      "role": "llm",
+      "engine": "llama"
+    },
+    "whisper-tiny": {
+      "repo": "Systran/faster-whisper-tiny",
+      "revision": "d90ca5fe260221311c53c58e660288d3deb8d356",
+      "files": [
+        {
+          "path": "README.md",
+          "size": 1991,
+          "sha256": null,
+          "git_blob": "7e9bc5761a3e88762273fb1011479f2e501266c4",
+          "url": "https://huggingface.co/Systran/faster-whisper-tiny/resolve/d90ca5fe260221311c53c58e660288d3deb8d356/README.md"
+        },
+        {
+          "path": "config.json",
+          "size": 2249,
+          "sha256": null,
+          "git_blob": "3baa18e2b321a2f489614607852a729fcd516480",
+          "url": "https://huggingface.co/Systran/faster-whisper-tiny/resolve/d90ca5fe260221311c53c58e660288d3deb8d356/config.json"
+        },
+        {
+          "path": "model.bin",
+          "size": 75538270,
+          "sha256": "dcb76c6586fc06cbdac6dd21f14cfd129cc4cdd9dce19bf4ffa62e59cbe6e6d1",
+          "git_blob": null,
+          "url": "https://huggingface.co/Systran/faster-whisper-tiny/resolve/d90ca5fe260221311c53c58e660288d3deb8d356/model.bin"
+        },
+        {
+          "path": "tokenizer.json",
+          "size": 2203239,
+          "sha256": null,
+          "git_blob": "7818adb6de9fa3064d3ff81226fdd675be1f6344",
+          "url": "https://huggingface.co/Systran/faster-whisper-tiny/resolve/d90ca5fe260221311c53c58e660288d3deb8d356/tokenizer.json"
+        },
+        {
+          "path": "vocabulary.txt",
+          "size": 459861,
+          "sha256": null,
+          "git_blob": "c9074644d9d1205686f16d411564729461324b75",
+          "url": "https://huggingface.co/Systran/faster-whisper-tiny/resolve/d90ca5fe260221311c53c58e660288d3deb8d356/vocabulary.txt"
+        }
+      ],
+      "filename": null,
+      "gated": false,
+      "license": "MIT",
+      "role": "asr",
+      "engine": "whisper",
+      "label": "Whisper tiny",
+      "ram_gb": 8,
+      "vram_gb": 1
+    },
+    "whisper-base": {
+      "repo": "Systran/faster-whisper-base",
+      "revision": "ebe41f70d5b6dfa9166e2c581c45c9c0cfc57b66",
+      "files": [
+        {
+          "path": "README.md",
+          "size": 1991,
+          "sha256": null,
+          "git_blob": "cddfec65ffb3e3df45d2234f09f3d261bf9a9c0a",
+          "url": "https://huggingface.co/Systran/faster-whisper-base/resolve/ebe41f70d5b6dfa9166e2c581c45c9c0cfc57b66/README.md"
+        },
+        {
+          "path": "config.json",
+          "size": 2309,
+          "sha256": null,
+          "git_blob": "867cf1a0fece1394e01d55e287ba2f09a577c046",
+          "url": "https://huggingface.co/Systran/faster-whisper-base/resolve/ebe41f70d5b6dfa9166e2c581c45c9c0cfc57b66/config.json"
+        },
+        {
+          "path": "model.bin",
+          "size": 145217532,
+          "sha256": "d01c3014881c9c6f3133c182f3d2887eb6ca1c789a7538c5c007196857a0a6a9",
+          "git_blob": null,
+          "url": "https://huggingface.co/Systran/faster-whisper-base/resolve/ebe41f70d5b6dfa9166e2c581c45c9c0cfc57b66/model.bin"
+        },
+        {
+          "path": "tokenizer.json",
+          "size": 2203239,
+          "sha256": null,
+          "git_blob": "7818adb6de9fa3064d3ff81226fdd675be1f6344",
+          "url": "https://huggingface.co/Systran/faster-whisper-base/resolve/ebe41f70d5b6dfa9166e2c581c45c9c0cfc57b66/tokenizer.json"
+        },
+        {
+          "path": "vocabulary.txt",
+          "size": 459861,
+          "sha256": null,
+          "git_blob": "c9074644d9d1205686f16d411564729461324b75",
+          "url": "https://huggingface.co/Systran/faster-whisper-base/resolve/ebe41f70d5b6dfa9166e2c581c45c9c0cfc57b66/vocabulary.txt"
+        }
+      ],
+      "filename": null,
+      "gated": false,
+      "license": "MIT",
+      "role": "asr",
+      "engine": "whisper",
+      "label": "Whisper base",
+      "ram_gb": 8,
+      "vram_gb": 1
+    },
+    "whisper-small": {
+      "repo": "Systran/faster-whisper-small",
+      "revision": "536b0662742c02347bc0e980a01041f333bce120",
+      "files": [
+        {
+          "path": "README.md",
+          "size": 1998,
+          "sha256": null,
+          "git_blob": "16511f6106ead2fbc3a1480957a217c2661a5a98",
+          "url": "https://huggingface.co/Systran/faster-whisper-small/resolve/536b0662742c02347bc0e980a01041f333bce120/README.md"
+        },
+        {
+          "path": "config.json",
+          "size": 2370,
+          "sha256": null,
+          "git_blob": "e5047537059bd8f182d9ca64c470201585015187",
+          "url": "https://huggingface.co/Systran/faster-whisper-small/resolve/536b0662742c02347bc0e980a01041f333bce120/config.json"
+        },
+        {
+          "path": "model.bin",
+          "size": 483546902,
+          "sha256": "3e305921506d8872816023e4c273e75d2419fb89b24da97b4fe7bce14170d671",
+          "git_blob": null,
+          "url": "https://huggingface.co/Systran/faster-whisper-small/resolve/536b0662742c02347bc0e980a01041f333bce120/model.bin"
+        },
+        {
+          "path": "tokenizer.json",
+          "size": 2203239,
+          "sha256": null,
+          "git_blob": "7818adb6de9fa3064d3ff81226fdd675be1f6344",
+          "url": "https://huggingface.co/Systran/faster-whisper-small/resolve/536b0662742c02347bc0e980a01041f333bce120/tokenizer.json"
+        },
+        {
+          "path": "vocabulary.txt",
+          "size": 459861,
+          "sha256": null,
+          "git_blob": "c9074644d9d1205686f16d411564729461324b75",
+          "url": "https://huggingface.co/Systran/faster-whisper-small/resolve/536b0662742c02347bc0e980a01041f333bce120/vocabulary.txt"
+        }
+      ],
+      "filename": null,
+      "gated": false,
+      "license": "MIT",
+      "role": "asr",
+      "engine": "whisper",
+      "label": "Whisper small",
+      "ram_gb": 8,
+      "vram_gb": 2
+    },
+    "whisper-large-v2": {
+      "repo": "Systran/faster-whisper-large-v2",
+      "revision": "f0fe81560cb8b68660e564f55dd99207059c092e",
+      "files": [
+        {
+          "path": "README.md",
+          "size": 2019,
+          "sha256": null,
+          "git_blob": "7f318da4d83500b49baa7e26917e96294dc449e5",
+          "url": "https://huggingface.co/Systran/faster-whisper-large-v2/resolve/f0fe81560cb8b68660e564f55dd99207059c092e/README.md"
+        },
+        {
+          "path": "config.json",
+          "size": 2796,
+          "sha256": null,
+          "git_blob": "346bb8684801a61c15ce82bcb80c29a63c2d1f94",
+          "url": "https://huggingface.co/Systran/faster-whisper-large-v2/resolve/f0fe81560cb8b68660e564f55dd99207059c092e/config.json"
+        },
+        {
+          "path": "model.bin",
+          "size": 3086912962,
+          "sha256": "bf2a9746382e1aa7ffff6b3a0d137ed9edbd9670c3b87e5d35f5e85e70d0333a",
+          "git_blob": null,
+          "url": "https://huggingface.co/Systran/faster-whisper-large-v2/resolve/f0fe81560cb8b68660e564f55dd99207059c092e/model.bin"
+        },
+        {
+          "path": "tokenizer.json",
+          "size": 2203239,
+          "sha256": null,
+          "git_blob": "7818adb6de9fa3064d3ff81226fdd675be1f6344",
+          "url": "https://huggingface.co/Systran/faster-whisper-large-v2/resolve/f0fe81560cb8b68660e564f55dd99207059c092e/tokenizer.json"
+        },
+        {
+          "path": "vocabulary.txt",
+          "size": 459861,
+          "sha256": null,
+          "git_blob": "c9074644d9d1205686f16d411564729461324b75",
+          "url": "https://huggingface.co/Systran/faster-whisper-large-v2/resolve/f0fe81560cb8b68660e564f55dd99207059c092e/vocabulary.txt"
+        }
+      ],
+      "filename": null,
+      "gated": false,
+      "license": "MIT",
+      "role": "asr",
+      "engine": "whisper",
+      "label": "Whisper large v2",
+      "ram_gb": 16,
+      "vram_gb": 6
+    },
+    "whisper-turbo": {
+      "repo": "mobiuslabsgmbh/faster-whisper-large-v3-turbo",
+      "revision": "0a363e9161cbc7ed1431c9597a8ceaf0c4f78fcf",
+      "files": [
+        {
+          "path": "README.md",
+          "size": 1445,
+          "sha256": null,
+          "git_blob": "284b65fb822d8d95331b288fc2af14bc28ce3db7",
+          "url": "https://huggingface.co/mobiuslabsgmbh/faster-whisper-large-v3-turbo/resolve/0a363e9161cbc7ed1431c9597a8ceaf0c4f78fcf/README.md"
+        },
+        {
+          "path": "config.json",
+          "size": 2263,
+          "sha256": null,
+          "git_blob": "0351d1d6870005e865747b781b5d7c23ea0459cd",
+          "url": "https://huggingface.co/mobiuslabsgmbh/faster-whisper-large-v3-turbo/resolve/0a363e9161cbc7ed1431c9597a8ceaf0c4f78fcf/config.json"
+        },
+        {
+          "path": "model.bin",
+          "size": 1617884929,
+          "sha256": "e76620f83d5f5b69efd3d87e3dc180c1bd21df9fbebacfd4335e5e1efcc018da",
+          "git_blob": null,
+          "url": "https://huggingface.co/mobiuslabsgmbh/faster-whisper-large-v3-turbo/resolve/0a363e9161cbc7ed1431c9597a8ceaf0c4f78fcf/model.bin"
+        },
+        {
+          "path": "preprocessor_config.json",
+          "size": 340,
+          "sha256": null,
+          "git_blob": "931c77a740890c46365c7ae0c9d350ba3cca908f",
+          "url": "https://huggingface.co/mobiuslabsgmbh/faster-whisper-large-v3-turbo/resolve/0a363e9161cbc7ed1431c9597a8ceaf0c4f78fcf/preprocessor_config.json"
+        },
+        {
+          "path": "tokenizer.json",
+          "size": 2710337,
+          "sha256": null,
+          "git_blob": "17456db595adc78a973f97d69d8cb50bc87c0b1c",
+          "url": "https://huggingface.co/mobiuslabsgmbh/faster-whisper-large-v3-turbo/resolve/0a363e9161cbc7ed1431c9597a8ceaf0c4f78fcf/tokenizer.json"
+        },
+        {
+          "path": "vocabulary.json",
+          "size": 1068114,
+          "sha256": null,
+          "git_blob": "0adcd01e7c237205d593b707e66dd5d7bc785d2d",
+          "url": "https://huggingface.co/mobiuslabsgmbh/faster-whisper-large-v3-turbo/resolve/0a363e9161cbc7ed1431c9597a8ceaf0c4f78fcf/vocabulary.json"
+        }
+      ],
+      "filename": null,
+      "gated": false,
+      "license": "MIT",
+      "role": "asr",
+      "engine": "whisper",
+      "label": "Whisper large v3 turbo",
+      "ram_gb": 16,
+      "vram_gb": 4
+    },
+    "wav2vec2-pl": {
+      "repo": "jonatasgrosman/wav2vec2-large-xlsr-53-polish",
+      "revision": "6b1cea36bd8bc5f65ec8081667cd9c0207d51970",
+      "files": [
+        {
+          "path": "README.md",
+          "size": 5241,
+          "sha256": null,
+          "git_blob": "610e37af4d663e2f65b4fcc28c04b40cfe67f278",
+          "url": "https://huggingface.co/jonatasgrosman/wav2vec2-large-xlsr-53-polish/resolve/6b1cea36bd8bc5f65ec8081667cd9c0207d51970/README.md"
+        },
+        {
+          "path": "config.json",
+          "size": 1782,
+          "sha256": null,
+          "git_blob": "36716433860dc0bd3f23c7a1c308062228c9a72d",
+          "url": "https://huggingface.co/jonatasgrosman/wav2vec2-large-xlsr-53-polish/resolve/6b1cea36bd8bc5f65ec8081667cd9c0207d51970/config.json"
+        },
+        {
+          "path": "preprocessor_config.json",
+          "size": 262,
+          "sha256": null,
+          "git_blob": "bb3285bc209d674e3f88646bdfd327bfe43b60da",
+          "url": "https://huggingface.co/jonatasgrosman/wav2vec2-large-xlsr-53-polish/resolve/6b1cea36bd8bc5f65ec8081667cd9c0207d51970/preprocessor_config.json"
+        },
+        {
+          "path": "special_tokens_map.json",
+          "size": 85,
+          "sha256": null,
+          "git_blob": "25bc39604f72700b3b8e10bd69bb2f227157edd1",
+          "url": "https://huggingface.co/jonatasgrosman/wav2vec2-large-xlsr-53-polish/resolve/6b1cea36bd8bc5f65ec8081667cd9c0207d51970/special_tokens_map.json"
+        },
+        {
+          "path": "vocab.json",
+          "size": 372,
+          "sha256": null,
+          "git_blob": "9bf566b0e25bee18de53e8afefa5cc2350381b65",
+          "url": "https://huggingface.co/jonatasgrosman/wav2vec2-large-xlsr-53-polish/resolve/6b1cea36bd8bc5f65ec8081667cd9c0207d51970/vocab.json"
+        },
+        {
+          "path": "pytorch_model.bin",
+          "size": 1262097815,
+          "sha256": "1bd2a29f3b6093cc7a0f9ad39d56b5b11ae00f588878035e117e379dd3c204a6",
+          "git_blob": null,
+          "url": "https://huggingface.co/jonatasgrosman/wav2vec2-large-xlsr-53-polish/resolve/6b1cea36bd8bc5f65ec8081667cd9c0207d51970/pytorch_model.bin"
+        }
+      ],
+      "filename": null,
+      "gated": false,
+      "license": "Apache-2.0",
+      "role": "asr",
+      "engine": "wav2vec2",
+      "label": "Meta XLSR-53 Wav2Vec2 Polish",
+      "ram_gb": 8,
+      "vram_gb": 3
+    },
+    "bielik-4.5B": {
+      "repo": "speakleash/Bielik-4.5B-v3.0-Instruct-GGUF",
+      "revision": "3ee7b47bcd0ad7bc6a4c45bb7bad3e0b2fe066ad",
+      "files": [
+        {
+          "path": "Bielik-4.5B-v3.0-Instruct.Q8_0.gguf",
+          "size": 5061215424,
+          "sha256": "562f2291de257890adf2b4a914da8b194affe6a7a838a6b7ef3d342f306c1b7f",
+          "git_blob": null,
+          "url": "https://huggingface.co/speakleash/Bielik-4.5B-v3.0-Instruct-GGUF/resolve/3ee7b47bcd0ad7bc6a4c45bb7bad3e0b2fe066ad/Bielik-4.5B-v3.0-Instruct.Q8_0.gguf"
+        },
+        {
+          "path": "README.md",
+          "size": 4367,
+          "sha256": null,
+          "git_blob": "822144b7a35e8c34cba717aacdb99a4c63d7a8d3",
+          "url": "https://huggingface.co/speakleash/Bielik-4.5B-v3.0-Instruct-GGUF/resolve/3ee7b47bcd0ad7bc6a4c45bb7bad3e0b2fe066ad/README.md"
+        }
+      ],
+      "filename": "Bielik-4.5B-v3.0-Instruct.Q8_0.gguf",
+      "gated": false,
+      "license": "Apache-2.0",
+      "role": "llm",
+      "engine": "llama",
+      "label": "Bielik 4.5B v3 Q8",
+      "ram_gb": 12,
+      "vram_gb": 6
+    },
+    "mistral-7B": {
+      "repo": "bartowski/Mistral-7B-Instruct-v0.3-GGUF",
+      "revision": "61fd4167fff3ab01ee1cfe0da183fa27a944db48",
+      "files": [
+        {
+          "path": "Mistral-7B-Instruct-v0.3-Q4_K_M.gguf",
+          "size": 4372812000,
+          "sha256": "1270d22c0fbb3d092fb725d4d96c457b7b687a5f5a715abe1e818da303e562b6",
+          "git_blob": null,
+          "url": "https://huggingface.co/bartowski/Mistral-7B-Instruct-v0.3-GGUF/resolve/61fd4167fff3ab01ee1cfe0da183fa27a944db48/Mistral-7B-Instruct-v0.3-Q4_K_M.gguf"
+        },
+        {
+          "path": "README.md",
+          "size": 8437,
+          "sha256": null,
+          "git_blob": "0a409a27422ceea9f338f10e52604970685b2f31",
+          "url": "https://huggingface.co/bartowski/Mistral-7B-Instruct-v0.3-GGUF/resolve/61fd4167fff3ab01ee1cfe0da183fa27a944db48/README.md"
+        }
+      ],
+      "filename": "Mistral-7B-Instruct-v0.3-Q4_K_M.gguf",
+      "gated": false,
+      "license": "Apache-2.0",
+      "role": "llm",
+      "engine": "llama",
+      "label": "Mistral 7B Instruct v0.3 Q4_K_M",
+      "ram_gb": 16,
+      "vram_gb": 6
+    },
+    "mistral-nemo": {
+      "repo": "bartowski/Mistral-Nemo-Instruct-2407-GGUF",
+      "revision": "a2dd64a0a76ea1bdb2bb6ab6fa5496b003c7c908",
+      "files": [
+        {
+          "path": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+          "size": 7477208192,
+          "sha256": "7c1a10d202d8788dbe5628dc962254d10654c853cae6aaeca0618f05490d4a46",
+          "git_blob": null,
+          "url": "https://huggingface.co/bartowski/Mistral-Nemo-Instruct-2407-GGUF/resolve/a2dd64a0a76ea1bdb2bb6ab6fa5496b003c7c908/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf"
+        },
+        {
+          "path": "README.md",
+          "size": 10843,
+          "sha256": null,
+          "git_blob": "b8b3c5647e519be454ecfef693726ce26ba0bf72",
+          "url": "https://huggingface.co/bartowski/Mistral-Nemo-Instruct-2407-GGUF/resolve/a2dd64a0a76ea1bdb2bb6ab6fa5496b003c7c908/README.md"
+        }
+      ],
+      "filename": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+      "gated": false,
+      "license": "Apache-2.0",
+      "role": "llm",
+      "engine": "llama",
+      "label": "Mistral Nemo 12B Instruct Q4_K_M",
+      "ram_gb": 24,
+      "vram_gb": 10
+    }
+  },
+  "profiles": {
+    "G16": {
+      "asr": "asr-G16",
+      "llm": "bielik-G16",
+      "diarization": "diarization",
+      "device": "cuda",
+      "compute_type": "float16",
+      "context": 8192,
+      "output_tokens": 2048
+    },
+    "C16": {
+      "asr": "asr-C16",
+      "llm": "bielik-C16",
+      "diarization": "diarization",
+      "device": "cpu",
+      "compute_type": "int8",
+      "context": 4096,
+      "output_tokens": 1024
+    }
+  },
+  "catalog_version": "0.1.5"
+}

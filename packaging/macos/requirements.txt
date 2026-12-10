@@ -1,0 +1,21 @@
+# CPython 3.12, macOS 14+ arm64. Wheel resolution is checked by the macOS builder.
+# PyAV and TorchCodec satisfy wheel metadata only. The app decodes prepared WAV
+# with SoundFile and gives pyannote an in-memory waveform, as on Windows.
+# The 6.10 macOS wheels contain bindings built for macOS 15.
+PySide6==6.9.3
+PyYAML==6.0.3
+ctranslate2==4.8.1
+faster-whisper==1.2.1
+huggingface-hub==1.16.0
+jsonschema==4.25.1
+numpy==2.2.6
+onnxruntime==1.31.0
+psutil==7.0.0
+pyannote-audio==4.1.1
+python-docx==1.2.0
+requests==2.34.2
+soundfile==0.13.1
+torch==2.13.0
+torchaudio==2.11.1
+torchcodec==0.17.0
+transformers==5.10.4

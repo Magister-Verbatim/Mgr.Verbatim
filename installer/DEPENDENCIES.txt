@@ -1,0 +1,86 @@
+Magister Verbatim 0.7.2 | Główne składniki i informacje licencyjne
+
+Kod własny Magister Verbatim: Copyright (c) 2026 Piotr Lewulis, MIT. Pełny tekst
+licencji jest na kartach Licencja (PL) i License (EN). Zakres zgody w tym
+instalatorze obejmuje przygotowanie i instalację programu. Wybór modeli
+i ewentualne warunki dostępu należą do dalszego kroku w kreatorze.
+
+PRZED INSTALACJĄ
+
+W instalatorze EXE „Zapisz wykaz i teksty licencji…” zapisuje ZIP z licencjami,
+notami dostawców, wykazem zależności oraz dokładnymi adresami i sumami
+pobrań. ZIP jest dostępny przed wyrażeniem zgody. Odsyłacze otwierają się
+w przeglądarce. Zainstalowany program zawiera też noty z pobranych pakietów.
+
+• Qt 6.12.1, PySide6 i Shiboken (The Qt Company i współtwórcy).
+  Aplikacja używa bibliotek Qt na warunkach LGPLv3. Teksty LGPLv3,
+  GPLv3 i noty Qt towarzyszą plikom. Użytkownik zachowuje prawo do
+  modyfikowania objętych bibliotek i wymiany na wersje zgodne oraz
+  analizowania połączonego programu w zakresie potrzebnym do
+  debugowania tych zmian.
+  Qt 6.12.1: https://download.qt.io/archive/qt/6.12/6.12.1/single/
+  PySide6 i Shiboken: https://code.qt.io/cgit/pyside/pyside-setup.git/tree/?h=v6.12.1
+
+• Magister Verbatim używa FFmpeg i ffprobe, których prawa zachowują twórcy
+  FFmpeg i poszczególnych bibliotek. Oddzielny dekoder pochodzi z
+  FFmpeg-Builds (n8.1.3-27-g8dca1586f4, kompilacja LGPL z
+  --enable-version3). Qt Multimedia zawiera własny FFmpeg 9.0.2
+  (LGPL-2.1-or-later według atrybucji Qt). Noty, pełne teksty i dane
+  źródłowe obu kompilacji są w ZIP-ie licencji.
+  Wydanie CLI: https://github.com/FFmpeg-Builds/FFmpeg-Builds/releases/tag/autobuild-2026-10-31-12-59
+  Kod CLI: https://github.com/FFmpeg/FFmpeg/tree/8dca1586f4
+  Qt Multimedia: https://code.qt.io/cgit/qt/qtmultimedia.git/tree/?h=v6.12.1
+  FFmpeg 9.0.2: https://ffmpeg.org/releases/ffmpeg-9.0.2.tar.xz
+
+• SoundFile i libsndfile 1.2.2. SoundFile używa BSD-3-Clause.
+  Dołączany przez dostawcę libsndfile (Erik de Castro Lopo oraz
+  współtwórcy) podlega LGPL-2.1-or-later. Kopia licencji oraz noty
+  składników wbudowanych są w zestawie licencyjnym.
+  Źródła: https://github.com/libsndfile/libsndfile/tree/1.2.2
+
+• faster-whisper 1.2.1, Copyright (c) 2023 SYSTRAN, MIT. Magister Verbatim
+  zawiera adaptację generate_segments. Budowa zmienia audio.py
+  w celu obsługi wewnętrznych PCM WAV i zachowuje oryginał oraz notę.
+  Silnik CTranslate2 firmy SYSTRAN pracuje na warunkach MIT.
+  Licencja: https://github.com/SYSTRAN/faster-whisper/blob/v1.2.1/LICENSE
+
+• Silero VAD, Copyright (c) 2020-present Silero Team, MIT.
+  ONNX Runtime 1.31.0, Copyright (c) Microsoft Corporation, MIT
+  z odrębnymi notami poddostawców. pyannote.audio jest biblioteką
+  MIT autorstwa CNRS, pyannoteAI i współtwórców. Model Community-1
+  jest wyświetlany osobno, z atrybucją CC BY 4.0 i warunkami dostępu.
+  ONNX Runtime: https://github.com/microsoft/onnxruntime
+  pyannote.audio: https://github.com/pyannote/pyannote-audio
+
+• llama.cpp b11815, Copyright (c) 2023–2026 The ggml authors, MIT.
+  Składniki wersji CUDA podlegają odrębnym warunkom.
+  Wydanie: https://github.com/ggml-org/llama.cpp/releases/tag/b11815
+
+• CPython 3.12.16, Python Software Foundation i współtwórcy. Paczkę
+  Windows publikuje Astral. Warunki PSF i noty składników
+  środowiska towarzyszą dystrybucji Pythona.
+  https://docs.python.org/3.12/license.html
+
+• PyTorch, TorchAudio, NumPy, SciPy, pandas i scikit-learn są
+  udostępniane z notami BSD i licencjami składników pośrednich.
+  Transformers używa Apache-2.0. Kopie licencji, informacji o
+  prawach autorskich i not NOTICE, o ile dostawca je dołącza,
+  są zachowywane z odpowiednimi składnikami. PyInstaller służy
+  do lokalnego pakowania z wyjątkiem dotyczącym bootloadera.
+  https://pyinstaller.org/en/stable/license.html
+
+• NVIDIA CUDA, cuDNN, Intel OpenMP i Microsoft Visual C++ Runtime
+  mają własne warunki. W razie potrzeby uruchamia się odrębny,
+  podpisany instalator Visual C++ firmy Microsoft.
+  CUDA 13.2: https://docs.nvidia.com/cuda/archive/13.2.0/eula/index.html
+  CUDA 13.4: https://docs.nvidia.com/cuda/archive/13.4.1/eula/index.html
+  CUDA 12: https://docs.nvidia.com/cuda/archive/12.8.1/eula/index.html
+  cuDNN 9.20: https://docs.nvidia.com/deeplearning/cudnn/backend/v9.20.0/reference/eula.html
+  Intel OpenMP: https://pypi.org/project/intel-openmp/2025.3.0/
+  Visual C++: https://visualstudio.microsoft.com/license-terms/vs2026-ga-visualcpp-v14-redist-runtime/
+
+Pełna lista adresów pobrań, wersji, licencji i dodatkowych atrybucji
+znajduje się w docs/DEPENDENCIES.md, docs/BUNDLED_COMPONENTS.json
+i resources/licenses w archiwum. Łącza do źródeł uzupełniają teksty
+licencji, których kopie są zawarte w zestawie lub towarzyszą plikom
+przekazywanym przez ich wydawcę.

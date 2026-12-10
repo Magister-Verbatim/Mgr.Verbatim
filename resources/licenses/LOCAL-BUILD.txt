@@ -1,0 +1,40 @@
+Magister Verbatim — składniki na komputerze odbiorcy
+
+Instalator weryfikuje przypięte archiwa pobierane przez użytkownika, kopiuje
+pliki bibliotek i buduje aplikację oraz pakiet MSI/CAB na jego komputerze.
+Listy wersji, dokładnych adresów i sum są w resources/windows-dependencies.lock.json.
+Osobny kreator korzysta z resources/models.lock.json.
+
+Qt 6.12.1, PySide6 i Shiboken: LGPL-3.0 w użytej konfiguracji.
+Teksty LGPL-3.0 i GPL-3.0 są w Qt i QtMultimedia-6.12.1.
+Qt: https://download.qt.io/archive/qt/6.12/6.12.1/single/
+PySide6 i Shiboken: https://code.qt.io/cgit/pyside/pyside-setup.git/tree/?h=v6.12.1
+Qt Multimedia: https://code.qt.io/cgit/qt/qtmultimedia.git/tree/?h=v6.12.1
+FFmpeg 9.0.2 w Qt Multimedia: QtMultimedia-6.12.1/FFmpeg-UPSTREAM.json
+i QtMultimedia-6.12.1/src/3rdparty/ffmpeg/qt_attribution.json.
+Zachowane są prawa do modyfikacji zgodnych bibliotek LGPL i do inżynierii
+odwrotnej potrzebnej do debugowania tych modyfikacji.
+
+Samodzielne ffmpeg.exe i ffprobe.exe: LGPL z --enable-version3. Źródło,
+konfiguracja i wydanie kompilacji znajdują się w DECODER-SOURCES.txt.
+Kod i tekst licencji: https://github.com/FFmpeg/FFmpeg/tree/8dca1586f4
+Przepisy budowy: https://github.com/FFmpeg-Builds/FFmpeg-Builds
+
+libsndfile 1.2.2 w SoundFile: LGPL-2.1-or-later. Pełny tekst i źródła są
+w libsndfile/COPYING i libsndfile/SOURCE.txt. SoundFile może ładować
+libsndfile_x64.dll. Spis zagnieżdżonych składników dystrybuowanej paczki
+należy czytać razem z notami SoundFile i libsndfile.
+
+Paczki GPU: CUDA 13.2 należy do środowiska PyTorch/TorchAudio, CUDA 13.4
+obsługuje wydanie llama.cpp, a cuBLAS CUDA 12 obsługuje CTranslate2.
+Warunki CUDA: https://docs.nvidia.com/cuda/archive/13.2.0/eula/index.html
+Warunki pakietów cuBLAS i NVRTC są też w katalogach licencji ich kół.
+cuDNN, CUPTI i NVRTC należy rozpatrywać według wersji oraz pliku dostawcy.
+Warunki cuDNN: https://docs.nvidia.com/deeplearning/cudnn/backend/latest/reference/eula.html
+Jeśli potrzebny jest Visual C++ Runtime, uruchamiany jest odrębny,
+podpisany instalator Microsoft. Kopie zagnieżdżone w pakietach mają
+noty ich dostawców. Szczegóły: installer/DEPENDENCIES.txt.
+
+Pobierane koła Matplotlib, pyannote.audio i scikit-learn zawierają
+zasoby demonstracyjne. Aplikacja pomija próbki Matplotlib i pyannote,
+dodatkowe metryki AFM oraz zdjęcia demonstracyjne scikit-learn.

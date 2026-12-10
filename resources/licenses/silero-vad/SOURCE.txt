@@ -1,0 +1,6 @@
+Silero VAD v6 · Silero Team · MIT
+Upstream: https://github.com/snakers4/silero-vad/tree/v6.0
+License: https://raw.githubusercontent.com/snakers4/silero-vad/v6.0/LICENSE
+Bundled via faster-whisper 1.2.1: faster_whisper/assets/silero_vad_v6.onnx
+SHA-256 (bundled ONNX): 4cbf549b8326f60f80f2536d9eefeb450a9abe83365a098031c89719f1be17d2
+Integration: https://github.com/SYSTRAN/faster-whisper/pull/1373

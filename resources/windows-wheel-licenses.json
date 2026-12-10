@@ -1,0 +1,788 @@
+{
+  "jinja2-3.1.6-py3-none-any.whl": {
+    "name": "Jinja2",
+    "version": "3.1.6",
+    "license": "BSD License",
+    "source": "https://pypi.org/project/Jinja2/3.1.6/"
+  },
+  "mako-1.4.3-py3-none-any.whl": {
+    "name": "Mako",
+    "version": "1.4.3",
+    "license": "MIT",
+    "source": "https://pypi.org/project/Mako/1.4.3/"
+  },
+  "markupsafe-3.0.4-cp312-cp312-win_amd64.whl": {
+    "name": "MarkupSafe",
+    "version": "3.0.4",
+    "license": "BSD-3-Clause",
+    "source": "https://pypi.org/project/MarkupSafe/3.0.4/"
+  },
+  "pyside6_addons-6.12.1-cp310-abi3-win_amd64.whl": {
+    "name": "PySide6_Addons",
+    "version": "6.12.1",
+    "license": "LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+    "source": "https://pypi.org/project/PySide6_Addons/6.12.1/"
+  },
+  "pyside6_essentials-6.12.1-cp310-abi3-win_amd64.whl": {
+    "name": "PySide6_Essentials",
+    "version": "6.12.1",
+    "license": "LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+    "source": "https://pypi.org/project/PySide6_Essentials/6.12.1/"
+  },
+  "pyyaml-6.0.3-cp312-cp312-win_amd64.whl": {
+    "name": "PyYAML",
+    "version": "6.0.3",
+    "license": "MIT License",
+    "source": "https://pypi.org/project/PyYAML/6.0.3/"
+  },
+  "pygments-2.21.0-py3-none-any.whl": {
+    "name": "Pygments",
+    "version": "2.21.0",
+    "license": "BSD-2-Clause",
+    "source": "https://pypi.org/project/Pygments/2.21.0/"
+  },
+  "sqlalchemy-2.1.6-cp312-cp312-win_amd64.whl": {
+    "name": "SQLAlchemy",
+    "version": "2.1.6",
+    "license": "MIT",
+    "source": "https://pypi.org/project/SQLAlchemy/2.1.6/"
+  },
+  "aiohappyeyeballs-2.7.1-py3-none-any.whl": {
+    "name": "aiohappyeyeballs",
+    "version": "2.7.1",
+    "license": "Python Software Foundation License",
+    "source": "https://pypi.org/project/aiohappyeyeballs/2.7.1/"
+  },
+  "aiohttp-3.14.5-cp312-cp312-win_amd64.whl": {
+    "name": "aiohttp",
+    "version": "3.14.5",
+    "license": "Apache-2.0 AND MIT",
+    "source": "https://pypi.org/project/aiohttp/3.14.5/"
+  },
+  "aiosignal-1.4.0-py3-none-any.whl": {
+    "name": "aiosignal",
+    "version": "1.4.0",
+    "license": "Apache Software License",
+    "source": "https://pypi.org/project/aiosignal/1.4.0/"
+  },
+  "alembic-1.20.1-py3-none-any.whl": {
+    "name": "alembic",
+    "version": "1.20.1",
+    "license": "MIT",
+    "source": "https://pypi.org/project/alembic/1.20.1/"
+  },
+  "altgraph-0.17.5-py2.py3-none-any.whl": {
+    "name": "altgraph",
+    "version": "0.17.5",
+    "license": "MIT License",
+    "source": "https://pypi.org/project/altgraph/0.17.5/"
+  },
+  "annotated_doc-0.0.7-py3-none-any.whl": {
+    "name": "annotated-doc",
+    "version": "0.0.7",
+    "license": "MIT",
+    "source": "https://pypi.org/project/annotated-doc/0.0.7/"
+  },
+  "annotated_types-0.8.0-py3-none-any.whl": {
+    "name": "annotated-types",
+    "version": "0.8.0",
+    "license": "MIT",
+    "source": "https://pypi.org/project/annotated-types/0.8.0/"
+  },
+  "anyio-4.16.0-py3-none-any.whl": {
+    "name": "anyio",
+    "version": "4.16.0",
+    "license": "MIT",
+    "source": "https://pypi.org/project/anyio/4.16.0/"
+  },
+  "asteroid_filterbanks-0.4.0-py3-none-any.whl": {
+    "name": "asteroid-filterbanks",
+    "version": "0.4.0",
+    "license": "MIT License",
+    "source": "https://pypi.org/project/asteroid-filterbanks/0.4.0/"
+  },
+  "attrs-26.1.0-py3-none-any.whl": {
+    "name": "attrs",
+    "version": "26.1.0",
+    "license": "MIT",
+    "source": "https://pypi.org/project/attrs/26.1.0/"
+  },
+  "av-15.1.0-cp312-cp312-win_amd64.whl": {
+    "name": "av",
+    "version": "15.1.0",
+    "license": "BSD-3-Clause",
+    "source": "https://pypi.org/project/av/15.1.0/"
+  },
+  "certifi-2026.10.19-py3-none-any.whl": {
+    "name": "certifi",
+    "version": "2026.10.19",
+    "license": "Mozilla Public License 2.0 (MPL 2.0)",
+    "source": "https://pypi.org/project/certifi/2026.10.19/"
+  },
+  "cffi-2.1.1-cp312-cp312-win_amd64.whl": {
+    "name": "cffi",
+    "version": "2.1.1",
+    "license": "MIT-0",
+    "source": "https://pypi.org/project/cffi/2.1.1/"
+  },
+  "charset_normalizer-3.5.2-cp312-cp312-win_amd64.whl": {
+    "name": "charset-normalizer",
+    "version": "3.5.2",
+    "license": "MIT",
+    "source": "https://pypi.org/project/charset-normalizer/3.5.2/"
+  },
+  "cloudpickle-3.1.2-py3-none-any.whl": {
+    "name": "cloudpickle",
+    "version": "3.1.2",
+    "license": "BSD License",
+    "source": "https://pypi.org/project/cloudpickle/3.1.2/"
+  },
+  "colorama-0.4.6-py2.py3-none-any.whl": {
+    "name": "colorama",
+    "version": "0.4.6",
+    "license": "BSD License",
+    "source": "https://pypi.org/project/colorama/0.4.6/"
+  },
+  "colorlog-6.12.0-py3-none-any.whl": {
+    "name": "colorlog",
+    "version": "6.12.0",
+    "license": "MIT License",
+    "source": "https://pypi.org/project/colorlog/6.12.0/"
+  },
+  "contourpy-1.4.0-cp312-cp312-win_amd64.whl": {
+    "name": "contourpy",
+    "version": "1.4.0",
+    "license": "BSD-3-Clause",
+    "source": "https://pypi.org/project/contourpy/1.4.0/"
+  },
+  "ctranslate2-4.8.1-cp312-cp312-win_amd64.whl": {
+    "name": "ctranslate2",
+    "version": "4.8.1",
+    "license": "MIT",
+    "source": "https://pypi.org/project/ctranslate2/4.8.1/"
+  },
+  "cycler-0.12.1-py3-none-any.whl": {
+    "name": "cycler",
+    "version": "0.12.1",
+    "license": "BSD License",
+    "source": "https://pypi.org/project/cycler/0.12.1/"
+  },
+  "einops-0.8.2-py3-none-any.whl": {
+    "name": "einops",
+    "version": "0.8.2",
+    "license": "MIT License",
+    "source": "https://pypi.org/project/einops/0.8.2/"
+  },
+  "faster_whisper-1.2.1-py3-none-any.whl": {
+    "name": "faster-whisper",
+    "version": "1.2.1",
+    "license": "MIT License",
+    "source": "https://pypi.org/project/faster-whisper/1.2.1/"
+  },
+  "filelock-4.3.2-py3-none-any.whl": {
+    "name": "filelock",
+    "version": "4.3.2",
+    "license": "MIT",
+    "source": "https://pypi.org/project/filelock/4.3.2/"
+  },
+  "flatbuffers-25.12.19-py2.py3-none-any.whl": {
+    "name": "flatbuffers",
+    "version": "25.12.19",
+    "license": "Apache Software License",
+    "source": "https://pypi.org/project/flatbuffers/25.12.19/"
+  },
+  "fonttools-4.67.0-cp312-cp312-win_amd64.whl": {
+    "name": "fonttools",
+    "version": "4.67.0",
+    "license": "MIT",
+    "source": "https://pypi.org/project/fonttools/4.67.0/"
+  },
+  "frozenlist-1.8.0-cp312-cp312-win_amd64.whl": {
+    "name": "frozenlist",
+    "version": "1.8.0",
+    "license": "Apache-2.0",
+    "source": "https://pypi.org/project/frozenlist/1.8.0/"
+  },
+  "fsspec-2026.9.0-py3-none-any.whl": {
+    "name": "fsspec",
+    "version": "2026.9.0",
+    "license": "BSD-3-Clause",
+    "source": "https://pypi.org/project/fsspec/2026.9.0/"
+  },
+  "googleapis_common_protos-1.75.5-py3-none-any.whl": {
+    "name": "googleapis-common-protos",
+    "version": "1.75.5",
+    "license": "Apache-2.0",
+    "source": "https://pypi.org/project/googleapis-common-protos/1.75.5/"
+  },
+  "grpcio-1.84.0-cp312-cp312-win_amd64.whl": {
+    "name": "grpcio",
+    "version": "1.84.0",
+    "license": "Apache-2.0",
+    "source": "https://pypi.org/project/grpcio/1.84.0/"
+  },
+  "h11-0.16.0-py3-none-any.whl": {
+    "name": "h11",
+    "version": "0.16.0",
+    "license": "MIT License",
+    "source": "https://pypi.org/project/h11/0.16.0/"
+  },
+  "hf_xet-1.8.0-cp38-abi3-win_amd64.whl": {
+    "name": "hf-xet",
+    "version": "1.8.0",
+    "license": "Apache-2.0",
+    "source": "https://pypi.org/project/hf-xet/1.8.0/"
+  },
+  "httpcore-1.0.9-py3-none-any.whl": {
+    "name": "httpcore",
+    "version": "1.0.9",
+    "license": "BSD-3-Clause",
+    "source": "https://pypi.org/project/httpcore/1.0.9/"
+  },
+  "httpx-0.28.1-py3-none-any.whl": {
+    "name": "httpx",
+    "version": "0.28.1",
+    "license": "BSD License",
+    "source": "https://pypi.org/project/httpx/0.28.1/"
+  },
+  "huggingface_hub-1.16.0-py3-none-any.whl": {
+    "name": "huggingface_hub",
+    "version": "1.16.0",
+    "license": "Apache Software License",
+    "source": "https://pypi.org/project/huggingface_hub/1.16.0/"
+  },
+  "idna-3.20-py3-none-any.whl": {
+    "name": "idna",
+    "version": "3.20",
+    "license": "BSD-3-Clause",
+    "source": "https://pypi.org/project/idna/3.20/"
+  },
+  "joblib-1.6.0-py3-none-any.whl": {
+    "name": "joblib",
+    "version": "1.6.0",
+    "license": "BSD-3-Clause",
+    "source": "https://pypi.org/project/joblib/1.6.0/"
+  },
+  "jsonschema-4.25.1-py3-none-any.whl": {
+    "name": "jsonschema",
+    "version": "4.25.1",
+    "license": "MIT",
+    "source": "https://pypi.org/project/jsonschema/4.25.1/"
+  },
+  "jsonschema_specifications-2025.9.1-py3-none-any.whl": {
+    "name": "jsonschema-specifications",
+    "version": "2025.9.1",
+    "license": "MIT",
+    "source": "https://pypi.org/project/jsonschema-specifications/2025.9.1/"
+  },
+  "julius-0.2.8-py3-none-any.whl": {
+    "name": "julius",
+    "version": "0.2.8",
+    "license": "MIT License",
+    "source": "https://pypi.org/project/julius/0.2.8/"
+  },
+  "kiwisolver-1.5.1-cp312-cp312-win_amd64.whl": {
+    "name": "kiwisolver",
+    "version": "1.5.1",
+    "license": "BSD License",
+    "source": "https://pypi.org/project/kiwisolver/1.5.1/"
+  },
+  "lightning-2.6.6-py3-none-any.whl": {
+    "name": "lightning",
+    "version": "2.6.6",
+    "license": "Apache Software License",
+    "source": "https://pypi.org/project/lightning/2.6.6/"
+  },
+  "lightning_utilities-0.15.3-py3-none-any.whl": {
+    "name": "lightning-utilities",
+    "version": "0.15.3",
+    "license": "Apache-2.0",
+    "source": "https://pypi.org/project/lightning-utilities/0.15.3/"
+  },
+  "lxml-6.1.3-cp312-cp312-win_amd64.whl": {
+    "name": "lxml",
+    "version": "6.1.3",
+    "license": "BSD-3-Clause",
+    "source": "https://pypi.org/project/lxml/6.1.3/"
+  },
+  "markdown_it_py-4.2.0-py3-none-any.whl": {
+    "name": "markdown-it-py",
+    "version": "4.2.0",
+    "license": "MIT License",
+    "source": "https://pypi.org/project/markdown-it-py/4.2.0/"
+  },
+  "matplotlib-3.11.2-cp312-cp312-win_amd64.whl": {
+    "name": "matplotlib",
+    "version": "3.11.2",
+    "license": "Python Software Foundation License",
+    "source": "https://pypi.org/project/matplotlib/3.11.2/"
+  },
+  "mdurl-0.1.2-py3-none-any.whl": {
+    "name": "mdurl",
+    "version": "0.1.2",
+    "license": "MIT License",
+    "source": "https://pypi.org/project/mdurl/0.1.2/"
+  },
+  "mpmath-1.3.0-py3-none-any.whl": {
+    "name": "mpmath",
+    "version": "1.3.0",
+    "license": "BSD License",
+    "source": "https://pypi.org/project/mpmath/1.3.0/"
+  },
+  "multidict-7.1.0-cp312-cp312-win_amd64.whl": {
+    "name": "multidict",
+    "version": "7.1.0",
+    "license": "Apache-2.0",
+    "source": "https://pypi.org/project/multidict/7.1.0/"
+  },
+  "narwhals-2.27.1-py3-none-any.whl": {
+    "name": "narwhals",
+    "version": "2.27.1",
+    "license": "MIT",
+    "source": "https://pypi.org/project/narwhals/2.27.1/"
+  },
+  "networkx-3.7-py3-none-any.whl": {
+    "name": "networkx",
+    "version": "3.7",
+    "license": "BSD-3-Clause",
+    "source": "https://pypi.org/project/networkx/3.7/"
+  },
+  "numpy-2.2.6-cp312-cp312-win_amd64.whl": {
+    "name": "numpy",
+    "version": "2.2.6",
+    "license": "BSD License",
+    "source": "https://pypi.org/project/numpy/2.2.6/"
+  },
+  "nvidia_cublas_cu12-12.9.2.10-py3-none-win_amd64.whl": {
+    "name": "nvidia-cublas-cu12",
+    "version": "12.9.2.10",
+    "license": "LicenseRef-NVIDIA-Proprietary",
+    "source": "https://pypi.org/project/nvidia-cublas-cu12/12.9.2.10/"
+  },
+  "nvidia_cuda_nvrtc_cu12-12.9.86-py3-none-win_amd64.whl": {
+    "name": "nvidia-cuda-nvrtc-cu12",
+    "version": "12.9.86",
+    "license": "Other/Proprietary License",
+    "source": "https://pypi.org/project/nvidia-cuda-nvrtc-cu12/12.9.86/"
+  },
+  "onnxruntime-1.31.0-cp312-cp312-win_amd64.whl": {
+    "name": "onnxruntime",
+    "version": "1.31.0",
+    "license": "MIT License",
+    "source": "https://pypi.org/project/onnxruntime/1.31.0/"
+  },
+  "opentelemetry_api-1.45.2-py3-none-any.whl": {
+    "name": "opentelemetry-api",
+    "version": "1.45.2",
+    "license": "Apache-2.0",
+    "source": "https://pypi.org/project/opentelemetry-api/1.45.2/"
+  },
+  "opentelemetry_exporter_http_transport-0.66b2-py3-none-any.whl": {
+    "name": "opentelemetry-exporter-http-transport",
+    "version": "0.66b2",
+    "license": "Apache-2.0",
+    "source": "https://pypi.org/project/opentelemetry-exporter-http-transport/0.66b2/"
+  },
+  "opentelemetry_exporter_otlp-1.45.2-py3-none-any.whl": {
+    "name": "opentelemetry-exporter-otlp",
+    "version": "1.45.2",
+    "license": "Apache-2.0",
+    "source": "https://pypi.org/project/opentelemetry-exporter-otlp/1.45.2/"
+  },
+  "opentelemetry_exporter_otlp_common-0.66b2-py3-none-any.whl": {
+    "name": "opentelemetry-exporter-otlp-common",
+    "version": "0.66b2",
+    "license": "Apache-2.0",
+    "source": "https://pypi.org/project/opentelemetry-exporter-otlp-common/0.66b2/"
+  },
+  "opentelemetry_exporter_otlp_proto_common-1.45.2-py3-none-any.whl": {
+    "name": "opentelemetry-exporter-otlp-proto-common",
+    "version": "1.45.2",
+    "license": "Apache-2.0",
+    "source": "https://pypi.org/project/opentelemetry-exporter-otlp-proto-common/1.45.2/"
+  },
+  "opentelemetry_exporter_otlp_proto_grpc-1.45.2-py3-none-any.whl": {
+    "name": "opentelemetry-exporter-otlp-proto-grpc",
+    "version": "1.45.2",
+    "license": "Apache-2.0",
+    "source": "https://pypi.org/project/opentelemetry-exporter-otlp-proto-grpc/1.45.2/"
+  },
+  "opentelemetry_exporter_otlp_proto_http-1.45.2-py3-none-any.whl": {
+    "name": "opentelemetry-exporter-otlp-proto-http",
+    "version": "1.45.2",
+    "license": "Apache-2.0",
+    "source": "https://pypi.org/project/opentelemetry-exporter-otlp-proto-http/1.45.2/"
+  },
+  "opentelemetry_proto-1.45.2-py3-none-any.whl": {
+    "name": "opentelemetry-proto",
+    "version": "1.45.2",
+    "license": "Apache-2.0",
+    "source": "https://pypi.org/project/opentelemetry-proto/1.45.2/"
+  },
+  "opentelemetry_sdk-1.45.2-py3-none-any.whl": {
+    "name": "opentelemetry-sdk",
+    "version": "1.45.2",
+    "license": "Apache-2.0",
+    "source": "https://pypi.org/project/opentelemetry-sdk/1.45.2/"
+  },
+  "opentelemetry_semantic_conventions-0.66b2-py3-none-any.whl": {
+    "name": "opentelemetry-semantic-conventions",
+    "version": "0.66b2",
+    "license": "Apache-2.0",
+    "source": "https://pypi.org/project/opentelemetry-semantic-conventions/0.66b2/"
+  },
+  "optuna-5.0.0-py3-none-any.whl": {
+    "name": "optuna",
+    "version": "5.0.0",
+    "license": "MIT License",
+    "source": "https://pypi.org/project/optuna/5.0.0/"
+  },
+  "packaging-26.3-py3-none-any.whl": {
+    "name": "packaging",
+    "version": "26.3",
+    "license": "Apache-2.0 OR BSD-2-Clause",
+    "source": "https://pypi.org/project/packaging/26.3/"
+  },
+  "pandas-3.0.6-cp312-cp312-win_amd64.whl": {
+    "name": "pandas",
+    "version": "3.0.6",
+    "license": "BSD License",
+    "source": "https://pypi.org/project/pandas/3.0.6/"
+  },
+  "pefile-2024.8.26-py3-none-any.whl": {
+    "name": "pefile",
+    "version": "2024.8.26",
+    "license": "MIT",
+    "source": "https://pypi.org/project/pefile/2024.8.26/"
+  },
+  "pillow-13.0.0-cp312-cp312-win_amd64.whl": {
+    "name": "pillow",
+    "version": "13.0.0",
+    "license": "MIT-CMU",
+    "source": "https://pypi.org/project/pillow/13.0.0/"
+  },
+  "primePy-1.3-py3-none-any.whl": {
+    "name": "primePy",
+    "version": "1.3",
+    "license": "MIT License",
+    "source": "https://pypi.org/project/primePy/1.3/"
+  },
+  "propcache-0.5.4-cp312-cp312-win_amd64.whl": {
+    "name": "propcache",
+    "version": "0.5.4",
+    "license": "Apache-2.0",
+    "source": "https://pypi.org/project/propcache/0.5.4/"
+  },
+  "protobuf-7.36.2-cp310-abi3-win_amd64.whl": {
+    "name": "protobuf",
+    "version": "7.36.2",
+    "license": "3-Clause BSD License",
+    "source": "https://pypi.org/project/protobuf/7.36.2/"
+  },
+  "psutil-7.0.0-cp37-abi3-win_amd64.whl": {
+    "name": "psutil",
+    "version": "7.0.0",
+    "license": "BSD License",
+    "source": "https://pypi.org/project/psutil/7.0.0/"
+  },
+  "pyannote_audio-4.1.1-py3-none-any.whl": {
+    "name": "pyannote-audio",
+    "version": "4.1.1",
+    "license": "MIT",
+    "source": "https://pypi.org/project/pyannote-audio/4.1.1/"
+  },
+  "pyannote_core-6.1.0-py3-none-any.whl": {
+    "name": "pyannote-core",
+    "version": "6.1.0",
+    "license": "MIT",
+    "source": "https://pypi.org/project/pyannote-core/6.1.0/"
+  },
+  "pyannote_database-6.3.0-py3-none-any.whl": {
+    "name": "pyannote-database",
+    "version": "6.3.0",
+    "license": "MIT",
+    "source": "https://pypi.org/project/pyannote-database/6.3.0/"
+  },
+  "pyannote_metrics-4.2.0-py3-none-any.whl": {
+    "name": "pyannote-metrics",
+    "version": "4.2.0",
+    "license": "MIT",
+    "source": "https://pypi.org/project/pyannote-metrics/4.2.0/"
+  },
+  "pyannote_pipeline-4.1.0-py3-none-any.whl": {
+    "name": "pyannote-pipeline",
+    "version": "4.1.0",
+    "license": "MIT",
+    "source": "https://pypi.org/project/pyannote-pipeline/4.1.0/"
+  },
+  "pyannoteai_sdk-0.4.0-py3-none-any.whl": {
+    "name": "pyannoteai-sdk",
+    "version": "0.4.0",
+    "license": "MIT",
+    "source": "https://pypi.org/project/pyannoteai-sdk/0.4.0/"
+  },
+  "pycparser-3.11-py3-none-any.whl": {
+    "name": "pycparser",
+    "version": "3.11",
+    "license": "BSD-3-Clause",
+    "source": "https://pypi.org/project/pycparser/3.11/"
+  },
+  "pydantic-2.14.4-py3-none-any.whl": {
+    "name": "pydantic",
+    "version": "2.14.4",
+    "license": "MIT",
+    "source": "https://pypi.org/project/pydantic/2.14.4/"
+  },
+  "pydantic_core-2.50.5-cp312-cp312-win_amd64.whl": {
+    "name": "pydantic_core",
+    "version": "2.50.5",
+    "license": "MIT",
+    "source": "https://pypi.org/project/pydantic_core/2.50.5/"
+  },
+  "pyinstaller-6.17.0-py3-none-win_amd64.whl": {
+    "name": "pyinstaller",
+    "version": "6.17.0",
+    "license": "GPL-2.0-or-later z wyjątkiem dla budowanych aplikacji. Wybrane pliki Apache-2.0.",
+    "source": "https://pyinstaller.org/en/v6.17.0/license.html"
+  },
+  "pyinstaller_hooks_contrib-2026.9-py3-none-any.whl": {
+    "name": "pyinstaller-hooks-contrib",
+    "version": "2026.9",
+    "license": "GPL-2.0-or-later. Haki dołączane do aplikacji Apache-2.0.",
+    "source": "https://github.com/pyinstaller/pyinstaller-hooks-contrib/blob/v2026.9/LICENSE"
+  },
+  "pyparsing-3.3.3-py3-none-any.whl": {
+    "name": "pyparsing",
+    "version": "3.3.3",
+    "license": "MIT",
+    "source": "https://pypi.org/project/pyparsing/3.3.3/"
+  },
+  "python_dateutil-3.0.0-py2.py3-none-any.whl": {
+    "name": "python-dateutil",
+    "version": "3.0.0",
+    "license": "BSD License / Apache Software License",
+    "source": "https://pypi.org/project/python-dateutil/3.0.0/"
+  },
+  "python_docx-1.2.0-py3-none-any.whl": {
+    "name": "python-docx",
+    "version": "1.2.0",
+    "license": "MIT License",
+    "source": "https://pypi.org/project/python-docx/1.2.0/"
+  },
+  "pytorch_lightning-2.6.6-py3-none-any.whl": {
+    "name": "pytorch-lightning",
+    "version": "2.6.6",
+    "license": "Apache Software License",
+    "source": "https://pypi.org/project/pytorch-lightning/2.6.6/"
+  },
+  "pytorch_metric_learning-2.9.0-py3-none-any.whl": {
+    "name": "pytorch-metric-learning",
+    "version": "2.9.0",
+    "license": "MIT License",
+    "source": "https://pypi.org/project/pytorch-metric-learning/2.9.0/"
+  },
+  "pywin32_ctypes-0.2.3-py3-none-any.whl": {
+    "name": "pywin32-ctypes",
+    "version": "0.2.3",
+    "license": "BSD-3-Clause",
+    "source": "https://pypi.org/project/pywin32-ctypes/0.2.3/"
+  },
+  "referencing-0.37.0-py3-none-any.whl": {
+    "name": "referencing",
+    "version": "0.37.0",
+    "license": "MIT",
+    "source": "https://pypi.org/project/referencing/0.37.0/"
+  },
+  "regex-2026.9.29-cp312-cp312-win_amd64.whl": {
+    "name": "regex",
+    "version": "2026.9.29",
+    "license": "Apache-2.0 AND CNRI-Python",
+    "source": "https://pypi.org/project/regex/2026.9.29/"
+  },
+  "requests-2.34.2-py3-none-any.whl": {
+    "name": "requests",
+    "version": "2.34.2",
+    "license": "Apache Software License",
+    "source": "https://pypi.org/project/requests/2.34.2/"
+  },
+  "rich-15.0.0-py3-none-any.whl": {
+    "name": "rich",
+    "version": "15.0.0",
+    "license": "MIT License",
+    "source": "https://pypi.org/project/rich/15.0.0/"
+  },
+  "rpds_py-2026.9.1-cp312-cp312-win_amd64.whl": {
+    "name": "rpds-py",
+    "version": "2026.9.1",
+    "license": "MIT",
+    "source": "https://pypi.org/project/rpds-py/2026.9.1/"
+  },
+  "safetensors-0.8.0-cp310-abi3-win_amd64.whl": {
+    "name": "safetensors",
+    "version": "0.8.0",
+    "license": "Apache Software License",
+    "source": "https://pypi.org/project/safetensors/0.8.0/"
+  },
+  "scikit_learn-1.9.1-cp312-cp312-win_amd64.whl": {
+    "name": "scikit-learn",
+    "version": "1.9.1",
+    "license": "BSD-3-Clause",
+    "source": "https://pypi.org/project/scikit-learn/1.9.1/"
+  },
+  "scipy-1.18.1-cp312-cp312-win_amd64.whl": {
+    "name": "scipy",
+    "version": "1.18.1",
+    "license": "BSD License",
+    "source": "https://pypi.org/project/scipy/1.18.1/"
+  },
+  "setuptools-84.2.1-py3-none-any.whl": {
+    "name": "setuptools",
+    "version": "84.2.1",
+    "license": "MIT",
+    "source": "https://pypi.org/project/setuptools/84.2.1/"
+  },
+  "shellingham-1.5.4-py2.py3-none-any.whl": {
+    "name": "shellingham",
+    "version": "1.5.4",
+    "license": "ISC License (ISCL)",
+    "source": "https://pypi.org/project/shellingham/1.5.4/"
+  },
+  "shiboken6-6.12.1-cp310-abi3-win_amd64.whl": {
+    "name": "shiboken6",
+    "version": "6.12.1",
+    "license": "LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+    "source": "https://pypi.org/project/shiboken6/6.12.1/"
+  },
+  "six-1.17.0-py2.py3-none-any.whl": {
+    "name": "six",
+    "version": "1.17.0",
+    "license": "MIT License",
+    "source": "https://pypi.org/project/six/1.17.0/"
+  },
+  "sortedcontainers-2.4.0-py2.py3-none-any.whl": {
+    "name": "sortedcontainers",
+    "version": "2.4.0",
+    "license": "Apache Software License",
+    "source": "https://pypi.org/project/sortedcontainers/2.4.0/"
+  },
+  "soundfile-0.13.1-py2.py3-none-win_amd64.whl": {
+    "name": "soundfile",
+    "version": "0.13.1",
+    "license": "BSD License",
+    "source": "https://pypi.org/project/soundfile/0.13.1/"
+  },
+  "sympy-1.14.0-py3-none-any.whl": {
+    "name": "sympy",
+    "version": "1.14.0",
+    "license": "BSD License",
+    "source": "https://pypi.org/project/sympy/1.14.0/"
+  },
+  "threadpoolctl-3.7.0-py3-none-any.whl": {
+    "name": "threadpoolctl",
+    "version": "3.7.0",
+    "license": "BSD-3-Clause",
+    "source": "https://pypi.org/project/threadpoolctl/3.7.0/"
+  },
+  "tokenizers-0.22.1-cp39-abi3-win_amd64.whl": {
+    "name": "tokenizers",
+    "version": "0.22.1",
+    "license": "Apache Software License",
+    "source": "https://pypi.org/project/tokenizers/0.22.1/"
+  },
+  "torch-2.13.0+cu132-cp312-cp312-win_amd64.whl": {
+    "name": "torch",
+    "version": "2.13.0+cu132",
+    "license": "Apache-2.0 AND Apache-2.0 WITH LLVM-exception AND BSD-2-Clause AND BSD-3-Clause AND BSL-1.0 AND MIT",
+    "source": "https://download-r2.pytorch.org/whl/cu132/torch-2.13.0%2Bcu132-cp312-cp312-win_amd64.whl"
+  },
+  "torch_audiomentations-0.12.0-py3-none-any.whl": {
+    "name": "torch-audiomentations",
+    "version": "0.12.0",
+    "license": "MIT License",
+    "source": "https://pypi.org/project/torch-audiomentations/0.12.0/"
+  },
+  "torch_pitch_shift-1.2.5-py3-none-any.whl": {
+    "name": "torch_pitch_shift",
+    "version": "1.2.5",
+    "license": "MIT License",
+    "source": "https://pypi.org/project/torch_pitch_shift/1.2.5/"
+  },
+  "torchaudio-2.11.1+cu132-py3-none-win_amd64.whl": {
+    "name": "torchaudio",
+    "version": "2.11.1+cu132",
+    "license": "BSD License",
+    "source": "https://download-r2.pytorch.org/whl/cu132/torchaudio-2.11.1%2Bcu132-py3-none-win_amd64.whl"
+  },
+  "torchcodec-0.7.0-cp312-cp312-win_amd64.whl": {
+    "name": "torchcodec",
+    "version": "0.7.0",
+    "license": "BSD-3-Clause",
+    "source": "https://pypi.org/project/torchcodec/0.7.0/"
+  },
+  "torchmetrics-1.9.0-py3-none-any.whl": {
+    "name": "torchmetrics",
+    "version": "1.9.0",
+    "license": "Apache Software License",
+    "source": "https://pypi.org/project/torchmetrics/1.9.0/"
+  },
+  "tqdm-4.70.1-py3-none-any.whl": {
+    "name": "tqdm",
+    "version": "4.70.1",
+    "license": "MPL-2.0 AND MIT",
+    "source": "https://pypi.org/project/tqdm/4.70.1/"
+  },
+  "transformers-5.10.4-py3-none-any.whl": {
+    "name": "transformers",
+    "version": "5.10.4",
+    "license": "Apache 2.0 License",
+    "source": "https://pypi.org/project/transformers/5.10.4/"
+  },
+  "typer-0.29.2-py3-none-any.whl": {
+    "name": "typer",
+    "version": "0.29.2",
+    "license": "MIT",
+    "source": "https://pypi.org/project/typer/0.29.2/"
+  },
+  "typing_inspection-0.4.5-py3-none-any.whl": {
+    "name": "typing-inspection",
+    "version": "0.4.5",
+    "license": "MIT",
+    "source": "https://pypi.org/project/typing-inspection/0.4.5/"
+  },
+  "typing_extensions-4.16.0-py3-none-any.whl": {
+    "name": "typing_extensions",
+    "version": "4.16.0",
+    "license": "PSF-2.0",
+    "source": "https://pypi.org/project/typing_extensions/4.16.0/"
+  },
+  "tzdata-2026.5-py2.py3-none-any.whl": {
+    "name": "tzdata",
+    "version": "2026.5",
+    "license": "Apache-2.0",
+    "source": "https://pypi.org/project/tzdata/2026.5/"
+  },
+  "urllib3-2.8.0-py3-none-any.whl": {
+    "name": "urllib3",
+    "version": "2.8.0",
+    "license": "MIT",
+    "source": "https://pypi.org/project/urllib3/2.8.0/"
+  },
+  "yarl-1.25.1-cp312-cp312-win_amd64.whl": {
+    "name": "yarl",
+    "version": "1.25.1",
+    "license": "Apache-2.0",
+    "source": "https://pypi.org/project/yarl/1.25.1/"
+  },
+  "torch-2.13.0+cpu-cp312-cp312-win_amd64.whl": {
+    "name": "torch",
+    "version": "2.13.0+cpu",
+    "license": "Apache-2.0 AND Apache-2.0 WITH LLVM-exception AND BSD-2-Clause AND BSD-3-Clause AND BSL-1.0 AND MIT",
+    "source": "https://download-r2.pytorch.org/whl/cpu/torch-2.13.0%2Bcpu-cp312-cp312-win_amd64.whl"
+  },
+  "torchaudio-2.11.1+cpu-py3-none-win_amd64.whl": {
+    "name": "torchaudio",
+    "version": "2.11.1+cpu",
+    "license": "BSD License",
+    "source": "https://download-r2.pytorch.org/whl/cpu/torchaudio-2.11.1%2Bcpu-py3-none-win_amd64.whl"
+  }
+}

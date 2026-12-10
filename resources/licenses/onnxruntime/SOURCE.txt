@@ -1,0 +1,8 @@
+ONNX Runtime — informacje o bibliotece Windows x64
+
+1.31.0
+Plik binarny w pakiecie: _internal/onnxruntime/capi/onnxruntime.dll.
+SHA-256 DLL: aa7737cc5c987286f09f6f12304fa786ea697b11b4ca7ab59a027ff4ce343a9c.
+Źródło plików licencyjnych: onnxruntime-1.31.0-cp312-cp312-win_amd64.whl.
+https://pypi.org/project/onnxruntime/1.31.0/
+Zachowano LICENSE i ThirdPartyNotices.txt z tego koła. DLL w kole ma tę samą sumę co DLL używana przez Magister Verbatim.

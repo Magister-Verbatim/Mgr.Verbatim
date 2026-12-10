@@ -1,0 +1,183 @@
+name: macOS Apple Silicon build
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: macos-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  macos-build:
+    runs-on: macos-15
+    timeout-minutes: 50
+    env:
+      PYTHONDONTWRITEBYTECODE: '1'
+      PIP_DISABLE_PIP_VERSION_CHECK: '1'
+    steps:
+      - name: Checkout
+        uses: actions/checkout@9c091bb21b7c1c1d1991bb908d89e4e9dddfe3e0 # v7.0.0
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+      - name: Python 3.12 arm64
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.12'
+          architecture: arm64
+      - name: Test the macOS network profile
+        run: |
+          test "$(uname -m)" = arm64
+          python -m magister_verbatim.macos_smoke --network-only
+      - name: Check project folder names and legacy projects
+        run: python tools/check_project_names.py
+      - name: Resolve runtime wheels for macOS 14
+        run: |
+          xcrun metal --version
+          brew install espeak-ng
+          python -m pip install --only-binary=:all: --no-deps --ignore-installed --dry-run \
+            --platform macosx_14_0_arm64 --implementation cp --python-version 3.12 --abi cp312 \
+            --report "$RUNNER_TEMP/mv-wheels.json" -r packaging/macos/requirements.lock.txt
+      - name: Build the online installer and verify its checksums
+        shell: bash
+        run: |
+          build="$RUNNER_TEMP/mv-build"
+          release="$build/online"
+          python tools/build_macos.py "$build"
+          python tools/build_macos_installer.py "$build" "$RUNNER_TEMP/mv-wheels.json" "$release"
+          (cd "$release" && shasum -a 256 -c SHA256SUMS-macOS.txt)
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          git diff --exit-code
+          printf '%s\n' "$GITHUB_SHA" > "$release/BUILD-COMMIT.txt"
+      - name: Transfer the macOS test candidate
+        uses: actions/upload-artifact@bbbca2ddaa5d8feaa63e36b76fdaad77386f024f # v7.0.0
+        with:
+          name: macos-test-candidate-${{ github.sha }}
+          path: ${{ runner.temp }}/mv-build/online/
+          retention-days: 3
+          if-no-files-found: error
+          compression-level: 0
+
+  macos-install:
+    needs: macos-build
+    runs-on: macos-15
+    timeout-minutes: 60
+    env:
+      PYTHONDONTWRITEBYTECODE: '1'
+      PIP_DISABLE_PIP_VERSION_CHECK: '1'
+    steps:
+      - name: Checkout the verification scripts
+        uses: actions/checkout@9c091bb21b7c1c1d1991bb908d89e4e9dddfe3e0 # v7.0.0
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+      - name: Python 3.12 for the verification scripts
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.12'
+          architecture: arm64
+      - name: Download the exact candidate from the build job
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: macos-test-candidate-${{ github.sha }}
+          path: ${{ runner.temp }}/mv-candidate
+      - name: Verify the DMG and install through Launch Services
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(uname -m)" = arm64
+          release="$RUNNER_TEMP/mv-candidate"
+          test "$(cat "$release/BUILD-COMMIT.txt")" = "$GITHUB_SHA"
+          (cd "$release" && shasum -a 256 -c SHA256SUMS-macOS.txt)
+          images=( "$release"/*-macOS-arm64-Setup.dmg )
+          test "${#images[@]}" -eq 1
+          test -f "${images[0]}"
+          for name in README-macOS.md THIRD-PARTY-macOS.txt Diagnostyka-macOS.sh PYTHON-VERSIONS.txt; do
+            test -s "$release/$name"
+            grep -Fq "  $name" "$release/SHA256SUMS-macOS.txt"
+          done
+          grep -Fq "  $(basename "${images[0]}")" "$release/SHA256SUMS-macOS.txt"
+
+          mount="$RUNNER_TEMP/mv-mount"
+          mkdir "$mount"
+          hdiutil attach -readonly -nobrowse -mountpoint "$mount" "${images[0]}"
+          trap 'hdiutil detach "$mount"' EXIT
+          installer="$mount/Install Magister Verbatim.app"
+          cmp "$release/README-macOS.md" "$mount/README-macOS.md"
+          cmp "$release/THIRD-PARTY-macOS.txt" "$mount/THIRD-PARTY-macOS.txt"
+          cmp "$release/Diagnostyka-macOS.sh" "$mount/Diagnostyka-macOS.sh"
+          /bin/sh -n "$release/Diagnostyka-macOS.sh"
+          codesign --verify --deep --strict "$installer"
+          codesign -dv "$installer" 2>&1 | grep -Fx 'Signature=adhoc'
+          test -z "$(find "$mount" -type f \( -name ffmpeg -o -name ffprobe -o -name '*.dylib' \) -print)"
+          python tools/check_macos_recovery.py "$installer"
+          finder="$RUNNER_TEMP/MV Finder test"
+          installed="$finder/Applications/MagisterVerbatim.app"
+          if ! (cd "$RUNNER_TEMP" && python -c 'import subprocess, sys; subprocess.run(sys.argv[1:], check=True, timeout=1800)' \
+              /usr/bin/open -n -W "$installer" --args --test "$finder"); then
+            echo 'Launch Services installer failed.'
+            exit 1
+          fi
+          install_log=( "$finder"/install.* )
+          test "${#install_log[@]}" -eq 1
+          grep -q 'Kod zakończenia: 0' "${install_log[0]}"
+          grep -Fx "Interpreter: $finder/Applications/.magisterverbatim-install/work/python/bin/python3.12" "${install_log[0]}"
+          test ! -e "$finder/Applications/.magisterverbatim-install"
+          codesign --verify --deep --strict "$installed"
+          codesign -dv "$installed" 2>&1 | grep -Fx 'Signature=adhoc'
+          # The installer's normal Uruchom action opens the GUI through Launch Services.
+          for attempt in {1..120}; do
+            if test -s "$finder/main.png"; then break; fi
+            sleep 1
+          done
+          test -s "$finder/main.png"
+          hdiutil detach "$mount"
+          trap - EXIT
+          PYTHONPATH=tools python -c 'from pathlib import Path; import sys; from build_macos import check_minimum_os; check_minimum_os(Path(sys.argv[1]))' "$installed"
+      - name: Test the installed application, pinned models and offline CPU workflow
+        shell: bash
+        working-directory: ${{ runner.temp }}
+        run: |
+          set -euo pipefail
+          unset PYTHONPATH PYTHONHOME HF_TOKEN HUGGING_FACE_HUB_TOKEN
+          export PYTHONNOUSERSITE=1
+          export HF_HOME="$RUNNER_TEMP/mv-hub-cache"
+          export MAGISTER_VERBATIM_HOME="$RUNNER_TEMP/mv-smoke-data"
+          finder="$RUNNER_TEMP/MV Finder test"
+          app="$finder/Applications/MagisterVerbatim.app/Contents/MacOS/MagisterVerbatim"
+          fixture="$RUNNER_TEMP/stories260K.gguf"
+          curl --fail --silent --show-error --location --retry 3 --max-time 90 --output "$fixture" \
+            https://huggingface.co/ggml-org/tiny-llamas/resolve/def3e2dd70df35ecbf6403ea347de4c5977220c1/stories260K.gguf
+          printf '%s  %s\n' 047bf46455a544931cff6fef14d7910154c56afbc23ab1c5e56a72e69912c04b "$fixture" | shasum -a 256 -c -
+          if ! "$app" --publication-check --prepare-model --output "$RUNNER_TEMP/mv-model"; then
+            cat "$RUNNER_TEMP/mv-model/result.log"
+            exit 1
+          fi
+          grep -Fx 'PASS pinned model verified' "$RUNNER_TEMP/mv-model/result.log"
+          "$app" --macos-check --output "$RUNNER_TEMP/mv-smoke" --llm-fixture "$fixture"
+          cp "$finder/main.png" "$RUNNER_TEMP/mv-smoke/finder-main.png"
+      - name: Recheck the exact DMG and accompanying files
+        shell: bash
+        working-directory: ${{ runner.temp }}/mv-candidate
+        run: shasum -a 256 -c SHA256SUMS-macOS.txt
+      - name: Save the checked macOS installer and notices
+        if: github.ref == 'refs/heads/main' && (github.event_name == 'push' || github.event_name == 'workflow_dispatch')
+        uses: actions/upload-artifact@bbbca2ddaa5d8feaa63e36b76fdaad77386f024f # v7.0.0
+        with:
+          name: Magister-Verbatim-macOS-arm64-${{ github.sha }}
+          path: ${{ runner.temp }}/mv-candidate/
+          retention-days: 14
+          if-no-files-found: error
+          compression-level: 0
+      - name: Save interface screenshots
+        uses: actions/upload-artifact@bbbca2ddaa5d8feaa63e36b76fdaad77386f024f # v7.0.0
+        with:
+          name: macOS-interface-screenshots
+          path: ${{ runner.temp }}/mv-smoke/*.png
+          retention-days: 14
+          if-no-files-found: error

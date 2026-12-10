@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use Magister Verbatim in your research, please cite this software."
+type: software
+title: "Magister Verbatim: offline interview transcriptions"
+authors:
+  - family-names: Lewulis
+    given-names: Piotr
+version: 0.7.2
+license: MIT
+abstract: "Magister Verbatim to oprogramowanie do lokalnej transkrypcji i kontroli wywiadów w badaniach jakościowych."
+keywords:
+  - transkrypcja
+  - wywiady jakościowe
+  - badania społeczne
+  - ASR
+  - Whisper
+  - offline

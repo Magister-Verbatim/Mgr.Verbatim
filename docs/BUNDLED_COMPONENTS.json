@@ -1,0 +1,2967 @@
+{
+  "release": "0.7.2",
+  "description": "Składniki pośrednie konfiguracji 0.7.2, w tym elementy pobranych paczek i środowiska lokalnej budowy. Dla pozycji oznaczonych jako Część danych lub Do ustalenia identyfikacja licencji, wersji lub kompilacji wymaga dalszego potwierdzenia. Adresy pobrań zawierają blokady Windows i modeli.",
+  "note": "Wykaz uwzględnia biblioteki wewnątrz paczek i składniki dostarczane przez system.",
+  "components": [
+    {
+      "id": "asset:afm",
+      "name": "Adobe PDF Core Fonts (metryki AFM)",
+      "version": "Zestaw 14 z Matplotlib 3.11.2",
+      "license": "Warunki Adobe",
+      "publisher": "Adobe",
+      "delivery": "Pobranie przy instalacji lub zawartość pobieranej paczki",
+      "evidence": "Licencja ustalona",
+      "references": [
+        "https://github.com/matplotlib/matplotlib/tree/main/lib/matplotlib/mpl-data/fonts/pdfcorefonts",
+        "https://files.pythonhosted.org/packages/04/93/0d239bde12b308262265c2d98909b2f0ecad2b5deeae96241642e822e9c7/matplotlib-3.11.2-cp312-cp312-win_amd64.whl"
+      ]
+    },
+    {
+      "id": "asset:afm-extra",
+      "name": "Dodatkowe metryki AFM Matplotlib",
+      "version": "47 z koła 3.11.2",
+      "license": "BaKoMa dla cm*.afm · inne do ustalenia",
+      "publisher": "Różni wydawcy",
+      "delivery": "W pobieranym kole dostawcy. Pomijane w aplikacji po zbudowaniu.",
+      "evidence": "Część danych",
+      "references": [
+        "https://github.com/matplotlib/matplotlib/tree/main/lib/matplotlib/mpl-data/fonts/afm",
+        "https://pypi.org/project/matplotlib/3.11.2/",
+        "https://files.pythonhosted.org/packages/04/93/0d239bde12b308262265c2d98909b2f0ecad2b5deeae96241642e822e9c7/matplotlib-3.11.2-cp312-cp312-win_amd64.whl"
+      ]
+    },
+    {
+      "id": "asset:bakoma",
+      "name": "BaKoMa Computer Modern",
+      "version": "1.1 (cmr10, metadane TTF)",
+      "license": "BaKoMa Fonts Licence",
+      "publisher": "Basil K. Malyshev",
+      "delivery": "Pobranie przy instalacji lub zawartość pobieranej paczki",
+      "evidence": "Licencja ustalona",
+      "references": [
+        "https://github.com/matplotlib/matplotlib/blob/main/LICENSE/LICENSE_BAKOMA",
+        "https://pypi.org/project/matplotlib/3.11.2/",
+        "https://files.pythonhosted.org/packages/04/93/0d239bde12b308262265c2d98909b2f0ecad2b5deeae96241642e822e9c7/matplotlib-3.11.2-cp312-cp312-win_amd64.whl"
+      ]
+    },
+    {
+      "id": "asset:certifi-roots",
+      "name": "Mozilla CA bundle w certifi",
+      "version": "certifi 2026.10.19",
+      "license": "MPL-2.0",
+      "publisher": "Mozilla / certifi maintainers",
+      "delivery": "Pobranie przy instalacji lub zawartość pobieranej paczki",
+      "evidence": "Licencja ustalona",
+      "references": [
+        "https://pypi.org/project/certifi/2026.10.19/",
+        "https://files.pythonhosted.org/packages/c4/51/29046e48f693c54e5b7412216d447a1d8362c9653148d98c02cdf65fa733/certifi-2026.10.19-py3-none-any.whl"
+      ]
+    },
+    {
+      "id": "asset:dejavu",
+      "name": "DejaVu Fonts",
+      "version": "2.35 (w pliku TTF)",
+      "license": "Warunki DejaVu / Bitstream i domena publiczna",
+      "publisher": "Bitstream, Tavmjong Bah i DejaVu",
+      "delivery": "Pobranie przy instalacji lub zawartość pobieranej paczki",
+      "evidence": "Licencja ustalona",
+      "references": [
+        "https://dejavu-fonts.github.io/License.html",
+        "https://files.pythonhosted.org/packages/04/93/0d239bde12b308262265c2d98909b2f0ecad2b5deeae96241642e822e9c7/matplotlib-3.11.2-cp312-cp312-win_amd64.whl"
+      ]
+    },
+    {
+      "id": "asset:dists",
+      "name": "DISTS (wagi)",
+      "version": "1267d8cb626c98706db3697422701c56a85ebf2e",
+      "license": "MIT",
+      "publisher": "Keyan Ding",
+      "delivery": "Pobranie przy instalacji lub zawartość pobieranej paczki",
+      "evidence": "Licencja ustalona",
+      "references": [
+        "https://github.com/dingkeyan93/DISTS/tree/1267d8cb626c98706db3697422701c56a85ebf2e",
+        "https://files.pythonhosted.org/packages/c3/a2/c7f6ebf546f8f644edf0f999aa98ece106986a77a7b922316bf6414ff825/torchmetrics-1.9.0-py3-none-any.whl"
+      ]
+    },
+    {
+      "id": "asset:grpc-roots",
+      "name": "Root CA bundle w gRPC",
+      "version": "grpcio 1.84.0",
+      "license": "MPL-2.0",
+      "publisher": "gRPC / autorzy listy korzeni",
+      "delivery": "Pobranie przy instalacji lub zawartość pobieranej paczki",
+      "evidence": "Licencja ustalona",
+      "references": [
+        "https://github.com/grpc/grpc",
+        "https://pypi.org/project/grpcio/1.84.0/",
+        "https://files.pythonhosted.org/packages/85/2c/309268b7b39f6deb2342f634841e105623a0b67982e8b10ec516782ff1c6/grpcio-1.84.0-cp312-cp312-win_amd64.whl"
+      ]
+    },
+    {
+      "id": "asset:lastresort",
+      "name": "Last Resort High-Efficiency",
+      "version": "16.000",
+      "license": "OFL-1.1",
+      "publisher": "Unicode, Inc.",
+      "delivery": "Pobranie przy instalacji lub zawartość pobieranej paczki",
+      "evidence": "Licencja ustalona",
+      "references": [
+        "https://github.com/unicode-org/last-resort-font",
+        "https://files.pythonhosted.org/packages/04/93/0d239bde12b308262265c2d98909b2f0ecad2b5deeae96241642e822e9c7/matplotlib-3.11.2-cp312-cp312-win_amd64.whl"
+      ]
+    },
+    {
+      "id": "asset:lpips-alex",
+      "name": "LPIPS dla AlexNet (wagi kalibracji)",
+      "version": "TorchMetrics 1.9.0",
+      "license": "BSD-2-Clause",
+      "publisher": "Richard Zhang i współautorzy / Lightning",
+      "delivery": "Pobranie przy instalacji lub zawartość pobieranej paczki",
+      "evidence": "Część danych",
+      "references": [
+        "https://github.com/richzhang/PerceptualSimilarity/blob/master/LICENSE",
+        "https://files.pythonhosted.org/packages/c3/a2/c7f6ebf546f8f644edf0f999aa98ece106986a77a7b922316bf6414ff825/torchmetrics-1.9.0-py3-none-any.whl"
+      ]
+    },
+    {
+      "id": "asset:lpips-squeeze",
+      "name": "LPIPS dla SqueezeNet (wagi kalibracji)",
+      "version": "TorchMetrics 1.9.0",
+      "license": "BSD-2-Clause",
+      "publisher": "Richard Zhang i współautorzy / Lightning",
+      "delivery": "Pobranie przy instalacji lub zawartość pobieranej paczki",
+      "evidence": "Część danych",
+      "references": [
+        "https://github.com/richzhang/PerceptualSimilarity/blob/master/LICENSE",
+        "https://files.pythonhosted.org/packages/c3/a2/c7f6ebf546f8f644edf0f999aa98ece106986a77a7b922316bf6414ff825/torchmetrics-1.9.0-py3-none-any.whl"
+      ]
+    },
+    {
+      "id": "asset:lpips-vgg",
+      "name": "LPIPS dla VGG (wagi kalibracji)",
+      "version": "TorchMetrics 1.9.0",
+      "license": "BSD-2-Clause",
+      "publisher": "Richard Zhang i współautorzy / Lightning",
+      "delivery": "Pobranie przy instalacji lub zawartość pobieranej paczki",
+      "evidence": "Część danych",
+      "references": [
+        "https://github.com/richzhang/PerceptualSimilarity/blob/master/LICENSE",
+        "https://files.pythonhosted.org/packages/c3/a2/c7f6ebf546f8f644edf0f999aa98ece106986a77a7b922316bf6414ff825/torchmetrics-1.9.0-py3-none-any.whl"
+      ]
+    },
+    {
+      "id": "asset:mpl-sample-bivariate-normal-npy",
+      "name": "Matplotlib sample_data / bivariate_normal.npy",
+      "version": "Koło Matplotlib 3.11.2",
+      "license": "Do ustalenia",
+      "publisher": "Nie wskazano w materiale",
+      "delivery": "W pobieranym kole dostawcy. Pomijane w aplikacji po zbudowaniu.",
+      "evidence": "Do ustalenia",
+      "references": [
+        "https://github.com/matplotlib/matplotlib/tree/main/lib/matplotlib/mpl-data/sample_data",
+        "https://github.com/matplotlib/matplotlib/blob/v3.11.2/lib/matplotlib/mpl-data/sample_data/axes_grid/bivariate_normal.npy",
+        "https://files.pythonhosted.org/packages/04/93/0d239bde12b308262265c2d98909b2f0ecad2b5deeae96241642e822e9c7/matplotlib-3.11.2-cp312-cp312-win_amd64.whl"
+      ]
+    },
+    {
+      "id": "asset:mpl-sample-data-x-x2-x3-csv",
+      "name": "Matplotlib sample_data / data_x_x2_x3.csv",
+      "version": "Koło Matplotlib 3.11.2",
+      "license": "Do ustalenia",
+      "publisher": "Nie wskazano w materiale",
+      "delivery": "W pobieranym kole dostawcy. Pomijane w aplikacji po zbudowaniu.",
+      "evidence": "Do ustalenia",
+      "references": [
+        "https://github.com/matplotlib/matplotlib/tree/main/lib/matplotlib/mpl-data/sample_data",
+        "https://github.com/matplotlib/matplotlib/blob/v3.11.2/lib/matplotlib/mpl-data/sample_data/data_x_x2_x3.csv",
+        "https://files.pythonhosted.org/packages/04/93/0d239bde12b308262265c2d98909b2f0ecad2b5deeae96241642e822e9c7/matplotlib-3.11.2-cp312-cp312-win_amd64.whl"
+      ]
+    },
+    {
+      "id": "asset:mpl-sample-eeg-dat",
+      "name": "Matplotlib sample_data / eeg.dat",
+      "version": "Koło Matplotlib 3.11.2",
+      "license": "Do ustalenia",
+      "publisher": "Nie wskazano w materiale",
+      "delivery": "W pobieranym kole dostawcy. Pomijane w aplikacji po zbudowaniu.",
+      "evidence": "Do ustalenia",
+      "references": [
+        "https://github.com/matplotlib/matplotlib/tree/main/lib/matplotlib/mpl-data/sample_data",
+        "https://github.com/matplotlib/matplotlib/blob/v3.11.2/lib/matplotlib/mpl-data/sample_data/eeg.dat",
+        "https://files.pythonhosted.org/packages/04/93/0d239bde12b308262265c2d98909b2f0ecad2b5deeae96241642e822e9c7/matplotlib-3.11.2-cp312-cp312-win_amd64.whl"
+      ]
+    },
+    {
+      "id": "asset:mpl-sample-embedding-in-wx3-xrc",
+      "name": "Matplotlib sample_data / embedding_in_wx3.xrc",
+      "version": "Koło Matplotlib 3.11.2",
+      "license": "Do ustalenia",
+      "publisher": "Nie wskazano w materiale",
+      "delivery": "W pobieranym kole dostawcy. Pomijane w aplikacji po zbudowaniu.",
+      "evidence": "Do ustalenia",
+      "references": [
+        "https://github.com/matplotlib/matplotlib/tree/main/lib/matplotlib/mpl-data/sample_data",
+        "https://github.com/matplotlib/matplotlib/blob/v3.11.2/lib/matplotlib/mpl-data/sample_data/embedding_in_wx3.xrc",
+        "https://files.pythonhosted.org/packages/04/93/0d239bde12b308262265c2d98909b2f0ecad2b5deeae96241642e822e9c7/matplotlib-3.11.2-cp312-cp312-win_amd64.whl"
+      ]
+    },
+    {
+      "id": "asset:mpl-sample-goog-npz",
+      "name": "Matplotlib sample_data / goog.npz",
+      "version": "Koło Matplotlib 3.11.2",
+      "license": "Do ustalenia",
+      "publisher": "Nie wskazano w materiale",
+      "delivery": "W pobieranym kole dostawcy. Pomijane w aplikacji po zbudowaniu.",
+      "evidence": "Do ustalenia",
+      "references": [
+        "https://github.com/matplotlib/matplotlib/tree/main/lib/matplotlib/mpl-data/sample_data",
+        "https://github.com/matplotlib/matplotlib/blob/v3.11.2/lib/matplotlib/mpl-data/sample_data/goog.npz",
+        "https://files.pythonhosted.org/packages/04/93/0d239bde12b308262265c2d98909b2f0ecad2b5deeae96241642e822e9c7/matplotlib-3.11.2-cp312-cp312-win_amd64.whl"
+      ]
+    },
+    {
+      "id": "asset:mpl-sample-grace-hopper-jpg",
+      "name": "Matplotlib sample_data / grace_hopper.jpg",
+      "version": "Koło Matplotlib 3.11.2",
+      "license": "Do ustalenia",
+      "publisher": "Nie wskazano w materiale",
+      "delivery": "W pobieranym kole dostawcy. Pomijane w aplikacji po zbudowaniu.",
+      "evidence": "Do ustalenia",
+      "references": [
+        "https://github.com/matplotlib/matplotlib/tree/main/lib/matplotlib/mpl-data/sample_data",
+        "https://github.com/matplotlib/matplotlib/blob/v3.11.2/lib/matplotlib/mpl-data/sample_data/grace_hopper.jpg",
+        "https://files.pythonhosted.org/packages/04/93/0d239bde12b308262265c2d98909b2f0ecad2b5deeae96241642e822e9c7/matplotlib-3.11.2-cp312-cp312-win_amd64.whl"
+      ]
+    },
+    {
+      "id": "asset:mpl-sample-jacksboro-fault-dem-npz",
+      "name": "Matplotlib sample_data / jacksboro_fault_dem.npz",
+      "version": "Koło Matplotlib 3.11.2",
+      "license": "Do ustalenia",
+      "publisher": "Nie wskazano w materiale",
+      "delivery": "W pobieranym kole dostawcy. Pomijane w aplikacji po zbudowaniu.",
+      "evidence": "Do ustalenia",
+      "references": [
+        "https://github.com/matplotlib/matplotlib/tree/main/lib/matplotlib/mpl-data/sample_data",
+        "https://github.com/matplotlib/matplotlib/blob/v3.11.2/lib/matplotlib/mpl-data/sample_data/jacksboro_fault_dem.npz",
+        "https://files.pythonhosted.org/packages/04/93/0d239bde12b308262265c2d98909b2f0ecad2b5deeae96241642e822e9c7/matplotlib-3.11.2-cp312-cp312-win_amd64.whl"
+      ]
+    },
+    {
+      "id": "asset:mpl-sample-logo2-png",
+      "name": "Matplotlib sample_data / logo2.png",
+      "version": "Koło Matplotlib 3.11.2",
+      "license": "Do ustalenia",
+      "publisher": "Nie wskazano w materiale",
+      "delivery": "W pobieranym kole dostawcy. Pomijane w aplikacji po zbudowaniu.",
+      "evidence": "Do ustalenia",
+      "references": [
+        "https://github.com/matplotlib/matplotlib/tree/main/lib/matplotlib/mpl-data/sample_data",
+        "https://github.com/matplotlib/matplotlib/blob/v3.11.2/lib/matplotlib/mpl-data/sample_data/logo2.png",
+        "https://files.pythonhosted.org/packages/04/93/0d239bde12b308262265c2d98909b2f0ecad2b5deeae96241642e822e9c7/matplotlib-3.11.2-cp312-cp312-win_amd64.whl"
+      ]
+    },
+    {
+      "id": "asset:mpl-sample-membrane-dat",
+      "name": "Matplotlib sample_data / membrane.dat",
+      "version": "Koło Matplotlib 3.11.2",
+      "license": "Do ustalenia",
+      "publisher": "Nie wskazano w materiale",
+      "delivery": "W pobieranym kole dostawcy. Pomijane w aplikacji po zbudowaniu.",
+      "evidence": "Do ustalenia",
+      "references": [
+        "https://github.com/matplotlib/matplotlib/tree/main/lib/matplotlib/mpl-data/sample_data",
+        "https://github.com/matplotlib/matplotlib/blob/v3.11.2/lib/matplotlib/mpl-data/sample_data/membrane.dat",
+        "https://files.pythonhosted.org/packages/04/93/0d239bde12b308262265c2d98909b2f0ecad2b5deeae96241642e822e9c7/matplotlib-3.11.2-cp312-cp312-win_amd64.whl"
+      ]
+    },
+    {
+      "id": "asset:mpl-sample-minduka-present-blue-pack-png",
+      "name": "Matplotlib sample_data / Minduka_Present_Blue_Pack.png",
+      "version": "Koło Matplotlib 3.11.2",
+      "license": "Do ustalenia",
+      "publisher": "Nie wskazano w materiale",
+      "delivery": "W pobieranym kole dostawcy. Pomijane w aplikacji po zbudowaniu.",
+      "evidence": "Do ustalenia",
+      "references": [
+        "https://github.com/matplotlib/matplotlib/tree/main/lib/matplotlib/mpl-data/sample_data",
+        "https://github.com/matplotlib/matplotlib/blob/v3.11.2/lib/matplotlib/mpl-data/sample_data/Minduka_Present_Blue_Pack.png",
+        "https://files.pythonhosted.org/packages/04/93/0d239bde12b308262265c2d98909b2f0ecad2b5deeae96241642e822e9c7/matplotlib-3.11.2-cp312-cp312-win_amd64.whl"
+      ]
+    },
+    {
+      "id": "asset:mpl-sample-msft-csv",
+      "name": "Matplotlib sample_data / msft.csv",
+      "version": "Koło Matplotlib 3.11.2",
+      "license": "Do ustalenia",
+      "publisher": "Nie wskazano w materiale",
+      "delivery": "W pobieranym kole dostawcy. Pomijane w aplikacji po zbudowaniu.",
+      "evidence": "Do ustalenia",
+      "references": [
+        "https://github.com/matplotlib/matplotlib/tree/main/lib/matplotlib/mpl-data/sample_data",
+        "https://github.com/matplotlib/matplotlib/blob/v3.11.2/lib/matplotlib/mpl-data/sample_data/msft.csv",
+        "https://files.pythonhosted.org/packages/04/93/0d239bde12b308262265c2d98909b2f0ecad2b5deeae96241642e822e9c7/matplotlib-3.11.2-cp312-cp312-win_amd64.whl"
+      ]
+    },
+    {
+      "id": "asset:mpl-sample-s1045-ima-gz",
+      "name": "Matplotlib sample_data / s1045.ima.gz",
+      "version": "Koło Matplotlib 3.11.2",
+      "license": "Do ustalenia",
+      "publisher": "Nie wskazano w materiale",
+      "delivery": "W pobieranym kole dostawcy. Pomijane w aplikacji po zbudowaniu.",
+      "evidence": "Do ustalenia",
+      "references": [
+        "https://github.com/matplotlib/matplotlib/tree/main/lib/matplotlib/mpl-data/sample_data",
+        "https://github.com/matplotlib/matplotlib/blob/v3.11.2/lib/matplotlib/mpl-data/sample_data/s1045.ima.gz",
+        "https://files.pythonhosted.org/packages/04/93/0d239bde12b308262265c2d98909b2f0ecad2b5deeae96241642e822e9c7/matplotlib-3.11.2-cp312-cp312-win_amd64.whl"
+      ]
+    },
+    {
+      "id": "asset:mpl-sample-stocks-csv",
+      "name": "Matplotlib sample_data / Stocks.csv",
+      "version": "Koło Matplotlib 3.11.2",
+      "license": "Do ustalenia",
+      "publisher": "Nie wskazano w materiale",
+      "delivery": "W pobieranym kole dostawcy. Pomijane w aplikacji po zbudowaniu.",
+      "evidence": "Do ustalenia",
+      "references": [
+        "https://github.com/matplotlib/matplotlib/tree/main/lib/matplotlib/mpl-data/sample_data",
+        "https://github.com/matplotlib/matplotlib/blob/v3.11.2/lib/matplotlib/mpl-data/sample_data/Stocks.csv",
+        "https://files.pythonhosted.org/packages/04/93/0d239bde12b308262265c2d98909b2f0ecad2b5deeae96241642e822e9c7/matplotlib-3.11.2-cp312-cp312-win_amd64.whl"
+      ]
+    },
+    {
+      "id": "asset:mpl-sample-topobathy-npz",
+      "name": "Matplotlib sample_data / topobathy.npz",
+      "version": "Koło Matplotlib 3.11.2",
+      "license": "Do ustalenia",
+      "publisher": "Nie wskazano w materiale",
+      "delivery": "W pobieranym kole dostawcy. Pomijane w aplikacji po zbudowaniu.",
+      "evidence": "Do ustalenia",
+      "references": [
+        "https://github.com/matplotlib/matplotlib/tree/main/lib/matplotlib/mpl-data/sample_data",
+        "https://github.com/matplotlib/matplotlib/blob/v3.11.2/lib/matplotlib/mpl-data/sample_data/topobathy.npz",
+        "https://files.pythonhosted.org/packages/04/93/0d239bde12b308262265c2d98909b2f0ecad2b5deeae96241642e822e9c7/matplotlib-3.11.2-cp312-cp312-win_amd64.whl"
+      ]
+    },
+    {
+      "id": "asset:pyannote-sample",
+      "name": "Próbka mowy i adnotacje pyannote.audio",
+      "version": "4.1.1",
+      "license": "Do ustalenia",
+      "publisher": "UNKNOWN (nagranie i adnotacje)",
+      "delivery": "W pobieranym kole dostawcy. Pomijane w aplikacji po zbudowaniu.",
+      "evidence": "Do ustalenia",
+      "references": [
+        "https://github.com/pyannote/pyannote-audio",
+        "https://raw.githubusercontent.com/pyannote/pyannote-audio/4.1.1/src/pyannote/audio/sample/__init__.py",
+        "https://files.pythonhosted.org/packages/14/00/25ba376e814755cd17957caebc89f5f53943eb87f3ca6b39fa4a2a1dcbcc/pyannote_audio-4.1.1-py3-none-any.whl"
+      ]
+    },
+    {
+      "id": "asset:silero",
+      "name": "Silero VAD v6 (ONNX)",
+      "version": "v6",
+      "license": "MIT",
+      "publisher": "Silero Team",
+      "delivery": "Pobranie przy instalacji lub zawartość pobieranej paczki",
+      "evidence": "Licencja ustalona",
+      "references": [
+        "https://github.com/snakers4/silero-vad/tree/v6.0",
+        "https://files.pythonhosted.org/packages/05/99/49ee85903dee060d9f08297b4a342e5e0bcfca2f027a07b4ee0a38ab13f9/faster_whisper-1.2.1-py3-none-any.whl"
+      ]
+    },
+    {
+      "id": "asset:stix",
+      "name": "STIX Fonts",
+      "version": "STIXGeneral 1.0.0 wg TTF",
+      "license": "OFL-1.1",
+      "publisher": "STI Pub Companies i autorzy części",
+      "delivery": "Pobranie przy instalacji lub zawartość pobieranej paczki",
+      "evidence": "Licencja ustalona",
+      "references": [
+        "https://github.com/matplotlib/matplotlib/tree/main/LICENSE",
+        "https://files.pythonhosted.org/packages/04/93/0d239bde12b308262265c2d98909b2f0ecad2b5deeae96241642e822e9c7/matplotlib-3.11.2-cp312-cp312-win_amd64.whl"
+      ]
+    },
+    {
+      "id": "asset:tz",
+      "name": "IANA Time Zone Database",
+      "version": "IANA 2026e · tzdata 2026.5",
+      "license": "Domena publiczna · dane IANA",
+      "publisher": "IANA i współautorzy",
+      "delivery": "Pobranie przy instalacji lub zawartość pobieranej paczki",
+      "evidence": "Licencja ustalona",
+      "references": [
+        "https://www.iana.org/time-zones",
+        "https://github.com/eggert/tz/blob/2026e/LICENSE",
+        "https://files.pythonhosted.org/packages/94/21/1e5995a1c920cce14e4bffae20c665ec10e7ed03ab25e006cd741092b718/tzdata-2026.5-py2.py3-none-any.whl"
+      ]
+    },
+    {
+      "id": "base:bielik-11b",
+      "name": "Bielik 11B v3.0 Instruct (model bazowy)",
+      "version": "Model bazowy wg karty pochodnej",
+      "license": "Apache-2.0",
+      "publisher": "SpeakLeash i ACK Cyfronet AGH",
+      "delivery": "Model wyjściowy",
+      "evidence": "Część danych",
+      "references": [
+        "https://huggingface.co/speakleash/Bielik-11B-v3.0-Instruct"
+      ]
+    },
+    {
+      "id": "base:bielik-4.5b",
+      "name": "Bielik 4.5B v3.0 Instruct (model bazowy)",
+      "version": "Model bazowy wg karty pochodnej",
+      "license": "Apache-2.0",
+      "publisher": "SpeakLeash i ACK Cyfronet AGH",
+      "delivery": "Model wyjściowy",
+      "evidence": "Część danych",
+      "references": [
+        "https://huggingface.co/speakleash/Bielik-4.5B-v3.0-Instruct"
+      ]
+    },
+    {
+      "id": "base:mistral-7b",
+      "name": "Mistral 7B Instruct v0.3 (model bazowy)",
+      "version": "Model bazowy wg karty pochodnej",
+      "license": "Apache-2.0",
+      "publisher": "Mistral AI",
+      "delivery": "Model wyjściowy",
+      "evidence": "Część danych",
+      "references": [
+        "https://huggingface.co/mistralai/Mistral-7B-Instruct-v0.3"
+      ]
+    },
+    {
+      "id": "base:mistral-nemo",
+      "name": "Mistral NeMo Instruct 2407 (model bazowy)",
+      "version": "Model bazowy wg karty pochodnej",
+      "license": "Apache-2.0",
+      "publisher": "Mistral AI i NVIDIA",
+      "delivery": "Model wyjściowy",
+      "evidence": "Część danych",
+      "references": [
+        "https://huggingface.co/mistralai/Mistral-Nemo-Instruct-2407"
+      ]
+    },
+    {
+      "id": "base:whisper-base",
+      "name": "OpenAI Whisper base (model bazowy)",
+      "version": "Model bazowy wg karty pochodnej",
+      "license": "MIT",
+      "publisher": "OpenAI",
+      "delivery": "Model wyjściowy",
+      "evidence": "Część danych",
+      "references": [
+        "https://github.com/openai/whisper#license"
+      ]
+    },
+    {
+      "id": "base:whisper-large-v2",
+      "name": "OpenAI Whisper large v2 (model bazowy)",
+      "version": "Model bazowy wg karty pochodnej",
+      "license": "MIT",
+      "publisher": "OpenAI",
+      "delivery": "Model wyjściowy",
+      "evidence": "Część danych",
+      "references": [
+        "https://github.com/openai/whisper#license"
+      ]
+    },
+    {
+      "id": "base:whisper-large-v3",
+      "name": "OpenAI Whisper large v3 (model bazowy)",
+      "version": "Model bazowy wg karty pochodnej",
+      "license": "MIT",
+      "publisher": "OpenAI",
+      "delivery": "Model wyjściowy",
+      "evidence": "Część danych",
+      "references": [
+        "https://github.com/openai/whisper#license"
+      ]
+    },
+    {
+      "id": "base:whisper-medium",
+      "name": "OpenAI Whisper medium (model bazowy)",
+      "version": "Model bazowy wg karty pochodnej",
+      "license": "MIT",
+      "publisher": "OpenAI",
+      "delivery": "Model wyjściowy",
+      "evidence": "Część danych",
+      "references": [
+        "https://github.com/openai/whisper#license"
+      ]
+    },
+    {
+      "id": "base:whisper-small",
+      "name": "OpenAI Whisper small (model bazowy)",
+      "version": "Model bazowy wg karty pochodnej",
+      "license": "MIT",
+      "publisher": "OpenAI",
+      "delivery": "Model wyjściowy",
+      "evidence": "Część danych",
+      "references": [
+        "https://github.com/openai/whisper#license"
+      ]
+    },
+    {
+      "id": "base:whisper-tiny",
+      "name": "OpenAI Whisper tiny (model bazowy)",
+      "version": "Model bazowy wg karty pochodnej",
+      "license": "MIT",
+      "publisher": "OpenAI",
+      "delivery": "Model wyjściowy",
+      "evidence": "Część danych",
+      "references": [
+        "https://github.com/openai/whisper#license"
+      ]
+    },
+    {
+      "id": "base:whisper-turbo",
+      "name": "OpenAI Whisper large v3 turbo (model bazowy)",
+      "version": "Model bazowy wg karty pochodnej",
+      "license": "MIT",
+      "publisher": "OpenAI",
+      "delivery": "Model wyjściowy",
+      "evidence": "Część danych",
+      "references": [
+        "https://github.com/openai/whisper#license"
+      ]
+    },
+    {
+      "id": "base:xlsr53",
+      "name": "Wav2Vec2 Large XLSR-53 (model bazowy)",
+      "version": "Model bazowy wg karty pochodnej",
+      "license": "Apache-2.0",
+      "publisher": "Meta",
+      "delivery": "Model wyjściowy",
+      "evidence": "Część danych",
+      "references": [
+        "https://huggingface.co/facebook/wav2vec2-large-xlsr-53"
+      ]
+    },
+    {
+      "id": "build:bootloader",
+      "name": "PyInstaller bootloader i dołączane haki runtime",
+      "version": "6.17.0 / hooks 2026.9",
+      "license": "GPL-2.0+ z wyjątkiem PyInstaller",
+      "publisher": "PyInstaller contributors",
+      "delivery": "Pobranie przy instalacji lub zawartość pobieranej paczki",
+      "evidence": "Licencja ustalona",
+      "references": [
+        "https://pyinstaller.org/en/v6.17.0/license.html"
+      ]
+    },
+    {
+      "id": "build:checkout",
+      "name": "actions/checkout",
+      "version": "9c091bb21b7c1c1d1991bb908d89e4e9dddfe3e0",
+      "license": "MIT",
+      "publisher": "GitHub",
+      "delivery": "Używany przy budowie",
+      "evidence": "Licencja ustalona",
+      "references": [
+        "https://github.com/actions/checkout/tree/9c091bb21b7c1c1d1991bb908d89e4e9dddfe3e0",
+        "https://raw.githubusercontent.com/actions/checkout/9c091bb21b7c1c1d1991bb908d89e4e9dddfe3e0/LICENSE"
+      ]
+    },
+    {
+      "id": "build:faster-whisper-audio",
+      "name": "faster-whisper — audio.py i kopia zapasowa",
+      "version": "1.2.1",
+      "license": "MIT",
+      "publisher": "SYSTRAN",
+      "delivery": "Adaptacja wykonywana lokalnie",
+      "evidence": "Licencja ustalona",
+      "references": [
+        "https://github.com/SYSTRAN/faster-whisper/tree/v1.2.1",
+        "https://github.com/SYSTRAN/faster-whisper/blob/v1.2.1/LICENSE"
+      ]
+    },
+    {
+      "id": "build:node",
+      "name": "Node.js",
+      "version": "Wersja instalacji wykonawcy CI",
+      "license": "MIT",
+      "publisher": "OpenJS Foundation i współautorzy",
+      "delivery": "Używany przy budowie",
+      "evidence": "Część danych",
+      "references": [
+        "https://github.com/nodejs/node"
+      ]
+    },
+    {
+      "id": "build:setup-python",
+      "name": "actions/setup-python",
+      "version": "6d4fd22b20465ccc0f7354476588e8df7c9ca0e0",
+      "license": "MIT",
+      "publisher": "GitHub",
+      "delivery": "Używany przy budowie",
+      "evidence": "Licencja ustalona",
+      "references": [
+        "https://github.com/actions/setup-python/tree/6d4fd22b20465ccc0f7354476588e8df7c9ca0e0",
+        "https://raw.githubusercontent.com/actions/setup-python/6d4fd22b20465ccc0f7354476588e8df7c9ca0e0/LICENSE"
+      ]
+    },
+    {
+      "id": "engine:ffmpeg",
+      "name": "FFmpeg i ffprobe CLI",
+      "version": "n8.1.3-27-g8dca1586f4",
+      "license": "LGPL-3.0-or-later",
+      "publisher": "FFmpeg / FFmpeg-Builds",
+      "delivery": "Pobranie przy instalacji lub zawartość pobieranej paczki",
+      "evidence": "Licencja ustalona",
+      "references": [
+        "https://github.com/FFmpeg/FFmpeg/blob/8dca1586f4/LICENSE.md",
+        "https://github.com/FFmpeg-Builds/FFmpeg-Builds/releases/download/autobuild-2026-10-31-12-59/ffmpeg-n8.1.3-27-g8dca1586f4-win64-lgpl-8.1.zip"
+      ]
+    },
+    {
+      "id": "engine:llama-cpu",
+      "name": "llama.cpp / ggml Windows CPU",
+      "version": "b11815",
+      "license": "MIT",
+      "publisher": "ggml-org",
+      "delivery": "Pobranie przy instalacji lub zawartość pobieranej paczki",
+      "evidence": "Licencja ustalona",
+      "references": [
+        "https://github.com/ggml-org/llama.cpp/releases/tag/b11815",
+        "https://github.com/ggml-org/llama.cpp/releases/download/b11815/llama-b11815-bin-win-cpu-x64.zip"
+      ]
+    },
+    {
+      "id": "engine:llama-cuda",
+      "name": "llama.cpp / ggml Windows CUDA",
+      "version": "b11815 CUDA 13.4",
+      "license": "MIT",
+      "publisher": "ggml-org",
+      "delivery": "Pobranie przy instalacji lub zawartość pobieranej paczki",
+      "evidence": "Licencja ustalona",
+      "references": [
+        "https://github.com/ggml-org/llama.cpp/releases/tag/b11815",
+        "https://github.com/ggml-org/llama.cpp/releases/download/b11815/llama-b11815-bin-win-cuda-13.4-x64.zip"
+      ]
+    },
+    {
+      "id": "ffdep:amf",
+      "name": "AMD AMF SDK (FFmpeg CLI)",
+      "version": "Rewizja skryptu budowy: 57ee0cfb0e1a08d9041f77435653794c1b012be0",
+      "license": "MIT",
+      "publisher": "Nie wskazano w materiale",
+      "delivery": "Pobranie przy instalacji lub zawartość pobieranej paczki",
+      "evidence": "Część danych",
+      "references": [
+        "https://github.com/FFmpeg-Builds/FFmpeg-Builds/tree/5031c6f",
+        "https://raw.githubusercontent.com/GPUOpen-LibrariesAndSDKs/AMF/57ee0cfb0e1a08d9041f77435653794c1b012be0/LICENSE.txt",
+        "https://github.com/FFmpeg-Builds/FFmpeg-Builds/releases/download/autobuild-2026-10-31-12-59/ffmpeg-n8.1.3-27-g8dca1586f4-win64-lgpl-8.1.zip"
+      ]
+    },
+    {
+      "id": "ffdep:chromaprint",
+      "name": "Chromaprint (FFmpeg CLI)",
+      "version": "Rewizja skryptu budowy: 3b38c100022bdfb49be7797c4828a476f1621d55",
+      "license": "MIT + LGPL 2.1",
+      "publisher": "Nie wskazano w materiale",
+      "delivery": "Pobranie przy instalacji lub zawartość pobieranej paczki",
+      "evidence": "Część danych",
+      "references": [
+        "https://github.com/FFmpeg-Builds/FFmpeg-Builds/tree/5031c6f",
+        "https://raw.githubusercontent.com/acoustid/chromaprint/3b38c100022bdfb49be7797c4828a476f1621d55/LICENSE.md",
+        "https://github.com/FFmpeg-Builds/FFmpeg-Builds/releases/download/autobuild-2026-10-31-12-59/ffmpeg-n8.1.3-27-g8dca1586f4-win64-lgpl-8.1.zip"
+      ]
+    },
+    {
+      "id": "ffdep:cuda-llvm",
+      "name": "CUDA code through LLVM (FFmpeg CLI)",
+      "version": "Rewizja skryptu budowy: f2053071ea93137255b6dcf42e9b4c9e0965a44e",
+      "license": "MIT · odczytany nagłówek",
+      "publisher": "Nie wskazano w materiale",
+      "delivery": "Pobranie przy instalacji lub zawartość pobieranej paczki",
+      "evidence": "Część danych",
+      "references": [
+        "https://github.com/FFmpeg-Builds/FFmpeg-Builds/tree/5031c6f",
+        "https://raw.githubusercontent.com/FFmpeg/nv-codec-headers/f2053071ea93137255b6dcf42e9b4c9e0965a44e/include/ffnvcodec/dynlink_cuda.h",
+        "https://github.com/FFmpeg-Builds/FFmpeg-Builds/releases/download/autobuild-2026-10-31-12-59/ffmpeg-n8.1.3-27-g8dca1586f4-win64-lgpl-8.1.zip"
+      ]
+    },
+    {
+      "id": "ffdep:ffnvcodec",
+      "name": "NVIDIA codec headers (FFmpeg CLI)",
+      "version": "Rewizja skryptu budowy: f2053071ea93137255b6dcf42e9b4c9e0965a44e",
+      "license": "MIT · odczytany nagłówek",
+      "publisher": "Nie wskazano w materiale",
+      "delivery": "Pobranie przy instalacji lub zawartość pobieranej paczki",
+      "evidence": "Część danych",
+      "references": [
+        "https://github.com/FFmpeg-Builds/FFmpeg-Builds/tree/5031c6f",
+        "https://raw.githubusercontent.com/FFmpeg/nv-codec-headers/f2053071ea93137255b6dcf42e9b4c9e0965a44e/include/ffnvcodec/nvEncodeAPI.h",
+        "https://github.com/FFmpeg-Builds/FFmpeg-Builds/releases/download/autobuild-2026-10-31-12-59/ffmpeg-n8.1.3-27-g8dca1586f4-win64-lgpl-8.1.zip"
+      ]
+    },
+    {
+      "id": "ffdep:fontconfig",
+      "name": "Fontconfig (FFmpeg CLI)",
+      "version": "Rewizja skryptu budowy: b25ffeabd15b76f86c0c6736f6df2f1b89858010",
+      "license": "MIT",
+      "publisher": "Nie wskazano w materiale",
+      "delivery": "Pobranie przy instalacji lub zawartość pobieranej paczki",
+      "evidence": "Część danych",
+      "references": [
+        "https://github.com/FFmpeg-Builds/FFmpeg-Builds/tree/5031c6f",
+        "https://gitlab.freedesktop.org/fontconfig/fontconfig/-/raw/b25ffeabd15b76f86c0c6736f6df2f1b89858010/COPYING",
+        "https://github.com/FFmpeg-Builds/FFmpeg-Builds/releases/download/autobuild-2026-10-31-12-59/ffmpeg-n8.1.3-27-g8dca1586f4-win64-lgpl-8.1.zip"
+      ]
+    },
+    {
+      "id": "ffdep:gmp",
+      "name": "GMP (FFmpeg CLI)",
+      "version": "Rewizja skryptu budowy: 5c3e9a9d52b697cab7b7d26a53972a3bf922d59a",
+      "license": "LGPL-3.0+ lub GPL-2.0+",
+      "publisher": "Nie wskazano w materiale",
+      "delivery": "Pobranie przy instalacji lub zawartość pobieranej paczki",
+      "evidence": "Część danych",
+      "references": [
+        "https://github.com/FFmpeg-Builds/FFmpeg-Builds/tree/5031c6f",
+        "https://raw.githubusercontent.com/BtbN/gmplib/5c3e9a9d52b697cab7b7d26a53972a3bf922d59a/README",
+        "https://github.com/FFmpeg-Builds/FFmpeg-Builds/releases/download/autobuild-2026-10-31-12-59/ffmpeg-n8.1.3-27-g8dca1586f4-win64-lgpl-8.1.zip"
+      ]
+    },
+    {
+      "id": "ffdep:iconv",
+      "name": "iconv (FFmpeg CLI)",
+      "version": "Rewizja skryptu budowy: b5a1735e02bf43ee6e490fcf9395e8abc8d32432",
+      "license": "LGPL-2.1-or-later",
+      "publisher": "Nie wskazano w materiale",
+      "delivery": "Pobranie przy instalacji lub zawartość pobieranej paczki",
+      "evidence": "Część danych",
+      "references": [
+        "https://github.com/FFmpeg-Builds/FFmpeg-Builds/tree/5031c6f",
+        "https://cgit.git.savannah.gnu.org/cgit/libiconv.git/plain/lib/iconv.c?h=b5a1735e02bf43ee6e490fcf9395e8abc8d32432",
+        "https://github.com/FFmpeg-Builds/FFmpeg-Builds/releases/download/autobuild-2026-10-31-12-59/ffmpeg-n8.1.3-27-g8dca1586f4-win64-lgpl-8.1.zip"
+      ]
+    },
+    {
+      "id": "ffdep:lcms2",
+      "name": "Little CMS 2 w osobnym FFmpeg",
+      "version": "Kompilacja FFmpeg 8dca1586f4",
+      "license": "MIT",
+      "publisher": "Marti Maria i współtwórcy",
+      "delivery": "Pobranie przy instalacji lub zawartość pobieranej paczki",
+      "evidence": "Część danych",
+      "references": [
+        "https://github.com/FFmpeg-Builds/FFmpeg-Builds/tree/5031c6f",
+        "https://raw.githubusercontent.com/mm2/Little-CMS/master/COPYING"
+      ]
+    },
+    {
+      "id": "ffdep:libaom",
+      "name": "libaom (FFmpeg CLI)",
+      "version": "Rewizja skryptu budowy: 9ace39e02a34992b83fc7f7f2bfbbd2e79348c74",
+      "license": "BSD-2-Clause",
+      "publisher": "Nie wskazano w materiale",
+      "delivery": "Pobranie przy instalacji lub zawartość pobieranej paczki",
+      "evidence": "Część danych",
+      "references": [
+        "https://github.com/FFmpeg-Builds/FFmpeg-Builds/tree/5031c6f",
+        "https://aomedia.googlesource.com/aom/+/9ace39e02a34992b83fc7f7f2bfbbd2e79348c74/LICENSE?format=TEXT",
+        "https://github.com/FFmpeg-Builds/FFmpeg-Builds/releases/download/autobuild-2026-10-31-12-59/ffmpeg-n8.1.3-27-g8dca1586f4-win64-lgpl-8.1.zip"
+      ]
+    },
+    {
+      "id": "ffdep:libaribb24",
+      "name": "libaribb24 (FFmpeg CLI)",
+      "version": "Rewizja skryptu budowy: 5e9be272f96e00f15a2f3c5f8ba7e124862aec38",
+      "license": "LGPL-2.1+ / tekst LGPL 3.0",
+      "publisher": "Nie wskazano w materiale",
+      "delivery": "Pobranie przy instalacji lub zawartość pobieranej paczki",
+      "evidence": "Część danych",
+      "references": [
+        "https://github.com/FFmpeg-Builds/FFmpeg-Builds/tree/5031c6f",
+        "https://raw.githubusercontent.com/nkoriyama/aribb24/5e9be272f96e00f15a2f3c5f8ba7e124862aec38/src/aribb24.c",
+        "https://github.com/FFmpeg-Builds/FFmpeg-Builds/releases/download/autobuild-2026-10-31-12-59/ffmpeg-n8.1.3-27-g8dca1586f4-win64-lgpl-8.1.zip"
+      ]
+    },
+    {
+      "id": "ffdep:libaribcaption",
+      "name": "libaribcaption (FFmpeg CLI)",
+      "version": "Rewizja skryptu budowy: 37dde0f32652c32aa98bf92278944d1cfb2e7354",
+      "license": "MIT",
+      "publisher": "Nie wskazano w materiale",
+      "delivery": "Pobranie przy instalacji lub zawartość pobieranej paczki",
+      "evidence": "Część danych",
+      "references": [
+        "https://github.com/FFmpeg-Builds/FFmpeg-Builds/tree/5031c6f",
+        "https://raw.githubusercontent.com/xqq/libaribcaption/37dde0f32652c32aa98bf92278944d1cfb2e7354/LICENSE",
+        "https://github.com/FFmpeg-Builds/FFmpeg-Builds/releases/download/autobuild-2026-10-31-12-59/ffmpeg-n8.1.3-27-g8dca1586f4-win64-lgpl-8.1.zip"
+      ]
+    },
+    {
+      "id": "ffdep:libass",
+      "name": "libass (FFmpeg CLI)",
+      "version": "Rewizja skryptu budowy: f61db567e6593df3470e91594bcd4ad2d0473aff",
+      "license": "ISC",
+      "publisher": "Nie wskazano w materiale",
+      "delivery": "Pobranie przy instalacji lub zawartość pobieranej paczki",
+      "evidence": "Część danych",
+      "references": [
+        "https://github.com/libass/libass",
+        "https://raw.githubusercontent.com/libass/libass/f61db567e6593df3470e91594bcd4ad2d0473aff/COPYING",
+        "https://github.com/FFmpeg-Builds/FFmpeg-Builds/releases/download/autobuild-2026-10-31-12-59/ffmpeg-n8.1.3-27-g8dca1586f4-win64-lgpl-8.1.zip"
+      ]
+    },
+    {
+      "id": "ffdep:libbluray",
+      "name": "libbluray (FFmpeg CLI)",
+      "version": "Rewizja skryptu budowy: f33a738fd7bb8b5e1148b0a5424778db7342450b",
+      "license": "LGPL 2.1 · tekst w źródłach",
+      "publisher": "Nie wskazano w materiale",
+      "delivery": "Pobranie przy instalacji lub zawartość pobieranej paczki",
+      "evidence": "Część danych",
+      "references": [
+        "https://github.com/FFmpeg-Builds/FFmpeg-Builds/tree/5031c6f",
+        "https://code.videolan.org/videolan/libbluray/-/raw/f33a738fd7bb8b5e1148b0a5424778db7342450b/COPYING",
+        "https://github.com/FFmpeg-Builds/FFmpeg-Builds/releases/download/autobuild-2026-10-31-12-59/ffmpeg-n8.1.3-27-g8dca1586f4-win64-lgpl-8.1.zip"
+      ]
+    },
+    {
+      "id": "ffdep:libdav1d",
+      "name": "libdav1d (FFmpeg CLI)",
+      "version": "Rewizja skryptu budowy: b8b2d726b4b78a2fb174cb45baff441b5969672c",
+      "license": "BSD-2-Clause",
+      "publisher": "Nie wskazano w materiale",
+      "delivery": "Pobranie przy instalacji lub zawartość pobieranej paczki",
+      "evidence": "Część danych",
+      "references": [
+        "https://code.videolan.org/videolan/dav1d",
+        "https://code.videolan.org/videolan/dav1d/-/raw/b8b2d726b4b78a2fb174cb45baff441b5969672c/COPYING",
+        "https://github.com/FFmpeg-Builds/FFmpeg-Builds/releases/download/autobuild-2026-10-31-12-59/ffmpeg-n8.1.3-27-g8dca1586f4-win64-lgpl-8.1.zip"
+      ]
+    },
+    {
+      "id": "ffdep:libfreetype",
+      "name": "libfreetype (FFmpeg CLI)",
+      "version": "Rewizja skryptu budowy: 4ba7c3d82ab8b3cc80b869337d2c2b1913c5e415",
+      "license": "FTL OR GPL-2.0-only",
+      "publisher": "Nie wskazano w materiale",
+      "delivery": "Pobranie przy instalacji lub zawartość pobieranej paczki",
+      "evidence": "Część danych",
+      "references": [
+        "https://freetype.org/license.html",
+        "https://github.com/FFmpeg-Builds/FFmpeg-Builds/blob/5031c6f/scripts.d/45-fonts/50-freetype.sh",
+        "https://github.com/FFmpeg-Builds/FFmpeg-Builds/releases/download/autobuild-2026-10-31-12-59/ffmpeg-n8.1.3-27-g8dca1586f4-win64-lgpl-8.1.zip"
+      ]
+    },
+    {
+      "id": "ffdep:libfribidi",
+      "name": "libfribidi (FFmpeg CLI)",
+      "version": "Rewizja skryptu budowy: d2f3e1f4946e7cef9789e1c3ebdb4a60d4314c7f",
+      "license": "LGPL-2.1-or-later",
+      "publisher": "Nie wskazano w materiale",
+      "delivery": "Pobranie przy instalacji lub zawartość pobieranej paczki",
+      "evidence": "Część danych",
+      "references": [
+        "https://github.com/FFmpeg-Builds/FFmpeg-Builds/tree/5031c6f",
+        "https://raw.githubusercontent.com/fribidi/fribidi/d2f3e1f4946e7cef9789e1c3ebdb4a60d4314c7f/lib/fribidi.c",
+        "https://github.com/FFmpeg-Builds/FFmpeg-Builds/releases/download/autobuild-2026-10-31-12-59/ffmpeg-n8.1.3-27-g8dca1586f4-win64-lgpl-8.1.zip"
+      ]
+    },
+    {
+      "id": "ffdep:libgme",
+      "name": "libgme (FFmpeg CLI)",
+      "version": "Rewizja skryptu budowy: f68963b1de0633149b05732113d3c3113c6f63a1",
+      "license": "LGPL-2.1-or-later",
+      "publisher": "Nie wskazano w materiale",
+      "delivery": "Pobranie przy instalacji lub zawartość pobieranej paczki",
+      "evidence": "Część danych",
+      "references": [
+        "https://github.com/FFmpeg-Builds/FFmpeg-Builds/tree/5031c6f",
+        "https://raw.githubusercontent.com/libgme/game-music-emu/f68963b1de0633149b05732113d3c3113c6f63a1/gme/gme.cpp",
+        "https://github.com/FFmpeg-Builds/FFmpeg-Builds/releases/download/autobuild-2026-10-31-12-59/ffmpeg-n8.1.3-27-g8dca1586f4-win64-lgpl-8.1.zip"
+      ]
+    },
+    {
+      "id": "ffdep:libgomp",
+      "name": "GNU libgomp w osobnym FFmpeg",
+      "version": "Kompilacja FFmpeg 8dca1586f4",
+      "license": "GPL 3+ z wyjątkiem GCC 3.1",
+      "publisher": "Free Software Foundation i współtwórcy",
+      "delivery": "Pobranie przy instalacji lub zawartość pobieranej paczki",
+      "evidence": "Część danych",
+      "references": [
+        "https://github.com/FFmpeg-Builds/FFmpeg-Builds/tree/5031c6f",
+        "https://raw.githubusercontent.com/gcc-mirror/gcc/master/libgomp/libgomp.h"
+      ]
+    },
+    {
+      "id": "ffdep:libharfbuzz",
+      "name": "libharfbuzz (FFmpeg CLI)",
+      "version": "Rewizja skryptu budowy: 75d8ac5d2313842550174eaab0cbaf653c8f2f77",
+      "license": "MIT",
+      "publisher": "Nie wskazano w materiale",
+      "delivery": "Pobranie przy instalacji lub zawartość pobieranej paczki",
+      "evidence": "Część danych",
+      "references": [
+        "https://github.com/harfbuzz/harfbuzz",
+        "https://raw.githubusercontent.com/harfbuzz/harfbuzz/75d8ac5d2313842550174eaab0cbaf653c8f2f77/COPYING",
+        "https://github.com/FFmpeg-Builds/FFmpeg-Builds/releases/download/autobuild-2026-10-31-12-59/ffmpeg-n8.1.3-27-g8dca1586f4-win64-lgpl-8.1.zip"
+      ]
+    },
+    {
+      "id": "ffdep:libjxl",
+      "name": "libjxl (FFmpeg CLI)",
+      "version": "Rewizja skryptu budowy: e47d2a2b5bb418f2947ce07f36cb048861db3820",
+      "license": "BSD-3-Clause",
+      "publisher": "Nie wskazano w materiale",
+      "delivery": "Pobranie przy instalacji lub zawartość pobieranej paczki",
+      "evidence": "Część danych",
+      "references": [
+        "https://github.com/FFmpeg-Builds/FFmpeg-Builds/tree/5031c6f",
+        "https://raw.githubusercontent.com/libjxl/libjxl/e47d2a2b5bb418f2947ce07f36cb048861db3820/LICENSE",
+        "https://github.com/FFmpeg-Builds/FFmpeg-Builds/releases/download/autobuild-2026-10-31-12-59/ffmpeg-n8.1.3-27-g8dca1586f4-win64-lgpl-8.1.zip"
+      ]
+    },
+    {
+      "id": "ffdep:libkvazaar",
+      "name": "libkvazaar (FFmpeg CLI)",
+      "version": "Rewizja skryptu budowy: 1f11f9ae33ef0cbe48a7d335b7144af1ecfe8092",
+      "license": "BSD-3-Clause",
+      "publisher": "Nie wskazano w materiale",
+      "delivery": "Pobranie przy instalacji lub zawartość pobieranej paczki",
+      "evidence": "Część danych",
+      "references": [
+        "https://github.com/FFmpeg-Builds/FFmpeg-Builds/tree/5031c6f",
+        "https://raw.githubusercontent.com/ultravideo/kvazaar/1f11f9ae33ef0cbe48a7d335b7144af1ecfe8092/LICENSE",
+        "https://github.com/FFmpeg-Builds/FFmpeg-Builds/releases/download/autobuild-2026-10-31-12-59/ffmpeg-n8.1.3-27-g8dca1586f4-win64-lgpl-8.1.zip"
+      ]
+    },
+    {
+      "id": "ffdep:liblcevc-dec",
+      "name": "liblcevc-dec (FFmpeg CLI)",
+      "version": "Rewizja skryptu budowy: 741fb7c869cf61012f7dcebfcd9e56981198c78b",
+      "license": "BSD-3-Clause-Clear + nota",
+      "publisher": "Nie wskazano w materiale",
+      "delivery": "Pobranie przy instalacji lub zawartość pobieranej paczki",
+      "evidence": "Część danych",
+      "references": [
+        "https://github.com/FFmpeg-Builds/FFmpeg-Builds/tree/5031c6f",
+        "https://raw.githubusercontent.com/v-novaltd/LCEVCdec/741fb7c869cf61012f7dcebfcd9e56981198c78b/COPYING",
+        "https://github.com/FFmpeg-Builds/FFmpeg-Builds/releases/download/autobuild-2026-10-31-12-59/ffmpeg-n8.1.3-27-g8dca1586f4-win64-lgpl-8.1.zip"
+      ]
+    },
+    {
+      "id": "ffdep:libmp3lame",
+      "name": "libmp3lame (FFmpeg CLI)",
+      "version": "Wersja nieustalona — kompilacja 8dca1586f4",
+      "license": "LGPL-2.0-or-later",
+      "publisher": "Nie wskazano w materiale",
+      "delivery": "Pobranie przy instalacji lub zawartość pobieranej paczki",
+      "evidence": "Część danych",
+      "references": [
+        "https://lame.sourceforge.io/",
+        "https://github.com/FFmpeg-Builds/FFmpeg-Builds/blob/5031c6f/scripts.d/50-libmp3lame.sh",
+        "https://github.com/FFmpeg-Builds/FFmpeg-Builds/releases/download/autobuild-2026-10-31-12-59/ffmpeg-n8.1.3-27-g8dca1586f4-win64-lgpl-8.1.zip"
+      ]
+    },
+    {
+      "id": "ffdep:liboapv",
+      "name": "liboapv (FFmpeg CLI)",
+      "version": "Rewizja skryptu budowy: b4ff69856b4c3e8849df431ee3db54fd535f9bf3",
+      "license": "BSD-3-Clause",
+      "publisher": "Nie wskazano w materiale",
+      "delivery": "Pobranie przy instalacji lub zawartość pobieranej paczki",
+      "evidence": "Część danych",
+      "references": [
+        "https://github.com/FFmpeg-Builds/FFmpeg-Builds/tree/5031c6f",
+        "https://raw.githubusercontent.com/AcademySoftwareFoundation/openapv/b4ff69856b4c3e8849df431ee3db54fd535f9bf3/LICENSE",
+        "https://github.com/FFmpeg-Builds/FFmpeg-Builds/releases/download/autobuild-2026-10-31-12-59/ffmpeg-n8.1.3-27-g8dca1586f4-win64-lgpl-8.1.zip"
+      ]
+    },
+    {
+      "id": "ffdep:libopencore-amrnb",
+      "name": "libopencore-amrnb (FFmpeg CLI)",
+      "version": "Rewizja skryptu budowy: 7dba8c32238418ce0b316a852b2224df586ca896",
+      "license": "Apache-2.0",
+      "publisher": "Nie wskazano w materiale",
+      "delivery": "Pobranie przy instalacji lub zawartość pobieranej paczki",
+      "evidence": "Część danych",
+      "references": [
+        "https://github.com/FFmpeg-Builds/FFmpeg-Builds/tree/5031c6f",
+        "https://sourceforge.net/p/opencore-amr/code/ci/7dba8c32238418ce0b316a852b2224df586ca896/tree/LICENSE?format=raw",
+        "https://github.com/FFmpeg-Builds/FFmpeg-Builds/releases/download/autobuild-2026-10-31-12-59/ffmpeg-n8.1.3-27-g8dca1586f4-win64-lgpl-8.1.zip"
+      ]
+    },
+    {
+      "id": "ffdep:libopencore-amrwb",
+      "name": "libopencore-amrwb (FFmpeg CLI)",
+      "version": "Rewizja skryptu budowy: 7dba8c32238418ce0b316a852b2224df586ca896",
+      "license": "Apache-2.0",
+      "publisher": "Nie wskazano w materiale",
+      "delivery": "Pobranie przy instalacji lub zawartość pobieranej paczki",
+      "evidence": "Część danych",
+      "references": [
+        "https://github.com/FFmpeg-Builds/FFmpeg-Builds/tree/5031c6f",
+        "https://sourceforge.net/p/opencore-amr/code/ci/7dba8c32238418ce0b316a852b2224df586ca896/tree/LICENSE?format=raw",
+        "https://github.com/FFmpeg-Builds/FFmpeg-Builds/releases/download/autobuild-2026-10-31-12-59/ffmpeg-n8.1.3-27-g8dca1586f4-win64-lgpl-8.1.zip"
+      ]
+    },
+    {
+      "id": "ffdep:libopenh264",
+      "name": "libopenh264 (FFmpeg CLI)",
+      "version": "Rewizja skryptu budowy: 1bca62311e447fd9c39fc93de2c4b96cd5ce971c",
+      "license": "BSD-2-Clause",
+      "publisher": "Nie wskazano w materiale",
+      "delivery": "Pobranie przy instalacji lub zawartość pobieranej paczki",
+      "evidence": "Część danych",
+      "references": [
+        "https://github.com/FFmpeg-Builds/FFmpeg-Builds/tree/5031c6f",
+        "https://raw.githubusercontent.com/cisco/openh264/1bca62311e447fd9c39fc93de2c4b96cd5ce971c/LICENSE",
+        "https://github.com/FFmpeg-Builds/FFmpeg-Builds/releases/download/autobuild-2026-10-31-12-59/ffmpeg-n8.1.3-27-g8dca1586f4-win64-lgpl-8.1.zip"
+      ]
+    },
+    {
+      "id": "ffdep:libopenjpeg",
+      "name": "libopenjpeg (FFmpeg CLI)",
+      "version": "Rewizja skryptu budowy: 8314119b067c0fc77834731168daaebd379fdb12",
+      "license": "BSD-2-Clause",
+      "publisher": "Nie wskazano w materiale",
+      "delivery": "Pobranie przy instalacji lub zawartość pobieranej paczki",
+      "evidence": "Część danych",
+      "references": [
+        "https://github.com/FFmpeg-Builds/FFmpeg-Builds/tree/5031c6f",
+        "https://raw.githubusercontent.com/uclouvain/openjpeg/8314119b067c0fc77834731168daaebd379fdb12/LICENSE",
+        "https://github.com/FFmpeg-Builds/FFmpeg-Builds/releases/download/autobuild-2026-10-31-12-59/ffmpeg-n8.1.3-27-g8dca1586f4-win64-lgpl-8.1.zip"
+      ]
+    },
+    {
+      "id": "ffdep:libopenmpt",
+      "name": "libopenmpt (FFmpeg CLI)",
+      "version": "Rewizja skryptu budowy: 3ee3c8000b45886703816fd027369ab6ad6fc6cb",
+      "license": "BSD-3-Clause",
+      "publisher": "Nie wskazano w materiale",
+      "delivery": "Pobranie przy instalacji lub zawartość pobieranej paczki",
+      "evidence": "Część danych",
+      "references": [
+        "https://github.com/FFmpeg-Builds/FFmpeg-Builds/tree/5031c6f",
+        "https://raw.githubusercontent.com/OpenMPT/openmpt/3ee3c8000b45886703816fd027369ab6ad6fc6cb/LICENSE",
+        "https://github.com/FFmpeg-Builds/FFmpeg-Builds/releases/download/autobuild-2026-10-31-12-59/ffmpeg-n8.1.3-27-g8dca1586f4-win64-lgpl-8.1.zip"
+      ]
+    },
+    {
+      "id": "ffdep:libopus",
+      "name": "libopus (FFmpeg CLI)",
+      "version": "Rewizja skryptu budowy: a8b2545eec71e0f53ecead2d583e7b6baa42684d",
+      "license": "BSD-3-Clause",
+      "publisher": "Nie wskazano w materiale",
+      "delivery": "Pobranie przy instalacji lub zawartość pobieranej paczki",
+      "evidence": "Część danych",
+      "references": [
+        "https://github.com/xiph/opus",
+        "https://raw.githubusercontent.com/xiph/opus/a8b2545eec71e0f53ecead2d583e7b6baa42684d/COPYING",
+        "https://github.com/FFmpeg-Builds/FFmpeg-Builds/releases/download/autobuild-2026-10-31-12-59/ffmpeg-n8.1.3-27-g8dca1586f4-win64-lgpl-8.1.zip"
+      ]
+    },
+    {
+      "id": "ffdep:libplacebo",
+      "name": "libplacebo (FFmpeg CLI)",
+      "version": "Rewizja skryptu budowy: 275f7dea27924cdd34ab2e6c20e448b6bc4fab65",
+      "license": "LGPL-2.1-or-later",
+      "publisher": "Nie wskazano w materiale",
+      "delivery": "Pobranie przy instalacji lub zawartość pobieranej paczki",
+      "evidence": "Część danych",
+      "references": [
+        "https://github.com/FFmpeg-Builds/FFmpeg-Builds/tree/5031c6f",
+        "https://code.videolan.org/videolan/libplacebo/-/raw/275f7dea27924cdd34ab2e6c20e448b6bc4fab65/README.md",
+        "https://github.com/FFmpeg-Builds/FFmpeg-Builds/releases/download/autobuild-2026-10-31-12-59/ffmpeg-n8.1.3-27-g8dca1586f4-win64-lgpl-8.1.zip"
+      ]
+    },
+    {
+      "id": "ffdep:librav1e",
+      "name": "librav1e (FFmpeg CLI)",
+      "version": "Rewizja skryptu budowy: 31435de9d76fddd38f6dcc31d4014574cebb2092",
+      "license": "BSD-2-Clause",
+      "publisher": "Nie wskazano w materiale",
+      "delivery": "Pobranie przy instalacji lub zawartość pobieranej paczki",
+      "evidence": "Część danych",
+      "references": [
+        "https://github.com/FFmpeg-Builds/FFmpeg-Builds/tree/5031c6f",
+        "https://raw.githubusercontent.com/xiph/rav1e/31435de9d76fddd38f6dcc31d4014574cebb2092/LICENSE",
+        "https://github.com/FFmpeg-Builds/FFmpeg-Builds/releases/download/autobuild-2026-10-31-12-59/ffmpeg-n8.1.3-27-g8dca1586f4-win64-lgpl-8.1.zip"
+      ]
+    },
+    {
+      "id": "ffdep:librist",
+      "name": "librist (FFmpeg CLI)",
+      "version": "Rewizja skryptu budowy: 47ad5513d1aa0adb692d78f635512e7fa123f06e",
+      "license": "BSD-2-Clause",
+      "publisher": "Nie wskazano w materiale",
+      "delivery": "Pobranie przy instalacji lub zawartość pobieranej paczki",
+      "evidence": "Część danych",
+      "references": [
+        "https://github.com/FFmpeg-Builds/FFmpeg-Builds/tree/5031c6f",
+        "https://code.videolan.org/rist/librist/-/raw/47ad5513d1aa0adb692d78f635512e7fa123f06e/COPYING",
+        "https://github.com/FFmpeg-Builds/FFmpeg-Builds/releases/download/autobuild-2026-10-31-12-59/ffmpeg-n8.1.3-27-g8dca1586f4-win64-lgpl-8.1.zip"
+      ]
+    },
+    {
+      "id": "ffdep:librsvg",
+      "name": "librsvg (FFmpeg CLI)",
+      "version": "Rewizja skryptu budowy: 0c074d0a25adefd65843067306f9bc1fb609f68f",
+      "license": "LGPL 2.1 · tekst w źródłach",
+      "publisher": "Nie wskazano w materiale",
+      "delivery": "Pobranie przy instalacji lub zawartość pobieranej paczki",
+      "evidence": "Część danych",
+      "references": [
+        "https://github.com/FFmpeg-Builds/FFmpeg-Builds/tree/5031c6f",
+        "https://raw.githubusercontent.com/GNOME/librsvg/0c074d0a25adefd65843067306f9bc1fb609f68f/COPYING.LIB",
+        "https://github.com/FFmpeg-Builds/FFmpeg-Builds/releases/download/autobuild-2026-10-31-12-59/ffmpeg-n8.1.3-27-g8dca1586f4-win64-lgpl-8.1.zip"
+      ]
+    },
+    {
+      "id": "ffdep:libshaderc",
+      "name": "libshaderc (FFmpeg CLI)",
+      "version": "Rewizja skryptu budowy: 2737994b552137a85545f956e303d620e6ff232c",
+      "license": "Apache-2.0",
+      "publisher": "Nie wskazano w materiale",
+      "delivery": "Pobranie przy instalacji lub zawartość pobieranej paczki",
+      "evidence": "Część danych",
+      "references": [
+        "https://github.com/FFmpeg-Builds/FFmpeg-Builds/tree/5031c6f",
+        "https://raw.githubusercontent.com/google/shaderc/2737994b552137a85545f956e303d620e6ff232c/LICENSE",
+        "https://github.com/FFmpeg-Builds/FFmpeg-Builds/releases/download/autobuild-2026-10-31-12-59/ffmpeg-n8.1.3-27-g8dca1586f4-win64-lgpl-8.1.zip"
+      ]
+    },
+    {
+      "id": "ffdep:libsnappy",
+      "name": "libsnappy (FFmpeg CLI)",
+      "version": "Rewizja skryptu budowy: 946606459314e55d029c85f9a8c46f8809467f0f",
+      "license": "BSD-3-Clause",
+      "publisher": "Nie wskazano w materiale",
+      "delivery": "Pobranie przy instalacji lub zawartość pobieranej paczki",
+      "evidence": "Część danych",
+      "references": [
+        "https://github.com/FFmpeg-Builds/FFmpeg-Builds/tree/5031c6f",
+        "https://raw.githubusercontent.com/google/snappy/946606459314e55d029c85f9a8c46f8809467f0f/COPYING",
+        "https://github.com/FFmpeg-Builds/FFmpeg-Builds/releases/download/autobuild-2026-10-31-12-59/ffmpeg-n8.1.3-27-g8dca1586f4-win64-lgpl-8.1.zip"
+      ]
+    },
+    {
+      "id": "ffdep:libsoxr",
+      "name": "libsoxr (FFmpeg CLI)",
+      "version": "Rewizja skryptu budowy: 945b592b70470e29f917f4de89b4281fbbd540c0",
+      "license": "LGPL-2.1-or-later",
+      "publisher": "Nie wskazano w materiale",
+      "delivery": "Pobranie przy instalacji lub zawartość pobieranej paczki",
+      "evidence": "Część danych",
+      "references": [
+        "https://github.com/FFmpeg-Builds/FFmpeg-Builds/tree/5031c6f",
+        "https://raw.githubusercontent.com/chirlu/soxr/945b592b70470e29f917f4de89b4281fbbd540c0/LICENCE",
+        "https://github.com/FFmpeg-Builds/FFmpeg-Builds/releases/download/autobuild-2026-10-31-12-59/ffmpeg-n8.1.3-27-g8dca1586f4-win64-lgpl-8.1.zip"
+      ]
+    },
+    {
+      "id": "ffdep:libsrt",
+      "name": "libsrt (FFmpeg CLI)",
+      "version": "Rewizja skryptu budowy: 9f2390232a8256ed4c72a5418c2b2777c49ad737",
+      "license": "MPL-2.0",
+      "publisher": "Nie wskazano w materiale",
+      "delivery": "Pobranie przy instalacji lub zawartość pobieranej paczki",
+      "evidence": "Część danych",
+      "references": [
+        "https://github.com/FFmpeg-Builds/FFmpeg-Builds/tree/5031c6f",
+        "https://raw.githubusercontent.com/Haivision/srt/9f2390232a8256ed4c72a5418c2b2777c49ad737/LICENSE",
+        "https://github.com/FFmpeg-Builds/FFmpeg-Builds/releases/download/autobuild-2026-10-31-12-59/ffmpeg-n8.1.3-27-g8dca1586f4-win64-lgpl-8.1.zip"
+      ]
+    },
+    {
+      "id": "ffdep:libssh",
+      "name": "libssh (FFmpeg CLI)",
+      "version": "Rewizja skryptu budowy: 9de02f3d01ba16d06f46c0c4d27aa08d8deeecee",
+      "license": "LGPL 2.1 · tekst w źródłach",
+      "publisher": "Nie wskazano w materiale",
+      "delivery": "Pobranie przy instalacji lub zawartość pobieranej paczki",
+      "evidence": "Część danych",
+      "references": [
+        "https://github.com/FFmpeg-Builds/FFmpeg-Builds/tree/5031c6f",
+        "https://gitlab.com/libssh/libssh-mirror/-/raw/9de02f3d01ba16d06f46c0c4d27aa08d8deeecee/COPYING",
+        "https://github.com/FFmpeg-Builds/FFmpeg-Builds/releases/download/autobuild-2026-10-31-12-59/ffmpeg-n8.1.3-27-g8dca1586f4-win64-lgpl-8.1.zip"
+      ]
+    },
+    {
+      "id": "ffdep:libsvtav1",
+      "name": "libsvtav1 (FFmpeg CLI)",
+      "version": "Rewizja skryptu budowy: f2c3fb78611d542b12b11c6d10d3744b31b754a0",
+      "license": "BSD-3-Clause",
+      "publisher": "Nie wskazano w materiale",
+      "delivery": "Pobranie przy instalacji lub zawartość pobieranej paczki",
+      "evidence": "Część danych",
+      "references": [
+        "https://github.com/FFmpeg-Builds/FFmpeg-Builds/tree/5031c6f",
+        "https://gitlab.com/AOMediaCodec/SVT-AV1/-/raw/f2c3fb78611d542b12b11c6d10d3744b31b754a0/LICENSE.md",
+        "https://github.com/FFmpeg-Builds/FFmpeg-Builds/releases/download/autobuild-2026-10-31-12-59/ffmpeg-n8.1.3-27-g8dca1586f4-win64-lgpl-8.1.zip"
+      ]
+    },
+    {
+      "id": "ffdep:libtheora",
+      "name": "libtheora (FFmpeg CLI)",
+      "version": "Rewizja skryptu budowy: 28fd5ec77f0ad0e07a371cef1047828116f6bd8a",
+      "license": "BSD-3-Clause + nota patentowa",
+      "publisher": "Nie wskazano w materiale",
+      "delivery": "Pobranie przy instalacji lub zawartość pobieranej paczki",
+      "evidence": "Część danych",
+      "references": [
+        "https://github.com/FFmpeg-Builds/FFmpeg-Builds/tree/5031c6f",
+        "https://raw.githubusercontent.com/xiph/theora/28fd5ec77f0ad0e07a371cef1047828116f6bd8a/COPYING",
+        "https://github.com/FFmpeg-Builds/FFmpeg-Builds/releases/download/autobuild-2026-10-31-12-59/ffmpeg-n8.1.3-27-g8dca1586f4-win64-lgpl-8.1.zip"
+      ]
+    },
+    {
+      "id": "ffdep:libtwolame",
+      "name": "libtwolame (FFmpeg CLI)",
+      "version": "Rewizja skryptu budowy: 6fced852d4d5cfad58cf9dbe3ea619b08e87d398",
+      "license": "LGPL 2.1 · tekst w źródłach",
+      "publisher": "Nie wskazano w materiale",
+      "delivery": "Pobranie przy instalacji lub zawartość pobieranej paczki",
+      "evidence": "Część danych",
+      "references": [
+        "https://github.com/FFmpeg-Builds/FFmpeg-Builds/tree/5031c6f",
+        "https://raw.githubusercontent.com/njh/twolame/6fced852d4d5cfad58cf9dbe3ea619b08e87d398/COPYING",
+        "https://github.com/FFmpeg-Builds/FFmpeg-Builds/releases/download/autobuild-2026-10-31-12-59/ffmpeg-n8.1.3-27-g8dca1586f4-win64-lgpl-8.1.zip"
+      ]
+    },
+    {
+      "id": "ffdep:libuavs3d",
+      "name": "libuavs3d (FFmpeg CLI)",
+      "version": "Rewizja skryptu budowy: 0e20d2c291853f196c68922a264bcd8471d75b68",
+      "license": "BSD-3-Clause",
+      "publisher": "Nie wskazano w materiale",
+      "delivery": "Pobranie przy instalacji lub zawartość pobieranej paczki",
+      "evidence": "Część danych",
+      "references": [
+        "https://github.com/FFmpeg-Builds/FFmpeg-Builds/tree/5031c6f",
+        "https://raw.githubusercontent.com/uavs3/uavs3d/0e20d2c291853f196c68922a264bcd8471d75b68/COPYING",
+        "https://github.com/FFmpeg-Builds/FFmpeg-Builds/releases/download/autobuild-2026-10-31-12-59/ffmpeg-n8.1.3-27-g8dca1586f4-win64-lgpl-8.1.zip"
+      ]
+    },
+    {
+      "id": "ffdep:libvmaf",
+      "name": "libvmaf (FFmpeg CLI)",
+      "version": "Rewizja skryptu budowy: f712fa7564fe49b12991d83920b83573af2ae063",
+      "license": "BSD-2-Clause-Patent",
+      "publisher": "Nie wskazano w materiale",
+      "delivery": "Pobranie przy instalacji lub zawartość pobieranej paczki",
+      "evidence": "Część danych",
+      "references": [
+        "https://github.com/FFmpeg-Builds/FFmpeg-Builds/tree/5031c6f",
+        "https://raw.githubusercontent.com/Netflix/vmaf/f712fa7564fe49b12991d83920b83573af2ae063/LICENSE",
+        "https://github.com/FFmpeg-Builds/FFmpeg-Builds/releases/download/autobuild-2026-10-31-12-59/ffmpeg-n8.1.3-27-g8dca1586f4-win64-lgpl-8.1.zip"
+      ]
+    },
+    {
+      "id": "ffdep:libvorbis",
+      "name": "libvorbis (FFmpeg CLI)",
+      "version": "Rewizja skryptu budowy: 1b75110b5a2754ba1931d82dd83cb822b266a21d",
+      "license": "BSD-3-Clause",
+      "publisher": "Nie wskazano w materiale",
+      "delivery": "Pobranie przy instalacji lub zawartość pobieranej paczki",
+      "evidence": "Część danych",
+      "references": [
+        "https://github.com/xiph/vorbis",
+        "https://raw.githubusercontent.com/xiph/vorbis/1b75110b5a2754ba1931d82dd83cb822b266a21d/COPYING",
+        "https://github.com/FFmpeg-Builds/FFmpeg-Builds/releases/download/autobuild-2026-10-31-12-59/ffmpeg-n8.1.3-27-g8dca1586f4-win64-lgpl-8.1.zip"
+      ]
+    },
+    {
+      "id": "ffdep:libvpl",
+      "name": "oneVPL (FFmpeg CLI)",
+      "version": "Rewizja skryptu budowy: 674d015bcb294bc39fa276e99a652ea045423e82",
+      "license": "MIT",
+      "publisher": "Nie wskazano w materiale",
+      "delivery": "Pobranie przy instalacji lub zawartość pobieranej paczki",
+      "evidence": "Część danych",
+      "references": [
+        "https://github.com/FFmpeg-Builds/FFmpeg-Builds/tree/5031c6f",
+        "https://raw.githubusercontent.com/intel/libvpl/674d015bcb294bc39fa276e99a652ea045423e82/LICENSE",
+        "https://github.com/FFmpeg-Builds/FFmpeg-Builds/releases/download/autobuild-2026-10-31-12-59/ffmpeg-n8.1.3-27-g8dca1586f4-win64-lgpl-8.1.zip"
+      ]
+    },
+    {
+      "id": "ffdep:libvpx",
+      "name": "libvpx (FFmpeg CLI)",
+      "version": "Rewizja skryptu budowy: 900b2a52b69e9d4ab72eb855c365da1100c50eb1",
+      "license": "BSD-3-Clause",
+      "publisher": "Nie wskazano w materiale",
+      "delivery": "Pobranie przy instalacji lub zawartość pobieranej paczki",
+      "evidence": "Część danych",
+      "references": [
+        "https://github.com/webmproject/libvpx",
+        "https://chromium.googlesource.com/webm/libvpx/+/900b2a52b69e9d4ab72eb855c365da1100c50eb1/LICENSE?format=TEXT",
+        "https://github.com/FFmpeg-Builds/FFmpeg-Builds/releases/download/autobuild-2026-10-31-12-59/ffmpeg-n8.1.3-27-g8dca1586f4-win64-lgpl-8.1.zip"
+      ]
+    },
+    {
+      "id": "ffdep:libvvenc",
+      "name": "libvvenc (FFmpeg CLI)",
+      "version": "Rewizja skryptu budowy: 0e7508b811bbea3cd510956ddb3193f3a4c93684",
+      "license": "BSD-3-Clause",
+      "publisher": "Nie wskazano w materiale",
+      "delivery": "Pobranie przy instalacji lub zawartość pobieranej paczki",
+      "evidence": "Część danych",
+      "references": [
+        "https://github.com/FFmpeg-Builds/FFmpeg-Builds/tree/5031c6f",
+        "https://raw.githubusercontent.com/fraunhoferhhi/vvenc/0e7508b811bbea3cd510956ddb3193f3a4c93684/LICENSE.txt",
+        "https://github.com/FFmpeg-Builds/FFmpeg-Builds/releases/download/autobuild-2026-10-31-12-59/ffmpeg-n8.1.3-27-g8dca1586f4-win64-lgpl-8.1.zip"
+      ]
+    },
+    {
+      "id": "ffdep:libwebp",
+      "name": "libwebp (FFmpeg CLI)",
+      "version": "Rewizja skryptu budowy: 1844042d1ca751e62e61df7617dba19c98588339",
+      "license": "BSD-3-Clause",
+      "publisher": "Nie wskazano w materiale",
+      "delivery": "Pobranie przy instalacji lub zawartość pobieranej paczki",
+      "evidence": "Część danych",
+      "references": [
+        "https://github.com/FFmpeg-Builds/FFmpeg-Builds/tree/5031c6f",
+        "https://chromium.googlesource.com/webm/libwebp/+/1844042d1ca751e62e61df7617dba19c98588339/COPYING?format=TEXT",
+        "https://github.com/FFmpeg-Builds/FFmpeg-Builds/releases/download/autobuild-2026-10-31-12-59/ffmpeg-n8.1.3-27-g8dca1586f4-win64-lgpl-8.1.zip"
+      ]
+    },
+    {
+      "id": "ffdep:libxml2",
+      "name": "libxml2 (FFmpeg CLI)",
+      "version": "Rewizja skryptu budowy: c79c9612fcc77b06b0d16f35fd363d938bdbbf5e",
+      "license": "MIT",
+      "publisher": "Nie wskazano w materiale",
+      "delivery": "Pobranie przy instalacji lub zawartość pobieranej paczki",
+      "evidence": "Część danych",
+      "references": [
+        "https://gitlab.gnome.org/GNOME/libxml2",
+        "https://raw.githubusercontent.com/GNOME/libxml2/c79c9612fcc77b06b0d16f35fd363d938bdbbf5e/Copyright",
+        "https://github.com/FFmpeg-Builds/FFmpeg-Builds/releases/download/autobuild-2026-10-31-12-59/ffmpeg-n8.1.3-27-g8dca1586f4-win64-lgpl-8.1.zip"
+      ]
+    },
+    {
+      "id": "ffdep:libzimg",
+      "name": "libzimg (FFmpeg CLI)",
+      "version": "Rewizja skryptu budowy: 67e0603271c080e22c8429856dd4a8a56587e61e",
+      "license": "WTFPL-2.0 · tekst w źródłach",
+      "publisher": "Nie wskazano w materiale",
+      "delivery": "Pobranie przy instalacji lub zawartość pobieranej paczki",
+      "evidence": "Część danych",
+      "references": [
+        "https://github.com/FFmpeg-Builds/FFmpeg-Builds/tree/5031c6f",
+        "https://raw.githubusercontent.com/sekrit-twc/zimg/67e0603271c080e22c8429856dd4a8a56587e61e/COPYING",
+        "https://github.com/FFmpeg-Builds/FFmpeg-Builds/releases/download/autobuild-2026-10-31-12-59/ffmpeg-n8.1.3-27-g8dca1586f4-win64-lgpl-8.1.zip"
+      ]
+    },
+    {
+      "id": "ffdep:libzmq",
+      "name": "libzmq (FFmpeg CLI)",
+      "version": "Rewizja skryptu budowy: 46493370217ac135246617fa2f6ac819d8b61bfc",
+      "license": "MPL-2.0",
+      "publisher": "Nie wskazano w materiale",
+      "delivery": "Pobranie przy instalacji lub zawartość pobieranej paczki",
+      "evidence": "Część danych",
+      "references": [
+        "https://github.com/FFmpeg-Builds/FFmpeg-Builds/tree/5031c6f",
+        "https://raw.githubusercontent.com/zeromq/libzmq/46493370217ac135246617fa2f6ac819d8b61bfc/LICENSE",
+        "https://github.com/FFmpeg-Builds/FFmpeg-Builds/releases/download/autobuild-2026-10-31-12-59/ffmpeg-n8.1.3-27-g8dca1586f4-win64-lgpl-8.1.zip"
+      ]
+    },
+    {
+      "id": "ffdep:libzvbi",
+      "name": "libzvbi (FFmpeg CLI)",
+      "version": "Rewizja skryptu budowy: 34bb6f660c5c1bacd4a66cc7b22311e4ca3c1ab5",
+      "license": "LGPL-2.0+ · wyjątki zależne od pliku",
+      "publisher": "Nie wskazano w materiale",
+      "delivery": "Pobranie przy instalacji lub zawartość pobieranej paczki",
+      "evidence": "Część danych",
+      "references": [
+        "https://github.com/FFmpeg-Builds/FFmpeg-Builds/tree/5031c6f",
+        "https://raw.githubusercontent.com/zapping-vbi/zvbi/34bb6f660c5c1bacd4a66cc7b22311e4ca3c1ab5/COPYING.md",
+        "https://github.com/FFmpeg-Builds/FFmpeg-Builds/releases/download/autobuild-2026-10-31-12-59/ffmpeg-n8.1.3-27-g8dca1586f4-win64-lgpl-8.1.zip"
+      ]
+    },
+    {
+      "id": "ffdep:lv2",
+      "name": "LV2 (FFmpeg CLI)",
+      "version": "Rewizja skryptu budowy: 4b8f30055fa5cb4134a2eb45fc1555bc04289314",
+      "license": "ISC · warstwa Lilv",
+      "publisher": "Nie wskazano w materiale",
+      "delivery": "Pobranie przy instalacji lub zawartość pobieranej paczki",
+      "evidence": "Część danych",
+      "references": [
+        "https://github.com/FFmpeg-Builds/FFmpeg-Builds/tree/5031c6f",
+        "https://raw.githubusercontent.com/lv2/lilv/4b8f30055fa5cb4134a2eb45fc1555bc04289314/COPYING",
+        "https://github.com/FFmpeg-Builds/FFmpeg-Builds/releases/download/autobuild-2026-10-31-12-59/ffmpeg-n8.1.3-27-g8dca1586f4-win64-lgpl-8.1.zip"
+      ]
+    },
+    {
+      "id": "ffdep:lzma",
+      "name": "XZ Utils / liblzma (FFmpeg CLI)",
+      "version": "Rewizja skryptu budowy: 299eb5c3f597f107fd6019bf156885ac8bfaa5ea",
+      "license": "0BSD · biblioteka liblzma",
+      "publisher": "Nie wskazano w materiale",
+      "delivery": "Pobranie przy instalacji lub zawartość pobieranej paczki",
+      "evidence": "Część danych",
+      "references": [
+        "https://github.com/FFmpeg-Builds/FFmpeg-Builds/tree/5031c6f",
+        "https://raw.githubusercontent.com/tukaani-project/xz/299eb5c3f597f107fd6019bf156885ac8bfaa5ea/COPYING",
+        "https://github.com/FFmpeg-Builds/FFmpeg-Builds/releases/download/autobuild-2026-10-31-12-59/ffmpeg-n8.1.3-27-g8dca1586f4-win64-lgpl-8.1.zip"
+      ]
+    },
+    {
+      "id": "ffdep:openal",
+      "name": "OpenAL (FFmpeg CLI)",
+      "version": "Rewizja skryptu budowy: 4a52288b772d1722713675f71bb30f321e78fd80",
+      "license": "LGPL-2.0+ · dane HRTF Apache",
+      "publisher": "Nie wskazano w materiale",
+      "delivery": "Pobranie przy instalacji lub zawartość pobieranej paczki",
+      "evidence": "Część danych",
+      "references": [
+        "https://github.com/FFmpeg-Builds/FFmpeg-Builds/tree/5031c6f",
+        "https://raw.githubusercontent.com/kcat/openal-soft/4a52288b772d1722713675f71bb30f321e78fd80/README.md",
+        "https://github.com/FFmpeg-Builds/FFmpeg-Builds/releases/download/autobuild-2026-10-31-12-59/ffmpeg-n8.1.3-27-g8dca1586f4-win64-lgpl-8.1.zip"
+      ]
+    },
+    {
+      "id": "ffdep:opencl",
+      "name": "OpenCL SDK / loader (FFmpeg CLI)",
+      "version": "Rewizja skryptu budowy: 82f60316cc142e7b21dc1d8983b26de18858fbd9",
+      "license": "Apache-2.0",
+      "publisher": "Nie wskazano w materiale",
+      "delivery": "Pobranie przy instalacji lub zawartość pobieranej paczki",
+      "evidence": "Część danych",
+      "references": [
+        "https://github.com/FFmpeg-Builds/FFmpeg-Builds/tree/5031c6f",
+        "https://raw.githubusercontent.com/KhronosGroup/OpenCL-Headers/82f60316cc142e7b21dc1d8983b26de18858fbd9/LICENSE",
+        "https://github.com/FFmpeg-Builds/FFmpeg-Builds/releases/download/autobuild-2026-10-31-12-59/ffmpeg-n8.1.3-27-g8dca1586f4-win64-lgpl-8.1.zip"
+      ]
+    },
+    {
+      "id": "ffdep:pthreads",
+      "name": "Windows pthreads implementation (FFmpeg CLI)",
+      "version": "Rewizja skryptu budowy: 7213d719fe344553aa24fef7cc7dedee4940d594",
+      "license": "MIT i licencje BSD · tekst źródła",
+      "publisher": "Nie wskazano w materiale",
+      "delivery": "Pobranie przy instalacji lub zawartość pobieranej paczki",
+      "evidence": "Część danych",
+      "references": [
+        "https://github.com/FFmpeg-Builds/FFmpeg-Builds/tree/5031c6f",
+        "https://raw.githubusercontent.com/mingw-w64/mingw-w64/7213d719fe344553aa24fef7cc7dedee4940d594/mingw-w64-libraries/winpthreads/COPYING",
+        "https://github.com/FFmpeg-Builds/FFmpeg-Builds/releases/download/autobuild-2026-10-31-12-59/ffmpeg-n8.1.3-27-g8dca1586f4-win64-lgpl-8.1.zip"
+      ]
+    },
+    {
+      "id": "ffdep:schannel",
+      "name": "Windows Schannel (FFmpeg CLI)",
+      "version": "Wersja nieustalona — kompilacja 8dca1586f4",
+      "license": "Warunki Microsoft",
+      "publisher": "Nie wskazano w materiale",
+      "delivery": "Środowisko użytkownika",
+      "evidence": "Część danych",
+      "references": [
+        "https://learn.microsoft.com/en-us/windows/win32/secauthn/secure-channel",
+        "https://github.com/FFmpeg-Builds/FFmpeg-Builds/blob/5031c6f/scripts.d/50-schannel.sh"
+      ]
+    },
+    {
+      "id": "ffdep:sdl2",
+      "name": "SDL2 (FFmpeg CLI)",
+      "version": "Rewizja skryptu budowy: 8acf7cfc0f88717e5c036f60f0314bfcafe39189",
+      "license": "Zlib",
+      "publisher": "Nie wskazano w materiale",
+      "delivery": "Pobranie przy instalacji lub zawartość pobieranej paczki",
+      "evidence": "Część danych",
+      "references": [
+        "https://github.com/FFmpeg-Builds/FFmpeg-Builds/tree/5031c6f",
+        "https://raw.githubusercontent.com/libsdl-org/SDL/8acf7cfc0f88717e5c036f60f0314bfcafe39189/LICENSE.txt",
+        "https://github.com/FFmpeg-Builds/FFmpeg-Builds/releases/download/autobuild-2026-10-31-12-59/ffmpeg-n8.1.3-27-g8dca1586f4-win64-lgpl-8.1.zip"
+      ]
+    },
+    {
+      "id": "ffdep:vaapi",
+      "name": "VA-API (FFmpeg CLI)",
+      "version": "Rewizja skryptu budowy: f052e984e0c8bf10784198cc311b23c567b1367f",
+      "license": "MIT",
+      "publisher": "Nie wskazano w materiale",
+      "delivery": "Pobranie przy instalacji lub zawartość pobieranej paczki",
+      "evidence": "Część danych",
+      "references": [
+        "https://github.com/FFmpeg-Builds/FFmpeg-Builds/tree/5031c6f",
+        "https://raw.githubusercontent.com/intel/libva/f052e984e0c8bf10784198cc311b23c567b1367f/COPYING",
+        "https://github.com/FFmpeg-Builds/FFmpeg-Builds/releases/download/autobuild-2026-10-31-12-59/ffmpeg-n8.1.3-27-g8dca1586f4-win64-lgpl-8.1.zip"
+      ]
+    },
+    {
+      "id": "ffdep:vapoursynth",
+      "name": "VapourSynth (FFmpeg CLI)",
+      "version": "Rewizja skryptu budowy: R81",
+      "license": "LGPL 2.1 · tekst w źródłach",
+      "publisher": "Nie wskazano w materiale",
+      "delivery": "Pobranie przy instalacji lub zawartość pobieranej paczki",
+      "evidence": "Część danych",
+      "references": [
+        "https://github.com/FFmpeg-Builds/FFmpeg-Builds/tree/5031c6f",
+        "https://raw.githubusercontent.com/vapoursynth/vapoursynth/R81/COPYING.LESSER",
+        "https://github.com/FFmpeg-Builds/FFmpeg-Builds/releases/download/autobuild-2026-10-31-12-59/ffmpeg-n8.1.3-27-g8dca1586f4-win64-lgpl-8.1.zip"
+      ]
+    },
+    {
+      "id": "ffdep:vulkan",
+      "name": "Vulkan loader / headers (FFmpeg CLI)",
+      "version": "Rewizja skryptu budowy: 65b3936528cd92eb4ea3de485d03f858a3850484",
+      "license": "MIT",
+      "publisher": "Nie wskazano w materiale",
+      "delivery": "Pobranie przy instalacji lub zawartość pobieranej paczki",
+      "evidence": "Część danych",
+      "references": [
+        "https://github.com/FFmpeg-Builds/FFmpeg-Builds/tree/5031c6f",
+        "https://raw.githubusercontent.com/BtbN/Vulkan-Shim-Loader/65b3936528cd92eb4ea3de485d03f858a3850484/LICENSE",
+        "https://github.com/FFmpeg-Builds/FFmpeg-Builds/releases/download/autobuild-2026-10-31-12-59/ffmpeg-n8.1.3-27-g8dca1586f4-win64-lgpl-8.1.zip"
+      ]
+    },
+    {
+      "id": "ffdep:zlib",
+      "name": "zlib (FFmpeg CLI)",
+      "version": "Rewizja skryptu budowy: 9d314c341b2ce16e01ae44e27ec3dd2f32aa58fd",
+      "license": "Zlib",
+      "publisher": "Nie wskazano w materiale",
+      "delivery": "Pobranie przy instalacji lub zawartość pobieranej paczki",
+      "evidence": "Część danych",
+      "references": [
+        "https://zlib.net/zlib_license.html",
+        "https://raw.githubusercontent.com/madler/zlib/9d314c341b2ce16e01ae44e27ec3dd2f32aa58fd/LICENSE",
+        "https://github.com/FFmpeg-Builds/FFmpeg-Builds/releases/download/autobuild-2026-10-31-12-59/ffmpeg-n8.1.3-27-g8dca1586f4-win64-lgpl-8.1.zip"
+      ]
+    },
+    {
+      "id": "qt:base",
+      "name": "Qt Base (Core, Gui, Widgets, Network, OpenGL i wtyczki)",
+      "version": "6.12.1",
+      "license": "LGPL-3.0-only",
+      "publisher": "The Qt Company",
+      "delivery": "Pobranie przy instalacji lub zawartość pobieranej paczki",
+      "evidence": "Część danych",
+      "references": [
+        "https://download.qt.io/archive/qt/6.12/6.12.1/single/",
+        "https://files.pythonhosted.org/packages/6f/f0/8db372b4730d9a847edd7c1007f23a468e5ee529a322a2e7d26fc788186f/pyside6_essentials-6.12.1-cp310-abi3-win_amd64.whl"
+      ]
+    },
+    {
+      "id": "qt:declarative",
+      "name": "Qt Declarative (Qml i Quick)",
+      "version": "6.12.1",
+      "license": "LGPL-3.0-only",
+      "publisher": "The Qt Company",
+      "delivery": "Pobranie przy instalacji lub zawartość pobieranej paczki",
+      "evidence": "Część danych",
+      "references": [
+        "https://github.com/qt/qtdeclarative/tree/v6.12.1"
+      ]
+    },
+    {
+      "id": "qt:ffmpeg",
+      "name": "FFmpeg w Qt Multimedia",
+      "version": "9.0.2 (Windows) / 7.1.5 (macOS, biblioteki zamienne)",
+      "license": "LGPL-2.1-or-later",
+      "publisher": "FFmpeg / Qt",
+      "delivery": "Pobranie przy instalacji lub zawartość pobieranej paczki",
+      "evidence": "Licencja ustalona",
+      "references": [
+        "https://ffmpeg.org/releases/ffmpeg-9.0.2.tar.xz",
+        "https://ffmpeg.org/releases/ffmpeg-7.1.5.tar.xz",
+        "https://files.pythonhosted.org/packages/0a/26/fcf4afdbba5c9594b3dab24891363561ef1aafbcbd966914ab834923315e/pyside6_addons-6.12.1-cp310-abi3-win_amd64.whl"
+      ]
+    },
+    {
+      "id": "qt:imageformats",
+      "name": "Qt Image Formats (wtyczki)",
+      "version": "6.12.1",
+      "license": "LGPL-3.0-only",
+      "publisher": "The Qt Company",
+      "delivery": "Pobranie przy instalacji lub zawartość pobieranej paczki",
+      "evidence": "Część danych",
+      "references": [
+        "https://github.com/qt/qtimageformats/tree/v6.12.1",
+        "https://files.pythonhosted.org/packages/0a/26/fcf4afdbba5c9594b3dab24891363561ef1aafbcbd966914ab834923315e/pyside6_addons-6.12.1-cp310-abi3-win_amd64.whl"
+      ]
+    },
+    {
+      "id": "qt:jpeg-turbo",
+      "name": "libjpeg-turbo w Qt JPEG",
+      "version": "Według atrybucji dostawcy Qt 6.12",
+      "license": "IJG, BSD-3-Clause i Zlib według części w 3.0.3",
+      "publisher": "Wydawcy składnika i Qt",
+      "delivery": "Pobranie przy instalacji lub zawartość pobieranej paczki",
+      "evidence": "Część danych",
+      "references": [
+        "https://github.com/libjpeg-turbo/libjpeg-turbo/blob/3.0.3/LICENSE.md"
+      ]
+    },
+    {
+      "id": "qt:mesa",
+      "name": "Mesa llvmpipe (opengl32sw)",
+      "version": "11.2.2",
+      "license": "Brak ustalenia dla tej kompilacji Mesa",
+      "publisher": "Mesa contributors",
+      "delivery": "Pobranie przy instalacji lub zawartość pobieranej paczki",
+      "evidence": "Część danych",
+      "references": [
+        "https://doc.qt.io/qt-6.12/licenses-used-in-qt.html",
+        "https://files.pythonhosted.org/packages/6f/f0/8db372b4730d9a847edd7c1007f23a468e5ee529a322a2e7d26fc788186f/pyside6_essentials-6.12.1-cp310-abi3-win_amd64.whl"
+      ]
+    },
+    {
+      "id": "qt:mesa-llvm",
+      "name": "LLVM w Mesa llvmpipe",
+      "version": "3.6.2",
+      "license": "NCSA",
+      "publisher": "LLVM Project",
+      "delivery": "Pobranie przy instalacji lub zawartość pobieranej paczki",
+      "evidence": "Część danych",
+      "references": [
+        "https://releases.llvm.org/3.6.2/docs/DeveloperPolicy.html",
+        "https://files.pythonhosted.org/packages/6f/f0/8db372b4730d9a847edd7c1007f23a468e5ee529a322a2e7d26fc788186f/pyside6_essentials-6.12.1-cp310-abi3-win_amd64.whl"
+      ]
+    },
+    {
+      "id": "qt:multimedia",
+      "name": "Qt Multimedia i Qt Multimedia Widgets",
+      "version": "6.12.1",
+      "license": "LGPL-3.0-only",
+      "publisher": "The Qt Company",
+      "delivery": "Pobranie przy instalacji lub zawartość pobieranej paczki",
+      "evidence": "Część danych",
+      "references": [
+        "https://github.com/qt/qtmultimedia/tree/v6.12.1",
+        "https://files.pythonhosted.org/packages/0a/26/fcf4afdbba5c9594b3dab24891363561ef1aafbcbd966914ab834923315e/pyside6_addons-6.12.1-cp310-abi3-win_amd64.whl"
+      ]
+    },
+    {
+      "id": "qt:svg",
+      "name": "Qt SVG",
+      "version": "6.12.1",
+      "license": "LGPL-3.0-only",
+      "publisher": "The Qt Company",
+      "delivery": "Pobranie przy instalacji lub zawartość pobieranej paczki",
+      "evidence": "Część danych",
+      "references": [
+        "https://github.com/qt/qtsvg/tree/v6.12.1",
+        "https://files.pythonhosted.org/packages/6f/f0/8db372b4730d9a847edd7c1007f23a468e5ee529a322a2e7d26fc788186f/pyside6_essentials-6.12.1-cp310-abi3-win_amd64.whl"
+      ]
+    },
+    {
+      "id": "qt:vendor-freetype",
+      "name": "FreeType i jego składniki w Qt",
+      "version": "Według atrybucji dostawcy Qt 6.12",
+      "license": "Freetype 2: FTL OR GPL-2.0-only\nFreetype 2 - zlib: Zlib\nFreetype 2 - Bitmap Distribution Format (BDF) support: MIT\nFreetype 2 - Portable Compiled Format (PCF) support: MIT AND MIT-open-group",
+      "publisher": "Wydawcy składnika i Qt",
+      "delivery": "Pobranie przy instalacji lub zawartość pobieranej paczki",
+      "evidence": "Część danych",
+      "references": [
+        "https://github.com/qt/qtbase/blob/v6.12.1/src/3rdparty/freetype/qt_attribution.json"
+      ]
+    },
+    {
+      "id": "qt:vendor-harfbuzz",
+      "name": "HarfBuzz-NG w Qt",
+      "version": "Według atrybucji dostawcy Qt 6.12",
+      "license": "MIT",
+      "publisher": "Wydawcy składnika i Qt",
+      "delivery": "Pobranie przy instalacji lub zawartość pobieranej paczki",
+      "evidence": "Część danych",
+      "references": [
+        "https://github.com/qt/qtbase/blob/v6.12.1/src/3rdparty/harfbuzz-ng/qt_attribution.json"
+      ]
+    },
+    {
+      "id": "qt:vendor-pcre2",
+      "name": "PCRE2 i SLJIT w Qt",
+      "version": "Według atrybucji dostawcy Qt 6.12",
+      "license": "PCRE2: LicenseRef-BSD-3-Clause-with-PCRE2-Binary-Like-Packages-Exception • PCRE2 - Stack-less Just-In-Time Compiler: BSD-2-Clause",
+      "publisher": "Wydawcy składnika i Qt",
+      "delivery": "Pobranie przy instalacji lub zawartość pobieranej paczki",
+      "evidence": "Część danych",
+      "references": [
+        "https://github.com/qt/qtbase/blob/v6.12.1/src/3rdparty/pcre2/qt_attribution.json"
+      ]
+    },
+    {
+      "id": "qt:vendor-png",
+      "name": "libpng w Qt GUI",
+      "version": "Według atrybucji dostawcy Qt 6.12",
+      "license": "Libpng AND libpng-2.0",
+      "publisher": "Wydawcy składnika i Qt",
+      "delivery": "Pobranie przy instalacji lub zawartość pobieranej paczki",
+      "evidence": "Część danych",
+      "references": [
+        "https://github.com/qt/qtbase/blob/v6.12.1/src/3rdparty/libpng/qt_attribution.json"
+      ]
+    },
+    {
+      "id": "qt:vendor-tiff",
+      "name": "libtiff w Qt TIFF",
+      "version": "Według atrybucji dostawcy Qt 6.12",
+      "license": "libtiff",
+      "publisher": "Wydawcy składnika i Qt",
+      "delivery": "Pobranie przy instalacji lub zawartość pobieranej paczki",
+      "evidence": "Część danych",
+      "references": [
+        "https://github.com/qt/qtimageformats/blob/v6.12.1/src/3rdparty/libtiff/qt_attribution.json"
+      ]
+    },
+    {
+      "id": "qt:vendor-webp",
+      "name": "libwebp w Qt WebP",
+      "version": "Według atrybucji dostawcy Qt 6.12",
+      "license": "BSD-3-Clause",
+      "publisher": "Wydawcy składnika i Qt",
+      "delivery": "Pobranie przy instalacji lub zawartość pobieranej paczki",
+      "evidence": "Część danych",
+      "references": [
+        "https://github.com/qt/qtimageformats/blob/v6.12.1/src/3rdparty/libwebp/qt_attribution.json"
+      ]
+    },
+    {
+      "id": "qt:vendor-zlib",
+      "name": "zlib w Qt Base",
+      "version": "Według atrybucji dostawcy Qt 6.12",
+      "license": "Zlib",
+      "publisher": "Wydawcy składnika i Qt",
+      "delivery": "Pobranie przy instalacji lub zawartość pobieranej paczki",
+      "evidence": "Część danych",
+      "references": [
+        "https://github.com/qt/qtbase/blob/v6.12.1/src/3rdparty/zlib/qt_attribution.json"
+      ]
+    },
+    {
+      "id": "qtm:dr-libs",
+      "name": "DR Libs (Qt Multimedia)",
+      "version": "0.14.6",
+      "license": "MIT-0",
+      "publisher": "Nie wskazano w materiale",
+      "delivery": "Pobranie przy instalacji lub zawartość pobieranej paczki",
+      "evidence": "Część danych",
+      "references": [
+        "https://github.com/mackron/dr_libs",
+        "https://files.pythonhosted.org/packages/0a/26/fcf4afdbba5c9594b3dab24891363561ef1aafbcbd966914ab834923315e/pyside6_addons-6.12.1-cp310-abi3-win_amd64.whl"
+      ]
+    },
+    {
+      "id": "qtm:eigen",
+      "name": "Eigen (Qt Multimedia)",
+      "version": "5.0.1",
+      "license": "MPL-2.0 AND BSD-3-Clause",
+      "publisher": "Nie wskazano w materiale",
+      "delivery": "Pobranie przy instalacji lub zawartość pobieranej paczki",
+      "evidence": "Część danych",
+      "references": [
+        "https://eigen.tuxfamily.org/",
+        "https://files.pythonhosted.org/packages/0a/26/fcf4afdbba5c9594b3dab24891363561ef1aafbcbd966914ab834923315e/pyside6_addons-6.12.1-cp310-abi3-win_amd64.whl"
+      ]
+    },
+    {
+      "id": "qtm:pffft",
+      "name": "pffft (Qt Multimedia)",
+      "version": "02fe7715a5bf8bfd914681c53429600f94e0f536",
+      "license": "BSD-3-Clause",
+      "publisher": "Nie wskazano w materiale",
+      "delivery": "Pobranie przy instalacji lub zawartość pobieranej paczki",
+      "evidence": "Część danych",
+      "references": [
+        "https://bitbucket.org/jpommier/pffft.git",
+        "https://files.pythonhosted.org/packages/0a/26/fcf4afdbba5c9594b3dab24891363561ef1aafbcbd966914ab834923315e/pyside6_addons-6.12.1-cp310-abi3-win_amd64.whl"
+      ]
+    },
+    {
+      "id": "qtm:resonance-audio",
+      "name": "Resonance Audio (Qt Multimedia)",
+      "version": "e225aedb5ec76ca6a0fe7079c0b84dbcbb490553",
+      "license": "Apache-2.0",
+      "publisher": "Nie wskazano w materiale",
+      "delivery": "Pobranie przy instalacji lub zawartość pobieranej paczki",
+      "evidence": "Część danych",
+      "references": [
+        "https://resonance-audio.github.io/resonance-audio/",
+        "https://files.pythonhosted.org/packages/0a/26/fcf4afdbba5c9594b3dab24891363561ef1aafbcbd966914ab834923315e/pyside6_addons-6.12.1-cp310-abi3-win_amd64.whl"
+      ]
+    },
+    {
+      "id": "qtm:signalsmith-stretch",
+      "name": "Signalsmith Stretch (Qt Multimedia)",
+      "version": "1.1.0",
+      "license": "MIT",
+      "publisher": "Nie wskazano w materiale",
+      "delivery": "Pobranie przy instalacji lub zawartość pobieranej paczki",
+      "evidence": "Część danych",
+      "references": [
+        "https://signalsmith-audio.co.uk/code/stretch.git",
+        "https://files.pythonhosted.org/packages/0a/26/fcf4afdbba5c9594b3dab24891363561ef1aafbcbd966914ab834923315e/pyside6_addons-6.12.1-cp310-abi3-win_amd64.whl"
+      ]
+    },
+    {
+      "id": "qtm:tlfs",
+      "name": "Two-Level Segregated Fit (Qt Multimedia)",
+      "version": "v3.1",
+      "license": "BSD-3-Clause",
+      "publisher": "Nie wskazano w materiale",
+      "delivery": "Pobranie przy instalacji lub zawartość pobieranej paczki",
+      "evidence": "Część danych",
+      "references": [
+        "https://github.com/mattconte/tlsf",
+        "https://files.pythonhosted.org/packages/0a/26/fcf4afdbba5c9594b3dab24891363561ef1aafbcbd966914ab834923315e/pyside6_addons-6.12.1-cp310-abi3-win_amd64.whl"
+      ]
+    },
+    {
+      "id": "rt:bzip2",
+      "name": "bzip2",
+      "version": "1.0.8",
+      "license": "bzip2-1.0.6",
+      "publisher": "Julian Seward i współautorzy",
+      "delivery": "Pobranie przy instalacji lub zawartość pobieranej paczki",
+      "evidence": "Licencja ustalona",
+      "references": [
+        "https://sourceware.org/bzip2/",
+        "https://github.com/astral-sh/python-build-standalone/blob/20261026/pythonbuild/downloads.json",
+        "https://github.com/astral-sh/python-build-standalone/releases/download/20261026/cpython-3.12.16%2B20261026-x86_64-pc-windows-msvc-install_only.tar.gz"
+      ]
+    },
+    {
+      "id": "rt:click-typer",
+      "name": "Click w Typer (_click)",
+      "version": "Wersja nieustalona",
+      "license": "BSD-3-Clause",
+      "publisher": "Pallets",
+      "delivery": "Pobranie przy instalacji lub zawartość pobieranej paczki",
+      "evidence": "Część danych",
+      "references": [
+        "https://github.com/pallets/click",
+        "https://files.pythonhosted.org/packages/62/f3/864dcb0e165b52e9f75aa3c7e0aeeb9876f139c66eb14d87856bb173b0fa/typer-0.29.2-py3-none-any.whl"
+      ]
+    },
+    {
+      "id": "rt:cpython",
+      "name": "CPython",
+      "version": "3.12.16",
+      "license": "PSF-2.0",
+      "publisher": "Python Software Foundation",
+      "delivery": "Pobranie przy instalacji lub zawartość pobieranej paczki",
+      "evidence": "Licencja ustalona",
+      "references": [
+        "https://docs.python.org/3.12/license.html",
+        "https://github.com/astral-sh/python-build-standalone/releases/download/20261026/cpython-3.12.16%2B20261026-x86_64-pc-windows-msvc-install_only.tar.gz"
+      ]
+    },
+    {
+      "id": "rt:cuda-cupti",
+      "name": "NVIDIA CUPTI i nvperf_host w PyTorch",
+      "version": "2026.1.1 (identyfikatory PE)",
+      "license": "Warunki NVIDIA",
+      "publisher": "NVIDIA",
+      "delivery": "Pobranie przy instalacji lub zawartość pobieranej paczki",
+      "evidence": "Część danych",
+      "references": [
+        "https://docs.nvidia.com/cuda/archive/13.2.0/eula/index.html"
+      ]
+    },
+    {
+      "id": "rt:cuda-llama",
+      "name": "NVIDIA CUDA runtime i cuBLAS dla llama.cpp",
+      "version": "13.4 (link do 13.4.1)",
+      "license": "Warunki NVIDIA",
+      "publisher": "NVIDIA",
+      "delivery": "Pobranie przy instalacji lub zawartość pobieranej paczki",
+      "evidence": "Część danych",
+      "references": [
+        "https://docs.nvidia.com/cuda/archive/13.4.1/eula/index.html",
+        "https://github.com/ggml-org/llama.cpp/releases/download/b11815/cudart-llama-bin-win-cuda-13.4-x64.zip"
+      ]
+    },
+    {
+      "id": "rt:cuda-torch",
+      "name": "NVIDIA CUDA Toolkit runtime i biblioteki dla PyTorch",
+      "version": "13.2 (rodzina)",
+      "license": "Warunki NVIDIA",
+      "publisher": "NVIDIA",
+      "delivery": "Pobranie przy instalacji lub zawartość pobieranej paczki",
+      "evidence": "Część danych",
+      "references": [
+        "https://docs.nvidia.com/cuda/archive/13.2.0/eula/index.html"
+      ]
+    },
+    {
+      "id": "rt:cudnn",
+      "name": "NVIDIA cuDNN",
+      "version": "9.20.0.48",
+      "license": "Warunki NVIDIA",
+      "publisher": "NVIDIA",
+      "delivery": "Pobranie przy instalacji lub zawartość pobieranej paczki",
+      "evidence": "Licencja ustalona",
+      "references": [
+        "https://docs.nvidia.com/deeplearning/cudnn/backend/v9.20.0/reference/eula.html",
+        "https://download-r2.pytorch.org/whl/cu132/torch-2.13.0%2Bcu132-cp312-cp312-win_amd64.whl"
+      ]
+    },
+    {
+      "id": "rt:duccfft",
+      "name": "PocketFFT / DUCC FFT w SciPy",
+      "version": "Wersja nieustalona",
+      "license": "BSD-3-Clause",
+      "publisher": "SciPy i upstream ducc",
+      "delivery": "Pobranie przy instalacji lub zawartość pobieranej paczki",
+      "evidence": "Część danych",
+      "references": [
+        "https://github.com/scipy/scipy",
+        "https://pypi.org/project/scipy/1.18.1/",
+        "https://files.pythonhosted.org/packages/39/e7/979fd14e75008623df31ba70d6bb144700f68feadcea042021c06a05bf82/scipy-1.18.1-cp312-cp312-win_amd64.whl"
+      ]
+    },
+    {
+      "id": "rt:expat",
+      "name": "Expat",
+      "version": "2.9.0",
+      "license": "MIT",
+      "publisher": "libexpat contributors",
+      "delivery": "Pobranie przy instalacji lub zawartość pobieranej paczki",
+      "evidence": "Licencja ustalona",
+      "references": [
+        "https://github.com/libexpat/libexpat",
+        "https://github.com/astral-sh/python-build-standalone/blob/20261026/pythonbuild/downloads.json",
+        "https://github.com/astral-sh/python-build-standalone/releases/download/20261026/cpython-3.12.16%2B20261026-x86_64-pc-windows-msvc-install_only.tar.gz"
+      ]
+    },
+    {
+      "id": "rt:gcc-openblas",
+      "name": "GCC Runtime Library w dystrybucji OpenBLAS",
+      "version": "Wersja nieustalona",
+      "license": "GPL-3.0-or-later WITH GCC-exception-3.1",
+      "publisher": "Free Software Foundation i współautorzy",
+      "delivery": "Pobranie przy instalacji lub zawartość pobieranej paczki",
+      "evidence": "Część danych",
+      "references": [
+        "https://www.gnu.org/licenses/gcc-exception-3.1.html",
+        "https://files.pythonhosted.org/packages/36/fa/8c9210162ca1b88529ab76b41ba02d433fd54fecaf6feb70ef9f124683f1/numpy-2.2.6-cp312-cp312-win_amd64.whl"
+      ]
+    },
+    {
+      "id": "rt:intel-omp-2025",
+      "name": "Intel OpenMP w CTranslate2",
+      "version": "2025.3.0",
+      "license": "Intel Simplified Software License",
+      "publisher": "Intel",
+      "delivery": "Pobranie przy instalacji lub zawartość pobieranej paczki",
+      "evidence": "Licencja ustalona",
+      "references": [
+        "https://pypi.org/project/intel-openmp/2025.3.0/",
+        "https://files.pythonhosted.org/packages/c0/82/0a5f7f2b03b4e10aacb3146715724e1b96bb993cc7d199be28c9825aa120/ctranslate2-4.8.1-cp312-cp312-win_amd64.whl"
+      ]
+    },
+    {
+      "id": "rt:intel-omp-2026",
+      "name": "Intel OpenMP w PyTorch",
+      "version": "2026.1.0",
+      "license": "Intel Simplified Software License",
+      "publisher": "Intel",
+      "delivery": "Pobranie przy instalacji lub zawartość pobieranej paczki",
+      "evidence": "Licencja ustalona",
+      "references": [
+        "https://pypi.org/project/intel-openmp/2026.1.0/",
+        "https://download-r2.pytorch.org/whl/cu132/torch-2.13.0%2Bcu132-cp312-cp312-win_amd64.whl"
+      ]
+    },
+    {
+      "id": "rt:libffi",
+      "name": "libffi",
+      "version": "16fad4855b3d8c03b5910e405ff3a04395b39a98",
+      "license": "MIT",
+      "publisher": "libffi contributors",
+      "delivery": "Pobranie przy instalacji lub zawartość pobieranej paczki",
+      "evidence": "Licencja ustalona",
+      "references": [
+        "https://github.com/libffi/libffi/blob/master/LICENSE",
+        "https://github.com/astral-sh/python-build-standalone/blob/20261026/cpython-windows/build.py",
+        "https://github.com/astral-sh/python-build-standalone/releases/download/20261026/cpython-3.12.16%2B20261026-x86_64-pc-windows-msvc-install_only.tar.gz"
+      ]
+    },
+    {
+      "id": "rt:libuv",
+      "name": "libuv (PyTorch)",
+      "version": "Wersja nieustalona",
+      "license": "MIT",
+      "publisher": "libuv contributors",
+      "delivery": "Pobranie przy instalacji lub zawartość pobieranej paczki",
+      "evidence": "Część danych",
+      "references": [
+        "https://github.com/libuv/libuv",
+        "https://download-r2.pytorch.org/whl/cu132/torch-2.13.0%2Bcu132-cp312-cp312-win_amd64.whl"
+      ]
+    },
+    {
+      "id": "rt:libxml",
+      "name": "libxml2 w lxml",
+      "version": "Wersja nieustalona",
+      "license": "MIT",
+      "publisher": "GNOME / libxml2 contributors",
+      "delivery": "Pobranie przy instalacji lub zawartość pobieranej paczki",
+      "evidence": "Część danych",
+      "references": [
+        "https://lxml.de/installation.html",
+        "https://files.pythonhosted.org/packages/3a/5b/6ed903e4e6278a020c8a6f0dbbe78030d041840a6b4a64ea441a1e414077/lxml-6.1.3-cp312-cp312-win_amd64.whl"
+      ]
+    },
+    {
+      "id": "rt:libxslt",
+      "name": "libxslt w lxml",
+      "version": "Wersja nieustalona",
+      "license": "MIT",
+      "publisher": "GNOME / libxslt contributors",
+      "delivery": "Pobranie przy instalacji lub zawartość pobieranej paczki",
+      "evidence": "Część danych",
+      "references": [
+        "https://lxml.de/installation.html",
+        "https://files.pythonhosted.org/packages/3a/5b/6ed903e4e6278a020c8a6f0dbbe78030d041840a6b4a64ea441a1e414077/lxml-6.1.3-cp312-cp312-win_amd64.whl"
+      ]
+    },
+    {
+      "id": "rt:llhttp",
+      "name": "llhttp w aiohttp",
+      "version": "Wersja nieustalona (paczka aiohttp 3.14.5)",
+      "license": "MIT",
+      "publisher": "llhttp contributors",
+      "delivery": "Pobranie przy instalacji lub zawartość pobieranej paczki",
+      "evidence": "Część danych",
+      "references": [
+        "https://github.com/nodejs/llhttp",
+        "https://files.pythonhosted.org/packages/ae/ce/1f08114679d49655b30a6e0a29858375c94b82c1de1a0bd0a20c2fee8b02/aiohttp-3.14.5-cp312-cp312-win_amd64.whl"
+      ]
+    },
+    {
+      "id": "rt:llvm-omp",
+      "name": "LLVM OpenMP z llama.cpp",
+      "version": "Wersja nieustalona (b11815)",
+      "license": "Apache-2.0 WITH LLVM-exception",
+      "publisher": "LLVM Project",
+      "delivery": "Pobranie przy instalacji lub zawartość pobieranej paczki",
+      "evidence": "Licencja ustalona",
+      "references": [
+        "https://github.com/llvm/llvm-project"
+      ]
+    },
+    {
+      "id": "rt:mpdecimal",
+      "name": "libmpdec",
+      "version": "Wersja nieustalona",
+      "license": "BSD-2-Clause",
+      "publisher": "Stefan Krah i współautorzy",
+      "delivery": "Pobranie przy instalacji lub zawartość pobieranej paczki",
+      "evidence": "Część danych",
+      "references": [
+        "https://www.bytereef.org/mpdecimal/",
+        "https://github.com/astral-sh/python-build-standalone/releases/download/20261026/cpython-3.12.16%2B20261026-x86_64-pc-windows-msvc-install_only.tar.gz"
+      ]
+    },
+    {
+      "id": "rt:openblas-numpy",
+      "name": "OpenBLAS i LAPACK z NumPy",
+      "version": "Wersja nieustalona (koło NumPy 2.2.6)",
+      "license": "BSD-3-Clause AND BSD-3-Clause-Attribution",
+      "publisher": "OpenBLAS i LAPACK contributors",
+      "delivery": "Pobranie przy instalacji lub zawartość pobieranej paczki",
+      "evidence": "Część danych",
+      "references": [
+        "https://github.com/OpenMathLib/OpenBLAS",
+        "https://files.pythonhosted.org/packages/36/fa/8c9210162ca1b88529ab76b41ba02d433fd54fecaf6feb70ef9f124683f1/numpy-2.2.6-cp312-cp312-win_amd64.whl"
+      ]
+    },
+    {
+      "id": "rt:openblas-scipy",
+      "name": "OpenBLAS i LAPACK z SciPy",
+      "version": "Wersja nieustalona (koło SciPy 1.18.1)",
+      "license": "BSD (OpenBLAS i LAPACK) oraz wyjątek GCC",
+      "publisher": "OpenBLAS i LAPACK contributors",
+      "delivery": "Pobranie przy instalacji lub zawartość pobieranej paczki",
+      "evidence": "Część danych",
+      "references": [
+        "https://github.com/OpenMathLib/OpenBLAS",
+        "https://pypi.org/project/scipy/1.18.1/",
+        "https://files.pythonhosted.org/packages/39/e7/979fd14e75008623df31ba70d6bb144700f68feadcea042021c06a05bf82/scipy-1.18.1-cp312-cp312-win_amd64.whl"
+      ]
+    },
+    {
+      "id": "rt:openssl",
+      "name": "OpenSSL",
+      "version": "3.6.0",
+      "license": "Apache-2.0",
+      "publisher": "OpenSSL Project",
+      "delivery": "Pobranie przy instalacji lub zawartość pobieranej paczki",
+      "evidence": "Licencja ustalona",
+      "references": [
+        "https://github.com/openssl/openssl/blob/openssl-3.6.0/LICENSE.txt",
+        "https://github.com/astral-sh/python-build-standalone/releases/download/20261026/cpython-3.12.16%2B20261026-x86_64-pc-windows-msvc-install_only.tar.gz"
+      ]
+    },
+    {
+      "id": "rt:pbs",
+      "name": "python-build-standalone (archiwum Windows x64)",
+      "version": "20261026",
+      "license": "PSF i odrębne licencje składników archiwum",
+      "publisher": "Astral",
+      "delivery": "Pobranie przy instalacji lub zawartość pobieranej paczki",
+      "evidence": "Część danych",
+      "references": [
+        "https://github.com/astral-sh/python-build-standalone/releases/tag/20261026",
+        "https://github.com/astral-sh/python-build-standalone/releases/download/20261026/cpython-3.12.16%2B20261026-x86_64-pc-windows-msvc-install_only.tar.gz"
+      ]
+    },
+    {
+      "id": "rt:pillow-avif",
+      "name": "libavif w Pillow",
+      "version": "Wersja nieustalona",
+      "license": "BSD-2-Clause",
+      "publisher": "AOMedia contributors",
+      "delivery": "Pobranie przy instalacji lub zawartość pobieranej paczki",
+      "evidence": "Część danych",
+      "references": [
+        "https://github.com/AOMediaCodec/libavif",
+        "https://files.pythonhosted.org/packages/ff/cd/73a79ecdc822076002eb24b5e1e4a530b0bb5310fcb6d239abbec877110b/pillow-13.0.0-cp312-cp312-win_amd64.whl"
+      ]
+    },
+    {
+      "id": "rt:pillow-freetype",
+      "name": "FreeType w Pillow",
+      "version": "Wersja nieustalona",
+      "license": "FTL OR GPL-2.0-only",
+      "publisher": "FreeType authors",
+      "delivery": "Pobranie przy instalacji lub zawartość pobieranej paczki",
+      "evidence": "Część danych",
+      "references": [
+        "https://freetype.org/license.html",
+        "https://files.pythonhosted.org/packages/ff/cd/73a79ecdc822076002eb24b5e1e4a530b0bb5310fcb6d239abbec877110b/pillow-13.0.0-cp312-cp312-win_amd64.whl"
+      ]
+    },
+    {
+      "id": "rt:pillow-jpeg",
+      "name": "libjpeg-turbo w Pillow",
+      "version": "3.2.0",
+      "license": "IJG AND BSD-3-Clause AND Zlib",
+      "publisher": "libjpeg-turbo contributors",
+      "delivery": "Pobranie przy instalacji lub zawartość pobieranej paczki",
+      "evidence": "Część danych",
+      "references": [
+        "https://github.com/libjpeg-turbo/libjpeg-turbo/blob/main/LICENSE.md",
+        "https://files.pythonhosted.org/packages/ff/cd/73a79ecdc822076002eb24b5e1e4a530b0bb5310fcb6d239abbec877110b/pillow-13.0.0-cp312-cp312-win_amd64.whl"
+      ]
+    },
+    {
+      "id": "rt:pillow-lcms",
+      "name": "Little CMS w Pillow",
+      "version": "Wersja nieustalona",
+      "license": "MIT",
+      "publisher": "Marti Maria / Little CMS",
+      "delivery": "Pobranie przy instalacji lub zawartość pobieranej paczki",
+      "evidence": "Część danych",
+      "references": [
+        "https://github.com/mm2/Little-CMS",
+        "https://files.pythonhosted.org/packages/ff/cd/73a79ecdc822076002eb24b5e1e4a530b0bb5310fcb6d239abbec877110b/pillow-13.0.0-cp312-cp312-win_amd64.whl"
+      ]
+    },
+    {
+      "id": "rt:pillow-tiff",
+      "name": "LibTIFF w Pillow",
+      "version": "4.5.1",
+      "license": "libtiff",
+      "publisher": "LibTIFF contributors",
+      "delivery": "Pobranie przy instalacji lub zawartość pobieranej paczki",
+      "evidence": "Część danych",
+      "references": [
+        "https://libtiff.gitlab.io/libtiff/",
+        "https://files.pythonhosted.org/packages/ff/cd/73a79ecdc822076002eb24b5e1e4a530b0bb5310fcb6d239abbec877110b/pillow-13.0.0-cp312-cp312-win_amd64.whl"
+      ]
+    },
+    {
+      "id": "rt:pillow-webp",
+      "name": "libwebp w Pillow",
+      "version": "Wersja nieustalona",
+      "license": "BSD-3-Clause",
+      "publisher": "WebM Project",
+      "delivery": "Pobranie przy instalacji lub zawartość pobieranej paczki",
+      "evidence": "Część danych",
+      "references": [
+        "https://chromium.googlesource.com/webm/libwebp/",
+        "https://files.pythonhosted.org/packages/ff/cd/73a79ecdc822076002eb24b5e1e4a530b0bb5310fcb6d239abbec877110b/pillow-13.0.0-cp312-cp312-win_amd64.whl"
+      ]
+    },
+    {
+      "id": "rt:qhull",
+      "name": "Qhull w SciPy",
+      "version": "Wersja nieustalona",
+      "license": "Qhull",
+      "publisher": "C. Bradford Barber i współautorzy",
+      "delivery": "Pobranie przy instalacji lub zawartość pobieranej paczki",
+      "evidence": "Część danych",
+      "references": [
+        "https://pypi.org/project/scipy/1.18.1/",
+        "https://files.pythonhosted.org/packages/39/e7/979fd14e75008623df31ba70d6bb144700f68feadcea042021c06a05bf82/scipy-1.18.1-cp312-cp312-win_amd64.whl"
+      ]
+    },
+    {
+      "id": "rt:sqlite",
+      "name": "SQLite",
+      "version": "3.53.1",
+      "license": "Public domain (oświadczenie SQLite)",
+      "publisher": "SQLite authors",
+      "delivery": "Składnik środowiska CPython pobieranego do lokalnej budowy",
+      "evidence": "Licencja ustalona",
+      "references": [
+        "https://sqlite.org/copyright.html",
+        "https://github.com/astral-sh/python-build-standalone/releases/download/20261026/cpython-3.12.16%2B20261026-x86_64-pc-windows-msvc-install_only.tar.gz"
+      ]
+    },
+    {
+      "id": "rt:tcl",
+      "name": "Tcl",
+      "version": "8.6.15",
+      "license": "TCL",
+      "publisher": "Tcl Core Team",
+      "delivery": "Pobranie przy instalacji lub zawartość pobieranej paczki",
+      "evidence": "Część danych",
+      "references": [
+        "https://www.tcl-lang.org/software/tcltk/license.html",
+        "https://github.com/astral-sh/python-build-standalone/releases/download/20261026/cpython-3.12.16%2B20261026-x86_64-pc-windows-msvc-install_only.tar.gz"
+      ]
+    },
+    {
+      "id": "rt:tk",
+      "name": "Tk",
+      "version": "8.6.15",
+      "license": "TCL",
+      "publisher": "Tk contributors",
+      "delivery": "Pobranie przy instalacji lub zawartość pobieranej paczki",
+      "evidence": "Licencja ustalona",
+      "references": [
+        "https://www.tcl-lang.org/software/tcltk/license.html",
+        "https://github.com/astral-sh/python-build-standalone/releases/download/20261026/cpython-3.12.16%2B20261026-x86_64-pc-windows-msvc-install_only.tar.gz"
+      ]
+    },
+    {
+      "id": "rt:ucd",
+      "name": "Unicode Character Database",
+      "version": "15.0.0",
+      "license": "Unicode-DFS-2016",
+      "publisher": "Unicode, Inc.",
+      "delivery": "Pobranie przy instalacji lub zawartość pobieranej paczki",
+      "evidence": "Część danych",
+      "references": [
+        "https://www.unicode.org/versions/Unicode15.0.0/",
+        "https://www.unicode.org/Public/15.0.0/ucd/ReadMe.txt",
+        "https://github.com/astral-sh/python-build-standalone/releases/download/20261026/cpython-3.12.16%2B20261026-x86_64-pc-windows-msvc-install_only.tar.gz"
+      ]
+    },
+    {
+      "id": "rt:vc-pkg",
+      "name": "Microsoft Visual C++ v14 Redistributable x64",
+      "version": "Kanał latest (warunkowo)",
+      "license": "Warunki Microsoft",
+      "publisher": "Microsoft",
+      "delivery": "Pobranie przy instalacji lub zawartość pobieranej paczki",
+      "evidence": "Część danych",
+      "references": [
+        "https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist/",
+        "https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist",
+        "https://aka.ms/vc14/vc_redist.x64.exe"
+      ]
+    },
+    {
+      "id": "rt:vc-runtime",
+      "name": "Microsoft Visual C++ DLLs",
+      "version": "14.51.36247.0 / 14.44.35211.0 i inne kopie",
+      "license": "Warunki Microsoft",
+      "publisher": "Microsoft",
+      "delivery": "Pobranie przy instalacji lub zawartość pobieranej paczki",
+      "evidence": "Część danych",
+      "references": [
+        "https://learn.microsoft.com/en-us/visualstudio/releases/2026/redistribution"
+      ]
+    },
+    {
+      "id": "rt:xz",
+      "name": "XZ Utils / liblzma",
+      "version": "liblzma 5.8.4",
+      "license": "0BSD",
+      "publisher": "XZ Utils contributors",
+      "delivery": "Pobranie przy instalacji lub zawartość pobieranej paczki",
+      "evidence": "Licencja ustalona",
+      "references": [
+        "https://tukaani.org/xz/",
+        "https://github.com/astral-sh/python-build-standalone/blob/20261026/pythonbuild/downloads.json",
+        "https://github.com/astral-sh/python-build-standalone/releases/download/20261026/cpython-3.12.16%2B20261026-x86_64-pc-windows-msvc-install_only.tar.gz"
+      ]
+    },
+    {
+      "id": "rt:zlib",
+      "name": "zlib (CPython i Qt Multimedia)",
+      "version": "1.3.1",
+      "license": "Zlib",
+      "publisher": "Jean-loup Gailly i Mark Adler",
+      "delivery": "Pobranie przy instalacji lub zawartość pobieranej paczki",
+      "evidence": "Licencja ustalona",
+      "references": [
+        "https://zlib.net/zlib_license.html",
+        "https://github.com/astral-sh/python-build-standalone/releases/download/20261026/cpython-3.12.16%2B20261026-x86_64-pc-windows-msvc-install_only.tar.gz"
+      ]
+    },
+    {
+      "id": "rt:zlib-torch",
+      "name": "zlibwapi (PyTorch)",
+      "version": "1.2.3.0",
+      "license": "Zlib",
+      "publisher": "zlib contributors",
+      "delivery": "Pobranie przy instalacji lub zawartość pobieranej paczki",
+      "evidence": "Część danych",
+      "references": [
+        "https://zlib.net/zlib_license.html",
+        "https://download-r2.pytorch.org/whl/cu132/torch-2.13.0%2Bcu132-cp312-cp312-win_amd64.whl"
+      ]
+    },
+    {
+      "id": "snd:flac",
+      "name": "libFLAC w libsndfile",
+      "version": "1.4.3",
+      "license": "BSD-3-Clause",
+      "publisher": "Xiph.Org Foundation",
+      "delivery": "Pobranie przy instalacji lub zawartość pobieranej paczki",
+      "evidence": "Licencja ustalona",
+      "references": [
+        "https://github.com/xiph/flac/tree/1.4.3",
+        "https://raw.githubusercontent.com/xiph/flac/1.4.3/COPYING.Xiph",
+        "https://files.pythonhosted.org/packages/14/e9/6b761de83277f2f02ded7e7ea6f07828ec78e4b229b80e4ca55dd205b9dc/soundfile-0.13.1-py2.py3-none-win_amd64.whl"
+      ]
+    },
+    {
+      "id": "snd:lame",
+      "name": "LAME w libsndfile",
+      "version": "3.100 (oznaczenie w DLL)",
+      "license": "LGPL 2+ (koder)",
+      "publisher": "The LAME Project",
+      "delivery": "Pobranie przy instalacji lub zawartość pobieranej paczki",
+      "evidence": "Część danych",
+      "references": [
+        "https://github.com/bastibe/libsndfile-binaries/tree/a3e6f9769d0c7e91d2d036cf0fdbe5b4bbf18b87",
+        "https://lame.sourceforge.io/license.txt"
+      ]
+    },
+    {
+      "id": "snd:libsndfile",
+      "name": "libsndfile",
+      "version": "1.2.2",
+      "license": "LGPL-2.1-or-later",
+      "publisher": "libsndfile contributors",
+      "delivery": "Pobranie przy instalacji lub zawartość pobieranej paczki",
+      "evidence": "Licencja ustalona",
+      "references": [
+        "https://github.com/libsndfile/libsndfile/tree/1.2.2",
+        "https://files.pythonhosted.org/packages/14/e9/6b761de83277f2f02ded7e7ea6f07828ec78e4b229b80e4ca55dd205b9dc/soundfile-0.13.1-py2.py3-none-win_amd64.whl"
+      ]
+    },
+    {
+      "id": "snd:mpg123",
+      "name": "libmpg123 w libsndfile",
+      "version": "Wersja biblioteki nieustalona",
+      "license": "LGPL 2.1 według wydawcy",
+      "publisher": "Projekt mpg123",
+      "delivery": "Pobranie przy instalacji lub zawartość pobieranej paczki",
+      "evidence": "Część danych",
+      "references": [
+        "https://github.com/bastibe/libsndfile-binaries/tree/a3e6f9769d0c7e91d2d036cf0fdbe5b4bbf18b87",
+        "https://www.mpg123.de/"
+      ]
+    },
+    {
+      "id": "snd:ogg",
+      "name": "libogg w libsndfile",
+      "version": "Wersja biblioteki nieustalona",
+      "license": "BSD-3-Clause",
+      "publisher": "Xiph.Org Foundation",
+      "delivery": "Pobranie przy instalacji lub zawartość pobieranej paczki",
+      "evidence": "Część danych",
+      "references": [
+        "https://github.com/bastibe/libsndfile-binaries/tree/a3e6f9769d0c7e91d2d036cf0fdbe5b4bbf18b87",
+        "https://raw.githubusercontent.com/xiph/ogg/master/COPYING"
+      ]
+    },
+    {
+      "id": "snd:opus",
+      "name": "libopus w libsndfile",
+      "version": "1.5.2",
+      "license": "BSD-3-Clause",
+      "publisher": "Xiph.Org Foundation",
+      "delivery": "Pobranie przy instalacji lub zawartość pobieranej paczki",
+      "evidence": "Licencja ustalona",
+      "references": [
+        "https://github.com/xiph/opus/tree/v1.5.2",
+        "https://raw.githubusercontent.com/xiph/opus/v1.5.2/COPYING",
+        "https://files.pythonhosted.org/packages/14/e9/6b761de83277f2f02ded7e7ea6f07828ec78e4b229b80e4ca55dd205b9dc/soundfile-0.13.1-py2.py3-none-win_amd64.whl"
+      ]
+    },
+    {
+      "id": "snd:vorbis",
+      "name": "libVorbis w libsndfile",
+      "version": "1.3.7",
+      "license": "BSD-3-Clause",
+      "publisher": "Xiph.Org Foundation",
+      "delivery": "Pobranie przy instalacji lub zawartość pobieranej paczki",
+      "evidence": "Licencja ustalona",
+      "references": [
+        "https://github.com/xiph/vorbis/tree/v1.3.7",
+        "https://raw.githubusercontent.com/xiph/vorbis/v1.3.7/COPYING",
+        "https://files.pythonhosted.org/packages/14/e9/6b761de83277f2f02ded7e7ea6f07828ec78e4b229b80e4ca55dd205b9dc/soundfile-0.13.1-py2.py3-none-win_amd64.whl"
+      ]
+    },
+    {
+      "id": "src:faster-whisper",
+      "name": "faster-whisper (adaptacja generate_segments)",
+      "version": "1.2.1",
+      "license": "MIT",
+      "publisher": "SYSTRAN",
+      "delivery": "Kod dołączony w źródłach i EXE",
+      "evidence": "Licencja ustalona",
+      "references": [
+        "https://github.com/SYSTRAN/faster-whisper/tree/v1.2.1",
+        "https://github.com/SYSTRAN/faster-whisper/blob/v1.2.1/LICENSE"
+      ]
+    },
+    {
+      "id": "sys:curl",
+      "name": "curl.exe dostarczony przez Windows",
+      "version": "Zależna od systemu",
+      "license": "curl",
+      "publisher": "curl contributors / Microsoft",
+      "delivery": "Środowisko użytkownika",
+      "evidence": "Część danych",
+      "references": [
+        "https://curl.se/docs/copyright.html"
+      ]
+    },
+    {
+      "id": "sys:dotnet",
+      "name": "Microsoft .NET Framework",
+      "version": "4.8 wg BUILDING.md",
+      "license": "Warunki Microsoft",
+      "publisher": "Microsoft",
+      "delivery": "Środowisko użytkownika",
+      "evidence": "Część danych",
+      "references": [
+        "https://learn.microsoft.com/en-us/dotnet/framework/"
+      ]
+    },
+    {
+      "id": "sys:edge",
+      "name": "Microsoft Edge (przeglądarka użytkownika)",
+      "version": "Zależna od urządzenia",
+      "license": "Warunki Microsoft",
+      "publisher": "Microsoft",
+      "delivery": "Środowisko użytkownika",
+      "evidence": "Część danych",
+      "references": [
+        "https://www.microsoft.com/edge"
+      ]
+    },
+    {
+      "id": "sys:nvidia-driver",
+      "name": "NVIDIA sterownik GPU",
+      "version": "Zależna od systemu / opcjonalna",
+      "license": "Warunki NVIDIA",
+      "publisher": "NVIDIA",
+      "delivery": "Środowisko użytkownika",
+      "evidence": "Część danych",
+      "references": [
+        "https://www.nvidia.com/download/index.aspx"
+      ]
+    },
+    {
+      "id": "sys:powershell",
+      "name": "Windows PowerShell",
+      "version": "5.1",
+      "license": "Warunki Microsoft",
+      "publisher": "Microsoft",
+      "delivery": "Środowisko użytkownika",
+      "evidence": "Część danych",
+      "references": [
+        "https://learn.microsoft.com/en-us/powershell/scripting/what-is-windows-powershell"
+      ]
+    },
+    {
+      "id": "sys:tar",
+      "name": "tar.exe dostarczony przez Windows",
+      "version": "Zależna od systemu",
+      "license": "BSD-2-Clause",
+      "publisher": "libarchive contributors / Microsoft",
+      "delivery": "Środowisko użytkownika",
+      "evidence": "Część danych",
+      "references": [
+        "https://www.libarchive.org/"
+      ]
+    },
+    {
+      "id": "sys:windows",
+      "name": "Windows x64, Windows Installer i systemowy WinHTTP",
+      "version": "Windows 10/11 x64 wg BUILDING.md",
+      "license": "Warunki Microsoft",
+      "publisher": "Microsoft",
+      "delivery": "Środowisko użytkownika",
+      "evidence": "Część danych",
+      "references": [
+        "https://www.microsoft.com/useterms"
+      ]
+    },
+    {
+      "id": "vendor:pip:cachecontrol",
+      "name": "CacheControl (w pip)",
+      "version": "0.14.4",
+      "license": "Apache-2.0",
+      "publisher": "Nie wskazano w materiale",
+      "delivery": "Używany przy budowie",
+      "evidence": "Licencja ustalona",
+      "references": [
+        "https://pypi.org/project/pip/26.2.2/",
+        "https://github.com/astral-sh/python-build-standalone/releases/tag/20261026",
+        "https://github.com/astral-sh/python-build-standalone/releases/download/20261026/cpython-3.12.16%2B20261026-x86_64-pc-windows-msvc-install_only.tar.gz"
+      ]
+    },
+    {
+      "id": "vendor:pip:certifi",
+      "name": "certifi (w pip)",
+      "version": "2026.10.19",
+      "license": "MPL-2.0",
+      "publisher": "Nie wskazano w materiale",
+      "delivery": "Używany przy budowie",
+      "evidence": "Licencja ustalona",
+      "references": [
+        "https://pypi.org/project/pip/26.2.2/",
+        "https://github.com/astral-sh/python-build-standalone/releases/tag/20261026",
+        "https://github.com/astral-sh/python-build-standalone/releases/download/20261026/cpython-3.12.16%2B20261026-x86_64-pc-windows-msvc-install_only.tar.gz"
+      ]
+    },
+    {
+      "id": "vendor:pip:distlib",
+      "name": "distlib (w pip)",
+      "version": "0.4.2",
+      "license": "Python-2.0",
+      "publisher": "Nie wskazano w materiale",
+      "delivery": "Używany przy budowie",
+      "evidence": "Licencja ustalona",
+      "references": [
+        "https://pypi.org/project/pip/26.2.2/",
+        "https://github.com/astral-sh/python-build-standalone/releases/tag/20261026",
+        "https://github.com/astral-sh/python-build-standalone/releases/download/20261026/cpython-3.12.16%2B20261026-x86_64-pc-windows-msvc-install_only.tar.gz"
+      ]
+    },
+    {
+      "id": "vendor:pip:distro",
+      "name": "distro (w pip)",
+      "version": "1.9.0",
+      "license": "Apache-2.0",
+      "publisher": "Nie wskazano w materiale",
+      "delivery": "Używany przy budowie",
+      "evidence": "Licencja ustalona",
+      "references": [
+        "https://pypi.org/project/pip/26.2.2/",
+        "https://github.com/astral-sh/python-build-standalone/releases/tag/20261026",
+        "https://github.com/astral-sh/python-build-standalone/releases/download/20261026/cpython-3.12.16%2B20261026-x86_64-pc-windows-msvc-install_only.tar.gz"
+      ]
+    },
+    {
+      "id": "vendor:pip:idna",
+      "name": "idna (w pip)",
+      "version": "3.18",
+      "license": "BSD-3-Clause",
+      "publisher": "Nie wskazano w materiale",
+      "delivery": "Używany przy budowie",
+      "evidence": "Licencja ustalona",
+      "references": [
+        "https://pypi.org/project/pip/26.2.2/",
+        "https://github.com/astral-sh/python-build-standalone/releases/tag/20261026",
+        "https://github.com/astral-sh/python-build-standalone/releases/download/20261026/cpython-3.12.16%2B20261026-x86_64-pc-windows-msvc-install_only.tar.gz"
+      ]
+    },
+    {
+      "id": "vendor:pip:msgpack",
+      "name": "msgpack (w pip)",
+      "version": "1.1.2",
+      "license": "Apache-2.0",
+      "publisher": "Nie wskazano w materiale",
+      "delivery": "Używany przy budowie",
+      "evidence": "Licencja ustalona",
+      "references": [
+        "https://pypi.org/project/pip/26.2.2/",
+        "https://github.com/astral-sh/python-build-standalone/releases/tag/20261026",
+        "https://github.com/astral-sh/python-build-standalone/releases/download/20261026/cpython-3.12.16%2B20261026-x86_64-pc-windows-msvc-install_only.tar.gz"
+      ]
+    },
+    {
+      "id": "vendor:pip:packaging",
+      "name": "packaging (w pip)",
+      "version": "26.2",
+      "license": "Apache-2.0 OR BSD-2-Clause",
+      "publisher": "Nie wskazano w materiale",
+      "delivery": "Używany przy budowie",
+      "evidence": "Licencja ustalona",
+      "references": [
+        "https://pypi.org/project/pip/26.2.2/",
+        "https://github.com/astral-sh/python-build-standalone/releases/tag/20261026",
+        "https://github.com/astral-sh/python-build-standalone/releases/download/20261026/cpython-3.12.16%2B20261026-x86_64-pc-windows-msvc-install_only.tar.gz"
+      ]
+    },
+    {
+      "id": "vendor:pip:platformdirs",
+      "name": "platformdirs (w pip)",
+      "version": "4.10.0",
+      "license": "MIT",
+      "publisher": "Nie wskazano w materiale",
+      "delivery": "Używany przy budowie",
+      "evidence": "Licencja ustalona",
+      "references": [
+        "https://pypi.org/project/pip/26.2.2/",
+        "https://github.com/astral-sh/python-build-standalone/releases/tag/20261026",
+        "https://github.com/astral-sh/python-build-standalone/releases/download/20261026/cpython-3.12.16%2B20261026-x86_64-pc-windows-msvc-install_only.tar.gz"
+      ]
+    },
+    {
+      "id": "vendor:pip:pygments",
+      "name": "pygments (w pip)",
+      "version": "2.20.0",
+      "license": "BSD-2-Clause",
+      "publisher": "Nie wskazano w materiale",
+      "delivery": "Używany przy budowie",
+      "evidence": "Licencja ustalona",
+      "references": [
+        "https://pypi.org/project/pip/26.2.2/",
+        "https://github.com/astral-sh/python-build-standalone/releases/tag/20261026",
+        "https://github.com/astral-sh/python-build-standalone/releases/download/20261026/cpython-3.12.16%2B20261026-x86_64-pc-windows-msvc-install_only.tar.gz"
+      ]
+    },
+    {
+      "id": "vendor:pip:pyproject-hooks",
+      "name": "pyproject-hooks (w pip)",
+      "version": "1.2.0",
+      "license": "MIT",
+      "publisher": "Nie wskazano w materiale",
+      "delivery": "Używany przy budowie",
+      "evidence": "Licencja ustalona",
+      "references": [
+        "https://pypi.org/project/pip/26.2.2/",
+        "https://github.com/astral-sh/python-build-standalone/releases/tag/20261026",
+        "https://github.com/astral-sh/python-build-standalone/releases/download/20261026/cpython-3.12.16%2B20261026-x86_64-pc-windows-msvc-install_only.tar.gz"
+      ]
+    },
+    {
+      "id": "vendor:pip:requests",
+      "name": "requests (w pip)",
+      "version": "2.34.2",
+      "license": "Apache-2.0",
+      "publisher": "Nie wskazano w materiale",
+      "delivery": "Używany przy budowie",
+      "evidence": "Licencja ustalona",
+      "references": [
+        "https://pypi.org/project/pip/26.2.2/",
+        "https://github.com/astral-sh/python-build-standalone/releases/tag/20261026",
+        "https://github.com/astral-sh/python-build-standalone/releases/download/20261026/cpython-3.12.16%2B20261026-x86_64-pc-windows-msvc-install_only.tar.gz"
+      ]
+    },
+    {
+      "id": "vendor:pip:resolvelib",
+      "name": "resolvelib (w pip)",
+      "version": "1.2.1",
+      "license": "ISC",
+      "publisher": "Nie wskazano w materiale",
+      "delivery": "Używany przy budowie",
+      "evidence": "Licencja ustalona",
+      "references": [
+        "https://pypi.org/project/pip/26.2.2/",
+        "https://github.com/astral-sh/python-build-standalone/releases/tag/20261026",
+        "https://github.com/astral-sh/python-build-standalone/releases/download/20261026/cpython-3.12.16%2B20261026-x86_64-pc-windows-msvc-install_only.tar.gz"
+      ]
+    },
+    {
+      "id": "vendor:pip:rich",
+      "name": "rich (w pip)",
+      "version": "14.2.0",
+      "license": "MIT",
+      "publisher": "Nie wskazano w materiale",
+      "delivery": "Używany przy budowie",
+      "evidence": "Licencja ustalona",
+      "references": [
+        "https://pypi.org/project/pip/26.2.2/",
+        "https://github.com/astral-sh/python-build-standalone/releases/tag/20261026",
+        "https://github.com/astral-sh/python-build-standalone/releases/download/20261026/cpython-3.12.16%2B20261026-x86_64-pc-windows-msvc-install_only.tar.gz"
+      ]
+    },
+    {
+      "id": "vendor:pip:setuptools",
+      "name": "setuptools (w pip)",
+      "version": "70.3.0",
+      "license": "MIT",
+      "publisher": "Nie wskazano w materiale",
+      "delivery": "Używany przy budowie",
+      "evidence": "Licencja ustalona",
+      "references": [
+        "https://pypi.org/project/pip/26.2.2/",
+        "https://github.com/astral-sh/python-build-standalone/releases/tag/20261026",
+        "https://github.com/astral-sh/python-build-standalone/releases/download/20261026/cpython-3.12.16%2B20261026-x86_64-pc-windows-msvc-install_only.tar.gz"
+      ]
+    },
+    {
+      "id": "vendor:pip:tomli",
+      "name": "tomli (w pip)",
+      "version": "2.4.1",
+      "license": "MIT",
+      "publisher": "Nie wskazano w materiale",
+      "delivery": "Używany przy budowie",
+      "evidence": "Licencja ustalona",
+      "references": [
+        "https://pypi.org/project/pip/26.2.2/",
+        "https://github.com/astral-sh/python-build-standalone/releases/tag/20261026",
+        "https://github.com/astral-sh/python-build-standalone/releases/download/20261026/cpython-3.12.16%2B20261026-x86_64-pc-windows-msvc-install_only.tar.gz"
+      ]
+    },
+    {
+      "id": "vendor:pip:tomli-w",
+      "name": "tomli-w (w pip)",
+      "version": "1.2.0",
+      "license": "MIT",
+      "publisher": "Nie wskazano w materiale",
+      "delivery": "Używany przy budowie",
+      "evidence": "Licencja ustalona",
+      "references": [
+        "https://pypi.org/project/pip/26.2.2/",
+        "https://github.com/astral-sh/python-build-standalone/releases/tag/20261026",
+        "https://github.com/astral-sh/python-build-standalone/releases/download/20261026/cpython-3.12.16%2B20261026-x86_64-pc-windows-msvc-install_only.tar.gz"
+      ]
+    },
+    {
+      "id": "vendor:pip:truststore",
+      "name": "truststore (w pip)",
+      "version": "0.10.4",
+      "license": "MIT",
+      "publisher": "Nie wskazano w materiale",
+      "delivery": "Używany przy budowie",
+      "evidence": "Licencja ustalona",
+      "references": [
+        "https://pypi.org/project/pip/26.2.2/",
+        "https://github.com/astral-sh/python-build-standalone/releases/tag/20261026",
+        "https://github.com/astral-sh/python-build-standalone/releases/download/20261026/cpython-3.12.16%2B20261026-x86_64-pc-windows-msvc-install_only.tar.gz"
+      ]
+    },
+    {
+      "id": "vendor:pip:urllib3",
+      "name": "urllib3 (w pip)",
+      "version": "2.7.0",
+      "license": "MIT",
+      "publisher": "Nie wskazano w materiale",
+      "delivery": "Używany przy budowie",
+      "evidence": "Licencja ustalona",
+      "references": [
+        "https://pypi.org/project/pip/26.2.2/",
+        "https://github.com/astral-sh/python-build-standalone/releases/tag/20261026",
+        "https://github.com/astral-sh/python-build-standalone/releases/download/20261026/cpython-3.12.16%2B20261026-x86_64-pc-windows-msvc-install_only.tar.gz"
+      ]
+    },
+    {
+      "id": "vendor:pyannote:wespeaker",
+      "name": "WeSpeaker w pyannote.audio",
+      "version": "4.1.1 · wersja paczki",
+      "license": "Apache-2.0",
+      "publisher": "Hervé BREDIN",
+      "delivery": "Pobranie przy instalacji lub zawartość pobieranej paczki",
+      "evidence": "Licencja ustalona",
+      "references": [
+        "https://pypi.org/project/pyannote-audio/4.1.1/"
+      ]
+    },
+    {
+      "id": "vendor:setuptools:autocommand",
+      "name": "autocommand (w setuptools)",
+      "version": "2.2.2",
+      "license": "LGPL 3.0",
+      "publisher": "Nathan West",
+      "delivery": "Używany przy budowie",
+      "evidence": "Część danych",
+      "references": [
+        "https://github.com/Lucretiel/autocommand",
+        "https://pypi.org/project/setuptools/84.2.1/",
+        "https://files.pythonhosted.org/packages/ef/55/6dc6d6bb953bdfc52519a0059592c52b6e3b8ad51cf8256dffceb55b0610/setuptools-84.2.1-py3-none-any.whl"
+      ]
+    },
+    {
+      "id": "vendor:setuptools:backports-tarfile",
+      "name": "backports.tarfile (w setuptools)",
+      "version": "1.2.0",
+      "license": "MIT",
+      "publisher": "Jason R. Coombs",
+      "delivery": "Pobranie przy instalacji lub zawartość pobieranej paczki",
+      "evidence": "Licencja ustalona",
+      "references": [
+        "https://pypi.org/project/setuptools/84.2.1/",
+        "https://files.pythonhosted.org/packages/ef/55/6dc6d6bb953bdfc52519a0059592c52b6e3b8ad51cf8256dffceb55b0610/setuptools-84.2.1-py3-none-any.whl"
+      ]
+    },
+    {
+      "id": "vendor:setuptools:importlib-metadata",
+      "name": "importlib_metadata (w setuptools)",
+      "version": "8.7.1",
+      "license": "Apache-2.0",
+      "publisher": "Jason R. Coombs",
+      "delivery": "Pobranie przy instalacji lub zawartość pobieranej paczki",
+      "evidence": "Licencja ustalona",
+      "references": [
+        "https://pypi.org/project/setuptools/84.2.1/",
+        "https://files.pythonhosted.org/packages/ef/55/6dc6d6bb953bdfc52519a0059592c52b6e3b8ad51cf8256dffceb55b0610/setuptools-84.2.1-py3-none-any.whl"
+      ]
+    },
+    {
+      "id": "vendor:setuptools:jaraco-context",
+      "name": "jaraco.context (w setuptools)",
+      "version": "6.1.0",
+      "license": "MIT",
+      "publisher": "Jason R. Coombs",
+      "delivery": "Pobranie przy instalacji lub zawartość pobieranej paczki",
+      "evidence": "Licencja ustalona",
+      "references": [
+        "https://pypi.org/project/setuptools/84.2.1/",
+        "https://files.pythonhosted.org/packages/ef/55/6dc6d6bb953bdfc52519a0059592c52b6e3b8ad51cf8256dffceb55b0610/setuptools-84.2.1-py3-none-any.whl"
+      ]
+    },
+    {
+      "id": "vendor:setuptools:jaraco-functools",
+      "name": "jaraco.functools (w setuptools)",
+      "version": "4.4.0",
+      "license": "MIT",
+      "publisher": "Jason R. Coombs",
+      "delivery": "Pobranie przy instalacji lub zawartość pobieranej paczki",
+      "evidence": "Licencja ustalona",
+      "references": [
+        "https://pypi.org/project/setuptools/84.2.1/",
+        "https://files.pythonhosted.org/packages/ef/55/6dc6d6bb953bdfc52519a0059592c52b6e3b8ad51cf8256dffceb55b0610/setuptools-84.2.1-py3-none-any.whl"
+      ]
+    },
+    {
+      "id": "vendor:setuptools:jaraco-text",
+      "name": "jaraco.text (w setuptools)",
+      "version": "4.0.0",
+      "license": "MIT",
+      "publisher": "Jason R. Coombs",
+      "delivery": "Pobranie przy instalacji lub zawartość pobieranej paczki",
+      "evidence": "Licencja ustalona",
+      "references": [
+        "https://pypi.org/project/setuptools/84.2.1/",
+        "https://files.pythonhosted.org/packages/ef/55/6dc6d6bb953bdfc52519a0059592c52b6e3b8ad51cf8256dffceb55b0610/setuptools-84.2.1-py3-none-any.whl"
+      ]
+    },
+    {
+      "id": "vendor:setuptools:more-itertools",
+      "name": "more-itertools (w setuptools)",
+      "version": "10.8.0",
+      "license": "MIT",
+      "publisher": "Erik Rose",
+      "delivery": "Pobranie przy instalacji lub zawartość pobieranej paczki",
+      "evidence": "Część danych",
+      "references": [
+        "https://pypi.org/project/setuptools/84.2.1/",
+        "https://files.pythonhosted.org/packages/ef/55/6dc6d6bb953bdfc52519a0059592c52b6e3b8ad51cf8256dffceb55b0610/setuptools-84.2.1-py3-none-any.whl"
+      ]
+    },
+    {
+      "id": "vendor:setuptools:packaging",
+      "name": "packaging (w setuptools)",
+      "version": "26.3",
+      "license": "Apache-2.0 OR BSD-2-Clause",
+      "publisher": "Donald Stufft",
+      "delivery": "Pobranie przy instalacji lub zawartość pobieranej paczki",
+      "evidence": "Część danych",
+      "references": [
+        "https://pypi.org/project/setuptools/84.2.1/",
+        "https://files.pythonhosted.org/packages/ef/55/6dc6d6bb953bdfc52519a0059592c52b6e3b8ad51cf8256dffceb55b0610/setuptools-84.2.1-py3-none-any.whl"
+      ]
+    },
+    {
+      "id": "vendor:setuptools:platformdirs",
+      "name": "platformdirs (w setuptools)",
+      "version": "4.4.0",
+      "license": "MIT",
+      "publisher": "Nie wskazano w materiale",
+      "delivery": "Używany przy budowie",
+      "evidence": "Licencja ustalona",
+      "references": [
+        "https://pypi.org/project/setuptools/84.2.1/",
+        "https://files.pythonhosted.org/packages/ef/55/6dc6d6bb953bdfc52519a0059592c52b6e3b8ad51cf8256dffceb55b0610/setuptools-84.2.1-py3-none-any.whl"
+      ]
+    },
+    {
+      "id": "vendor:setuptools:tomli",
+      "name": "tomli (w setuptools)",
+      "version": "2.4.0",
+      "license": "MIT",
+      "publisher": "Taneli Hukkinen",
+      "delivery": "Pobranie przy instalacji lub zawartość pobieranej paczki",
+      "evidence": "Licencja ustalona",
+      "references": [
+        "https://pypi.org/project/setuptools/84.2.1/",
+        "https://files.pythonhosted.org/packages/ef/55/6dc6d6bb953bdfc52519a0059592c52b6e3b8ad51cf8256dffceb55b0610/setuptools-84.2.1-py3-none-any.whl"
+      ]
+    },
+    {
+      "id": "vendor:setuptools:wheel",
+      "name": "wheel (w setuptools)",
+      "version": "0.46.3",
+      "license": "MIT",
+      "publisher": "Daniel Holth",
+      "delivery": "Pobranie przy instalacji lub zawartość pobieranej paczki",
+      "evidence": "Licencja ustalona",
+      "references": [
+        "https://pypi.org/project/setuptools/84.2.1/",
+        "https://files.pythonhosted.org/packages/ef/55/6dc6d6bb953bdfc52519a0059592c52b6e3b8ad51cf8256dffceb55b0610/setuptools-84.2.1-py3-none-any.whl"
+      ]
+    },
+    {
+      "id": "vendor:setuptools:zipp",
+      "name": "zipp (w setuptools)",
+      "version": "3.23.0",
+      "license": "MIT",
+      "publisher": "Jason R. Coombs",
+      "delivery": "Pobranie przy instalacji lub zawartość pobieranej paczki",
+      "evidence": "Licencja ustalona",
+      "references": [
+        "https://pypi.org/project/setuptools/84.2.1/",
+        "https://files.pythonhosted.org/packages/ef/55/6dc6d6bb953bdfc52519a0059592c52b6e3b8ad51cf8256dffceb55b0610/setuptools-84.2.1-py3-none-any.whl"
+      ]
+    },
+    {
+      "id": "vendor:sklearn:array-api-compat",
+      "name": "array-api-compat w scikit-learn",
+      "version": "1.9.1 · wersja paczki",
+      "license": "MIT",
+      "publisher": "scikit-learn developers",
+      "delivery": "Pobranie przy instalacji lub zawartość pobieranej paczki",
+      "evidence": "Licencja ustalona",
+      "references": [
+        "https://pypi.org/project/scikit-learn/1.9.1/"
+      ]
+    },
+    {
+      "id": "vendor:sklearn:array-api-extra",
+      "name": "array-api-extra w scikit-learn",
+      "version": "1.9.1 · wersja paczki",
+      "license": "MIT",
+      "publisher": "scikit-learn developers",
+      "delivery": "Pobranie przy instalacji lub zawartość pobieranej paczki",
+      "evidence": "Licencja ustalona",
+      "references": [
+        "https://pypi.org/project/scikit-learn/1.9.1/"
+      ]
+    }
+  ]
+}

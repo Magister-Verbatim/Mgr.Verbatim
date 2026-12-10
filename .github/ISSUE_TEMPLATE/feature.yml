@@ -1,0 +1,19 @@
+name: Uwagi i propozycje / Feedback and suggestions
+description: Opisz uwagę lub zmianę, która pomogłaby Ci w pracy. Polish and English accepted.
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Uwaga lub potrzeba / Feedback or need
+      description: Czego dotyczy uwaga? W jakiej sytuacji pojawia się potrzeba zmiany?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proponowana zmiana / Suggested change
+      description: Jeśli masz propozycję, opisz ją na przykładzie syntetycznym. Pomiń rzeczywiste projekty i nagrania.
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Obecny sposób pracy / Current workaround

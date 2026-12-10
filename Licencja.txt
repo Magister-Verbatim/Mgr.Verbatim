@@ -1,0 +1,70 @@
+Magister Verbatim 0.7.2 | Licencja MIT i uwagi dla użytkownika:
+Copyright (c) 2026 Piotr Lewulis
+Format cytowania:
+Lewulis, P. (2026). Magister Verbatim: offline interview transcriptions (Version 0.7.2) [Computer software].
+
+Licencja MIT (pełna treść poniżej) pozwala bezpłatnie używać, modyfikować i przekazywać dalej kod Magister Verbatim, także w zastosowaniach komercyjnych, pod warunkiem zachowania oznaczenia praw autorskich i pełnego tekstu licencji MIT w kopiach lub istotnych częściach kodu. Komponenty zewnętrzne i modele mają odrębne warunki. Pełny tekst MIT znajduje się poniżej.
+
+Magister Verbatim jest udostępniany „as is”. W zakresie dopuszczalnym przez prawo autor nie udziela gwarancji i nie odpowiada za szkody wynikające z użycia programu, jego działania lub wyników. Przed wykorzystaniem transkrypcji zawsze porównaj ją z nagraniem i zweryfikuj - modele rozpoznawania głosu mogą mylić słowa, a jakość transkrypcji zależy też od jakości nagrania źródłowego.
+
+Magister Verbatim jest zbudowany tak, aby transkrypcja, kontrola i redakcja treści odbywały się lokalnie (na zasobach sprzętowych użytkownika). Instalator potrzebuje dostępu do Internetu aby pobrać wszystkie komponenty zależne. Następnie na etapie konfiguracji, osobny kreator potrzebuje dostępu do Internetu do pobrania wybranych modeli ASR i LLM. W już zainstalowanym programie dostęp do Internetu nie jest potrzebny do jego działania, a reguły Zapory Windows blokują dostęp procesów przetwarzania danych do sieci zewnętrznej. Nagrania ani treść wywiadów nie są wysyłane do zewnętrznych usługodawców. Lokalny model LLM dostaje tekst z transkrypcji, a nie dźwięk.
+
+Niektóre LLM podlegają zasadom ograniczającym przetwarzanie danych osobowych z ich wykorzystaniem (nawet offline). Zadbaj, aby tekst wywiadu przekazywany do redakcji był wówczas wolny od takich danych. Wynika to z zasad nałożonych przez zewnętrznego dostawcę komponentu, np. SpeakLeash dla Bielika. Aby uniknąć przetwarzania danych przez lokalny LLM możesz wybrać opcję „Bez instalacji LLM”. Wykaz odrębnych licencji znajduje się w THIRD_PARTY.md.
+
+Opcja „Eksportuj dane projektu…” zapisuje lokalnie ZIP bez plików audio. Pakiet może zawierać treść wywiadu, metadane oraz polecenia i odpowiedzi modelu językowego. Przed udostępnieniem sprawdź zawartość archiwum.
+
+Pełna treść licencji MIT (tłumaczenie polskie)
+
+Copyright (c) 2026 Piotr Lewulis
+
+Niniejszym udziela się bezpłatnego zezwolenia każdej osobie, która uzyska kopię tego oprogramowania oraz powiązanych plików dokumentacji („Oprogramowanie”), na korzystanie z Oprogramowania bez ograniczeń, w tym między innymi na jego używanie, kopiowanie, modyfikowanie, łączenie, publikowanie, rozpowszechnianie, udzielanie sublicencji i sprzedaż kopii Oprogramowania, a także na zezwalanie na to osobom, którym udostępniono Oprogramowanie, pod następującym warunkiem.
+
+Powyższą informację o prawach autorskich i niniejszą informację o zezwoleniu należy dołączać do wszystkich kopii lub istotnych części Oprogramowania.
+
+OPROGRAMOWANIE JEST DOSTARCZANE „TAK, JAK JEST”, BEZ JAKICHKOLWIEK GWARANCJI, WYRAŹNYCH LUB DOROZUMIANYCH, W TYM MIĘDZY INNYMI GWARANCJI PRZYDATNOŚCI HANDLOWEJ, PRZYDATNOŚCI DO OKREŚLONEGO CELU I NIENARUSZANIA PRAW. W ŻADNYM PRZYPADKU AUTORZY LUB WŁAŚCICIELE PRAW AUTORSKICH NIE ODPOWIADAJĄ ZA JAKIEKOLWIEK ROSZCZENIA, SZKODY LUB INNĄ ODPOWIEDZIALNOŚĆ, NIEZALEŻNIE OD TEGO, CZY WYNIKAJĄ ONE Z UMOWY, CZYNU NIEDOZWOLONEGO LUB INNEJ PODSTAWY, POWSTAŁYCH W ZWIĄZKU Z OPROGRAMOWANIEM, JEGO UŻYWANIEM LUB INNYMI CZYNNOŚCIAMI DOTYCZĄCYMI OPROGRAMOWANIA ALBO BĘDĄCYCH ICH SKUTKIEM.
+
+Standardowy tekst angielski licencji MIT znajduje się w pliku LICENSE.
+
+----- English -----
+
+Magister Verbatim 0.7.2 | MIT License and User Notices:
+Copyright (c) 2026 Piotr Lewulis
+
+Citation format:
+Lewulis, P. (2026). Magister Verbatim: offline interview transcriptions (Version 0.7.2) [Computer software].
+
+The MIT License (full text below) permits the free use, modification, and redistribution of the Magister Verbatim code, including for commercial purposes, provided that the copyright notice and the full text of the MIT License are retained in copies or substantial portions of the code. Third-party components and models are subject to separate terms. The full text of the MIT License is provided below.
+
+Magister Verbatim is provided “as is”. To the extent permitted by law, the author provides no warranties and accepts no liability for damages arising from the use, operation, or output of the software. Before using a transcript, always compare it with the original recording and verify its accuracy – speech recognition models may misrecognise words, and transcription quality also depends on the quality of the source recording.
+
+Magister Verbatim is designed to perform transcription, validation, and text editing locally (using the user's own hardware resources). The installer requires Internet access to download all dependencies. Subsequently, during configuration, a separate setup wizard requires Internet access to download the selected ASR and LLM models. Once installed, the software does not require Internet access to operate, and Windows Firewall rules prevent data-processing processes from accessing external networks. Neither recordings nor interview content are transmitted to external service providers. The local LLM receives the transcribed text, not the audio.
+
+Some LLMs are subject to terms restricting the processing of personal data (even offline). In such cases, ensure that the interview text submitted for editing is free of such data. These restrictions arise from the terms imposed by the third-party component provider, e.g. SpeakLeash for Bielik. To avoid data processing by a local LLM, you can select the “Do not install an LLM” option. A list of separate licenses is provided in THIRD_PARTY.md.
+
+The “Eksportuj dane projektu…” (Export project data…) option saves a local ZIP without audio files. It can contain interview text, metadata, and prompts and responses from the language model. Review the contents before sharing the archive.
+
+Full text of the MIT License (original English version):
+
+MIT License
+
+Copyright (c) 2026 Piotr Lewulis
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+The standard English MIT license text is in the LICENSE file.

@@ -1,0 +1,21 @@
+{
+  "Whisper-MIT.txt": "https://raw.githubusercontent.com/openai/whisper/main/LICENSE",
+  "Apache-2.0.txt": "https://www.apache.org/licenses/LICENSE-2.0.txt",
+  "CC-BY-4.0.txt": "https://creativecommons.org/licenses/by/4.0/legalcode.txt",
+  "Mistral-AI-7B-MODEL_CARD.md": "https://huggingface.co/mistralai/Mistral-7B-Instruct-v0.3/raw/main/README.md",
+  "Mistral-AI-NeMo-MODEL_CARD.md": "https://huggingface.co/mistralai/Mistral-Nemo-Instruct-2407/raw/main/README.md",
+  "asr-G16-MODEL_CARD.md": "https://huggingface.co/Systran/faster-whisper-large-v3/resolve/edaa852ec7e145841d8ffdb056a99866b5f0a478/README.md",
+  "asr-C16-MODEL_CARD.md": "https://huggingface.co/Systran/faster-whisper-medium/resolve/08e178d48790749d25932bbc082711ddcfdfbc4f/README.md",
+  "diarization-MODEL_CARD.md": "https://huggingface.co/pyannote/speaker-diarization-community-1/resolve/3533c8cf8e369892e6b79ff1bf80f7b0286a54ee/README.md",
+  "bielik-G16-MODEL_CARD.md": "https://huggingface.co/speakleash/Bielik-11B-v3.0-Instruct-GGUF/resolve/518fbbc2e677bf490776e4a98a300a822faca1a2/README.md",
+  "bielik-C16-MODEL_CARD.md": "https://huggingface.co/speakleash/Bielik-11B-v3.0-Instruct-GGUF/resolve/518fbbc2e677bf490776e4a98a300a822faca1a2/README.md",
+  "whisper-tiny-MODEL_CARD.md": "https://huggingface.co/Systran/faster-whisper-tiny/resolve/d90ca5fe260221311c53c58e660288d3deb8d356/README.md",
+  "whisper-base-MODEL_CARD.md": "https://huggingface.co/Systran/faster-whisper-base/resolve/ebe41f70d5b6dfa9166e2c581c45c9c0cfc57b66/README.md",
+  "whisper-small-MODEL_CARD.md": "https://huggingface.co/Systran/faster-whisper-small/resolve/536b0662742c02347bc0e980a01041f333bce120/README.md",
+  "whisper-large-v2-MODEL_CARD.md": "https://huggingface.co/Systran/faster-whisper-large-v2/resolve/f0fe81560cb8b68660e564f55dd99207059c092e/README.md",
+  "whisper-turbo-MODEL_CARD.md": "https://huggingface.co/mobiuslabsgmbh/faster-whisper-large-v3-turbo/resolve/0a363e9161cbc7ed1431c9597a8ceaf0c4f78fcf/README.md",
+  "wav2vec2-pl-MODEL_CARD.md": "https://huggingface.co/jonatasgrosman/wav2vec2-large-xlsr-53-polish/resolve/6b1cea36bd8bc5f65ec8081667cd9c0207d51970/README.md",
+  "bielik-4.5B-MODEL_CARD.md": "https://huggingface.co/speakleash/Bielik-4.5B-v3.0-Instruct-GGUF/resolve/3ee7b47bcd0ad7bc6a4c45bb7bad3e0b2fe066ad/README.md",
+  "mistral-7B-MODEL_CARD.md": "https://huggingface.co/bartowski/Mistral-7B-Instruct-v0.3-GGUF/resolve/61fd4167fff3ab01ee1cfe0da183fa27a944db48/README.md",
+  "mistral-nemo-MODEL_CARD.md": "https://huggingface.co/bartowski/Mistral-Nemo-Instruct-2407-GGUF/resolve/a2dd64a0a76ea1bdb2bb6ab6fa5496b003c7c908/README.md"
+}

@@ -1,0 +1,14 @@
+name: Prywatny kontakt / Private contact
+description: "Formularz publiczny. Sprawy poufne / Confidential matters: mgr.verbatim@pm.me."
+title: Pytanie ogólne o kontakt / General contact question
+body:
+  - type: markdown
+    attributes:
+      value: "To zgłoszenie jest publiczne. W sprawie luk bezpieczeństwa i innych spraw poufnych napisz na mgr.verbatim@pm.me. This is a public form. Email security vulnerabilities and other confidential matters to mgr.verbatim@pm.me."
+  - type: checkboxes
+    id: contact
+    attributes:
+      label: Prywatny kontakt / Private contact
+      options:
+        - label: Zgłoszenie nie zawiera poufnych szczegółów / This issue contains no confidential details.
+          required: true

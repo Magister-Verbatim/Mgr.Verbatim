@@ -1,0 +1,13 @@
+Intel OpenMP używany przez CTranslate2 i PyTorch
+
+DLL z CTranslate2 4.8.1: _internal/ctranslate2/libiomp5md.dll.
+DLL jest zgodna bajtowo z plikiem w intel_openmp-2025.3.0-py2.py3-none-win_amd64.whl.
+https://pypi.org/project/intel-openmp/2025.3.0/
+SHA-256 koła: 8ff899d01a41b92ffe0e618b221ea633127d16df726086082d381c431c31339d.
+
+DLL z PyTorch 2.13.0+cu132: _internal/torch/lib/libiomp5md.dll oraz libiompstubs5md.dll.
+Obie są zgodne bajtowo z plikami w intel_openmp-2026.1.0-py2.py3-none-win_amd64.whl.
+https://pypi.org/project/intel-openmp/2026.1.0/
+SHA-256 koła: 8f9f86d93da9d549eec7bae26d65d6188ed748792ce655b5cdbc2e1a15cb7206.
+
+Dołączono osobne warunki Intel odpowiadające tej wersji. Wykaz jest informacyjny. Instalator pobiera oryginalne pakiety producentów.

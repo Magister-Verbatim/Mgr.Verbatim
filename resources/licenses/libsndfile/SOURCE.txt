@@ -1,0 +1,4 @@
+Bundled libsndfile 1.2.2; LGPL 2.1 or later.
+Corresponding upstream source and build instructions:
+https://github.com/libsndfile/libsndfile/tree/1.2.2
+SoundFile wheel build scripts: https://github.com/bastibe/python-soundfile/tree/0.13.1

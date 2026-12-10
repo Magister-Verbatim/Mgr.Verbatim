@@ -1,0 +1,5 @@
+FlatBuffers 25.12.19
+The PyPI wheel does not contain the separate LICENSE file. This copy
+comes from the matching version tag in the FlatBuffers repository.
+https://pypi.org/project/flatbuffers/25.12.19/
+https://github.com/google/flatbuffers/blob/v25.12.19/LICENSE
