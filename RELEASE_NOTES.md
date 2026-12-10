@@ -1,26 +1,27 @@
 # Magister Verbatim 0.7.2
 
-*on the record, off the cloud*
-
-Wersja 0.7.2 ułatwia organizację projektów i dostęp do instrukcji. Odczytuje projekty zapisane we wcześniejszych wersjach i korzysta z tej samej kompilacji silnika. [Pełne wymagania i instalacja](README.md)
+Magister Verbatim służy do lokalnej transkrypcji wywiadów, ręcznej korekty tekstu i eksportu do Worda. Wersja 0.7.2 to pierwsze publiczne wydanie przedpremierowe, przeznaczone do testów funkcjonalnych.
 
 ## Zmiany w wydaniu
 
-- Przycisk „Zmień nazwę projektu…” zmienia nazwę projektu i całego jego folderu w katalogu danych aplikacji. Program sprawdza zajętość nazwy przy tworzeniu i zmianie nazwy. Zapisane wyniki prób i nagrania są dostępne pod dotychczasowymi ścieżkami.
-- Przycisk „Wyświetl instrukcję” jest dostępny z każdej karty w nagłówku, obok „Modele…” i „Zamknij”.
+- „Zmień nazwę projektu…” zmienia nazwę projektu i jego folderu w katalogu danych aplikacji. Nagrania źródłowe i zapisane wyniki pozostają w dotychczasowych lokalizacjach. Program sprawdza zajętość nazwy przy tworzeniu i zmianie nazwy projektu.
+- „Wyświetl instrukcję” jest dostępne w nagłówku każdej karty, obok „Modele…” i „Zamknij”.
 
-## Windows
+## Pobranie i instalacja
 
-Wymagany jest Windows 10 lub 11 x64 i procesor z AVX2. Zalecamy 16 GB RAM. Instalator online wymaga Internetu i uprawnień administratora. Na czas instalacji zarezerwuj około 40 GB wolnego miejsca.
+W sekcji **Assets** na [stronie wydania 0.7.2](https://github.com/Magister-Verbatim/Mgr.Verbatim/releases/tag/v0.7.2) pobierz instalator i odpowiadający mu plik sum kontrolnych. Jeśli obliczona suma różni się od podanej w pliku, pobierz instalator ponownie z oficjalnej strony wydania.
 
-Wybierz **Tylko CPU**, aby pominąć pobieranie CUDA. Jeśli potrzebujesz akceleracji NVIDIA, wybierz **GPU (wymaga CUDA)**. Po błędzie instalator wyświetli nazwę paczki, adres serwera źródłowego i przyczynę przerwania. Opcja **Automatycznie (CUDA lub CPU)** pozwala dokończyć instalację na CPU, gdy nie uda się pobrać paczki CUDA.
+| System | Instalator | Plik z sumą SHA-256 |
+| --- | --- | --- |
+| Windows 10 lub 11 x64, procesor z AVX2 | `Magister-Verbatim-0.7.2-Setup-x64.exe` | `SHA256SUMS.txt` |
+| macOS 14 Sonoma lub nowszy, Apple Silicon | `Magister-Verbatim-0.7.2-macOS-arm64-Setup.dmg` | `SHA256SUMS-macOS.txt` |
 
-Zachowano odtwarzacz z 0.6.1. Windows używa Qt 6.12.1 z FFmpeg 9.0.2, a macOS bibliotek FFmpeg 7.1.5 zgodnych z Sonomą. Stan odziedziczony z 0.6.1 obejmuje poprawkę opisaną w [komunikacie Qt o CVE-2026-8461](https://www.qt.io/blog/security-advisory-cve-2026-8461).
+Na Windows instalacja wymaga uprawnień administratora. Windows może wyświetlić ostrzeżenie SmartScreen. Na macOS otwórz DMG i uruchom **Install Magister Verbatim**. Instalator i aplikacja macOS mają podpis ad hoc i nie przeszły notaryzacji Apple.
 
-Pobierz `Magister-Verbatim-0.7.2-Setup-x64.exe` i sprawdź jego sumę w `SHA256SUMS.txt`. Przy aktualizacji zamknij aplikację i użyj dotychczasowego folderu instalacji. W oknie „Modele…” ponownie sprawdź konfigurację. Zapisane wyniki i poprawki można otwierać w Kontroli. [Instrukcja Windows](README.md#3-instalacja-i-ponowna-instalacja)
+Internet jest potrzebny podczas instalacji i pierwszego pobrania modeli. Potem możesz pracować offline. Przy aktualizacji zamknij aplikację, zrób kopię ważnych projektów i po instalacji sprawdź konfigurację w „Modele…”. [Instrukcja Windows i macOS](README.md#3-instalacja-i-ponowna-instalacja) · [Pierwsza transkrypcja](docs/USER_GUIDE.md#modele-i-transkrypcja)
 
-## macOS
+## Zakres prób i uwagi
 
-Instalator arm64 wymaga macOS 14 Sonoma lub nowszego i procesora Apple Silicon. Sprawdź sumę `Magister-Verbatim-0.7.2-macOS-arm64-Setup.dmg`, otwórz obraz i uruchom **Install Magister Verbatim**. Instalator pobierze zależności, w tym FFmpeg i ffprobe z wydania Jellyfin FFmpeg oraz biblioteki FFmpeg do odtwarzacza z PyPI. Rozpoznawanie mowy i mówców działa na CPU. Apple Metal może przyspieszyć redakcję LLM. Przy 8 GB pamięci możesz spróbować uruchomić Whisper tiny na CPU bez redakcji i diaryzacji, jeśli masz dość wolnej pamięci. [Instrukcja macOS](docs/MACOS.md)
+Instrukcje techniczne opisują, co sprawdzają automatyczne próby instalacji i działania programu oraz które próby wymagają własnego stanowiska. Szczegóły zależności odtwarzacza, w tym wersje Qt i FFmpeg związane z poprawką opisaną w komunikacie Qt o CVE-2026-8461, znajdują się w wykazie komponentów. [Próby Windows](BUILDING.md#test-po-instalacji) · [Próby macOS](docs/MACOS.md#zakres-prób) · [Wykaz komponentów](THIRD_PARTY.md)
 
-Po instalacji programu i przygotowaniu modeli transkrypcję, kontrolę i eksport można sprawdzić w trybie offline.
+Uwagi do testów zgłaszaj w [Issues](https://github.com/Magister-Verbatim/Mgr.Verbatim/issues). Podaj system, wersję programu, komunikat i kroki odtworzenia. Do zgłoszeń używaj przykładów syntetycznych. [Pomoc i przygotowanie raportu](SUPPORT.md)

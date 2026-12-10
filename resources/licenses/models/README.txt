@@ -1,4 +1,4 @@
-MODELE OFEROWANE W Magister Verbatim 0.4.9
+MODELE OFEROWANE W MAGISTER VERBATIM
 Wagi z poniższego katalogu pobiera kreator. Silero VAD v6, dostarczany w pakiecie faster-whisper, ma osobną licencję MIT w ../silero-vad/LICENSE. Karty GGUF Bielika wskazują Apache 2.0. Regulamin SpeakLeash dla Bielika 3 określa dostęp od 18 lat i zakazuje przetwarzania danych osobowych także lokalnie. Pobranie Community-1 wymaga odrębnej akceptacji warunków dostępu na Hugging Face i tokena odczytu. Ten katalog zawiera teksty licencji, atrybucje i odnośniki do kart modeli.
 Regulamin Bielika: https://www.bielik.ai/regulamin/
 CC BY 4.0 pozwala kopiować, adaptować i wykorzystywać model przy zachowaniu atrybucji, wskazaniu zmian i linku do licencji. Atrybucję należy zachować przy dalszej dystrybucji wag. Autorzy modeli nie zatwierdzają Magister Verbatim.

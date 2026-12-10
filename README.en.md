@@ -11,7 +11,9 @@
 - **Interface language:** Polish
 - **Original code license:** MIT
 
-Windows and macOS share the same model catalogue and workflow. Choose the package for your operating system. [Requirements](#2-hardware-requirements-and-disk-space) · [Installation](#3-installing-and-reinstalling-the-software) · [Release notes](RELEASE_NOTES.md) · [Feedback](#14-feedback)
+**Pre-release for functional testing.** [Download Magister Verbatim 0.7.2](https://github.com/Magister-Verbatim/Mgr.Verbatim/releases/tag/v0.7.2) · [Install on Windows or macOS](#3-installing-and-reinstalling-the-software) · [Your first transcription](#5-your-first-transcription-in-five-steps) · [Help and feedback](#14-feedback)
+
+[Hardware requirements](#2-hardware-requirements-and-disk-space) · [Changes in 0.7.2 (Polish)](RELEASE_NOTES.md)
 
 ## 1. ABOUT THE SOFTWARE
 
@@ -33,61 +35,65 @@ If you use Magister Verbatim in your research, cite the version you used. [Sugge
 
 ## 2. HARDWARE REQUIREMENTS AND DISK SPACE
 
-| Requirement | Windows x64 | macOS arm64 |
+| Requirement | Windows | macOS |
 | --- | --- | --- |
-| Operating system and processor | Windows 10 or 11, x64 processor with AVX2 | macOS 14 Sonoma or later, Apple Silicon (M1 or later) |
-| Getting started | 16 GB of RAM is recommended. With 8 GB, you can try Whisper tiny on the CPU with editing and diarisation disabled, if enough memory is available | With 8 GB of memory, you can try Whisper tiny on the CPU with editing and diarisation disabled, if enough memory is available |
-| Acceleration | The CPU is sufficient for basic use. NVIDIA CUDA can accelerate speech recognition and LLM editing | Speech recognition and diarisation run on the CPU. Apple Metal can accelerate LLM editing |
-| Disk space for the application | Allow about 40 GB during installation. The first download is about 4 GB, depending on the mode. The application itself takes up several GB after cleanup | Allow room for the DMG, downloads, temporary files and the app installed in `~/Applications` |
+| Operating system | 64-bit Windows 10 or 11 | macOS 14 Sonoma or later |
+| Processor | x64 with AVX2 support | Apple Silicon (M1 or later) |
+| Disk space during installation | About 40 GB for downloads, temporary files and the application | Room for the DMG, downloads, temporary files and the application |
 
-Choose your models in “Modele…” (Models…) after installation. Larger models need more memory. At least 32 GB of RAM is recommended for more demanding Windows configurations. The full GPU profile with LLM editing requires an NVIDIA driver that supports CUDA 13.4. Around 16 GB of VRAM or more is recommended for larger models. On a Mac, the CPU and GPU share memory, so the Metal profile's requirements depend on the model and the available memory.
+On both platforms, 8 GB of RAM is a reasonable working minimum. With this amount of memory, you can try transcribing with Whisper tiny without automated editing. Success depends on how much memory is actually available.
 
-Allow extra space for models, recordings, results and exports. Whisper tiny is about 78 MB, and larger models can take several gigabytes or more than 10 GB. Models displays download sizes and estimated requirements.
+On Windows, 16 GB of RAM is recommended to get started and at least 32 GB for a more demanding configuration.
+
+Allow extra space for models, recordings, results and exports. Whisper tiny takes up about 78 MB. Larger models can take several gigabytes or more than 10 GB. “Modele…” (Models…) shows the download sizes and estimated requirements for the selected configuration.
+
+### Optional hardware acceleration
+
+| Task | Windows | macOS |
+| --- | --- | --- |
+| Speech recognition | CPU or, in a supported configuration, an NVIDIA card with CUDA | CPU |
+| Text editing with a language model | CPU or an NVIDIA card with CUDA | CPU or the Apple GPU in Metal mode |
+
+On Mac, speaker diarisation also runs on the CPU. On Windows, the full GPU profile with LLM editing requires a driver that supports CUDA 13.4. For larger models, about 16 GB of GPU memory (VRAM) or more is recommended. On Mac, the CPU and GPU share memory, so the amount available depends on which applications are open and which model you select.
 
 ## 3. INSTALLING AND REINSTALLING THE SOFTWARE
 
-Version 0.7.2 is a pre-release for testing. GitHub Actions builds the Windows and macOS installers. Approved files are published in the repository's Releases section. You can work offline after installing the application and preparing the models.
+Open **Assets** on the [0.7.2 release page](https://github.com/Magister-Verbatim/Mgr.Verbatim/releases/tag/v0.7.2). Download the installer and its SHA-256 checksum file from the same release. A checksum is a string you can use to check whether the downloaded file matches the published one. If the values differ, stop and download the file again from the release page.
 
-**The 0.7.2 installers are not signed with a publisher certificate.** The macOS installer and app have ad hoc signatures and have not been notarised by Apple. Windows may show a reputation warning for the file or publisher, and macOS may display a developer verification warning. Download files from a trusted source and compare their SHA-256 checksums with those from the same release or test package.
+Both platforms require Internet access to install the application and download the models for the first time. Afterwards, you can transcribe, review and export offline.
+
+The Windows installer has no publisher certificate signature. The macOS installer and app have ad hoc signatures and have not been notarised by Apple. If your system reports a threat or a damaged file, stop. On a work or university computer, contact your administrator if installation is blocked.
 
 ### Windows x64 — EXE installer
 
-The online installer requires Internet access and administrator privileges.
-
-1. Download `Magister-Verbatim-0.7.2-Setup-x64.exe` and `SHA256SUMS.txt` from the same test package or the same published release in GitHub Releases.
-
-2. Check that the downloaded installer matches the checksum provided in SHA256SUMS.txt. To do so, open PowerShell in the folder containing the downloaded installer and run the following command:
+1. **Download the files.** Choose `Magister-Verbatim-0.7.2-Setup-x64.exe` and `SHA256SUMS.txt`.
+2. **Check the checksum.** In File Explorer, open the folder containing the downloads. Type `powershell` in the address bar and press Enter. Run the command and compare the result with the line containing the EXE filename in `SHA256SUMS.txt`.
 
    ```powershell
    Get-FileHash -Algorithm SHA256 -LiteralPath .\Magister-Verbatim-0.7.2-Setup-x64.exe
    ```
 
-   Compare the resulting value with the checksum assigned to the EXE file in SHA256SUMS.txt. If the values differ, do not run the installer.
+3. **Open the installer.** Open the EXE. If Windows shows a reputation warning (“Windows protected your PC”), see the [SmartScreen instructions (Polish)](SUPPORT.md#ostrzeżenie-smartscreen-na-windows) and [Microsoft’s guidance](https://learn.microsoft.com/windows/apps/package-and-deploy/smartscreen-reputation).
+4. **Install the application.** Read and accept the terms, then click “Pobierz i zainstaluj…” (Download and install…). Check the installation folder and choose a compute mode. For a first test, choose “Tylko CPU” (CPU only). Click “Rozpocznij instalację” (Start installation). User Account Control may ask for permission or administrator credentials. The installer may also launch Microsoft’s Visual C++ installer.
+5. **Open the application.** Select “Uruchom Magister Verbatim” (Launch Magister Verbatim). If Windows asks you to restart, do so. In the app, select “Modele…” (Models…) and follow [your first transcription](#5-your-first-transcription-in-five-steps). You can also find the instructions in the Start menu under “README i instrukcja” (README and instructions).
 
-3. Your browser may flag the file as an uncommon download. When you open the EXE, Microsoft Defender SmartScreen may show “Windows protected your PC”. If the file came from a trusted source and the SHA-256 checksum matches, select **More info**, check the installer name, then select **Run anyway**. The publisher may appear as “Unknown publisher”. If Windows reports a detected threat or blocks the installer without this option, stop. On a managed computer, contact your administrator. [Microsoft's SmartScreen documentation](https://learn.microsoft.com/windows/apps/package-and-deploy/smartscreen-reputation)
+“Automatycznie (CUDA lub CPU)” (Automatic) continues in CPU mode if a CUDA download fails. “GPU (wymaga CUDA)” (GPU, requires CUDA) stops installation and explains the error. The **CPU** is the computer’s main processor. **CUDA** can speed up some computations on a compatible NVIDIA card.
 
-   You can read the MIT License and component notices or save them with “Zapisz wykaz i teksty licencji…” (Save list and license texts…). Accept the terms and click “Pobierz i zainstaluj…” (Download and install…). Choose the folder and compute mode before starting the installation. CPU only skips CUDA downloads. GPU mode reports the failing download and stops installation. Automatic mode reports the CUDA error and continues with a CPU installation. On a standard Windows setup, the default folder is `C:\Program Files\MagisterVerbatim`.
-
-4. The installer will download the required libraries in specified versions from their providers' distribution channels, verify the checksums, and prepare the software on your computer. When the installer starts Windows Installer (MSI), User Account Control may ask whether to allow changes to your device. If you started the installation, select **Yes** or enter administrator credentials when prompted. If the required Microsoft Visual C++ Runtime libraries are missing from your computer, the original Microsoft installer may also be launched.
-
-5. Once installation is complete, select “Uruchom Magister Verbatim” (Launch Magister Verbatim) or “Otwórz instrukcję” (Open instructions). You can return to these instructions later using the “README i instrukcja” (README and instructions) shortcut in the Start menu. If the installer prompts you to restart the system, restart your computer.
-
-If you do not grant permission to perform actions requiring administrator privileges, you can launch the installer again and retry the installation. Previously downloaded files may be reused if they pass the integrity check.
+The installer verifies the checksums of the components it downloads. The default installation folder is `C:\Program Files\MagisterVerbatim`. Select “Zapisz wykaz i teksty licencji…” to save the component list and license texts. If you rerun an interrupted installation, it may reuse files whose checksums match. [Installation help (Polish)](SUPPORT.md#problem-z-instalacją)
 
 ### Updating or reinstalling on Windows
 
-Close Magister Verbatim and back up important projects. Run the 0.7.2 installer and confirm the registered installation folder. The reinstall preserves your projects and models. You can check the models again in “Modele…” (Models…). Open saved results with “Otwórz zapisany wynik…” (Open saved result…). When a saved queue cannot resume, Magister Verbatim can offer a new attempt with the same recordings.
+Close Magister Verbatim and back up important projects. Run the installer and confirm the existing installation folder. Your projects and models remain available. Check the configuration in “Modele…” (Models…). Open a saved result with “Otwórz zapisany wynik…” (Open saved result…). When a saved queue cannot resume, Magister Verbatim can offer a new attempt with the same recordings.
 
 ### macOS arm64 — online installer in a DMG
 
-1. Download `Magister-Verbatim-0.7.2-macOS-arm64-Setup.dmg` and `SHA256SUMS-macOS.txt` from the same test artifact or published release.
-2. In Terminal, run `shasum -a 256 Magister-Verbatim-0.7.2-macOS-arm64-Setup.dmg` and compare the result with the DMG entry in the checksum file. If it matches, open the DMG and run **Install Magister Verbatim**. Installation requires an internet connection.
-3. The first time you open **Install Magister Verbatim**, macOS may say that Apple cannot check the installer for malicious software or verify the developer. If you trust the download and the checksum matches, dismiss the alert with **Done** (or **OK**). Open **Apple menu → System Settings → Privacy & Security**. Under **Security**, find the installer, select **Open Anyway**, then confirm with **Open**.
-4. The installer places the app in `~/Applications`. Open it and prepare your models under “Modele…”. To update, quit the app and run the installer. Your data and models are stored separately.
+1. **Download the files.** Choose `Magister-Verbatim-0.7.2-macOS-arm64-Setup.dmg` and `SHA256SUMS-macOS.txt`.
+2. **Check the checksum.** Open Terminal, type `shasum -a 256`, add a space, and drag the downloaded DMG from Finder to Terminal. Press Return. Compare the result with the line containing the DMG filename in `SHA256SUMS-macOS.txt`.
+3. **Open the installer.** Open the DMG in Finder and click **Install Magister Verbatim**. For a developer verification warning, see the [macOS safety instructions (Polish)](docs/MACOS.md#komunikat-ochrony-macos) and [Apple’s guidance](https://support.apple.com/en-us/102445).
+4. **Install the application.** Click **Zainstaluj** (Install). Keep the DMG mounted until installation finishes.
+5. **Open the application.** In Finder, choose **Go → Go to Folder…**, enter `~/Applications`, then open **MagisterVerbatim**. Select “Modele…” (Models…) and follow [your first transcription](#5-your-first-transcription-in-five-steps).
 
-The installer and app have ad hoc signatures and have not been notarized by Apple. If you see the same warning the first time you open **MagisterVerbatim.app**, repeat these steps for the app. [macOS guide (Polish)](docs/MACOS.md#pobranie-i-instalacja)
-
-The installer downloads FFmpeg and ffprobe from Jellyfin's FFmpeg release and playback libraries from PyPI. The same procedure applies to test packages and public releases. [macOS guide (Polish)](docs/MACOS.md)
+To update, quit the application, back up important projects and run the installer. Application data and models are stored separately. [macOS update and troubleshooting guide (Polish)](docs/MACOS.md)
 
 ## 4. MODELS AND SOFTWARE CONFIGURATION
 
@@ -95,7 +101,7 @@ Magister Verbatim uses several types of models. Each is responsible for a differ
 
 ### ASR (Automatic Speech Recognition) model – speech recognition
 
-Converts audio from a recording into text. Available models include the Whisper family and Wav2Vec2 PL. Smaller models take up less disk space, have lower hardware requirements and allow you to get started more quickly. Larger models may provide different recognition quality at the cost of increased memory requirements and processing time. The result also depends on the characteristics of the recording. The “Pokaż więcej modeli rozpoznawania mowy” (Show more speech recognition models) option displays additional models. The Wav2Vec2 PL model is intended for recognising Polish speech and does not add punctuation to the text.
+Converts audio from a recording into text. Available models include the Whisper family and Wav2Vec2 PL. Smaller models take up less disk space, have lower hardware requirements and allow you to get started more quickly. A larger model may recognise speech more accurately, but usually needs more memory and time. Compare results on a short sample of your own recording. The result also depends on the characteristics of the recording. The “Pokaż więcej modeli rozpoznawania mowy” (Show more speech recognition models) option displays additional models. The Wav2Vec2 PL model is intended for recognising Polish speech and does not add punctuation to the text.
 
 ### LLM (Large Language Model) – large language model
 
@@ -121,7 +127,7 @@ The “Licencje i źródła modeli” (Model licenses and sources) button opens 
 
 ## 5. YOUR FIRST TRANSCRIPTION IN FIVE STEPS
 
-Open a project before using Transcription. To enter Control, open a result from Transcription or Projects. You can also open a saved result directly. Export can save Word documents from an open result with full, partial or no listening confirmation. Project diagnostics are also available after a failed transcription.
+For your first test, use the [synthetic sample recording](https://github.com/Magister-Verbatim/Mgr.Verbatim/blob/v0.7.2/fixtures/publication.wav). Open the file on GitHub and select **Download raw file**. The steps below take you from preparing a model to saving a Word document.
 
 Whisper tiny and base are quick ways to try the application, but may omit or change negations, numbers and proper names. Choose a model for your interviews based on available memory and processing time. If your hardware allows, compare a larger model using a short sample with a reference transcript. Listen to every passage you intend to quote.
 
@@ -133,7 +139,7 @@ Whisper tiny and base are quick ways to try the application, but may omit or cha
 
 4. Select a completed recording and click “Otwórz w Kontroli” (Open in Review). After an error, select the recording to see its cause, correct the settings and click “Ponów transkrypcję” (Retry transcription).
 
-5. Once you have finished working on the text, click “Przejdź do Eksportu” (Go to export for this transcript), then “Zapisz dokument Word…” (Save DOCX…). Open the saved document and check its content, speaker labels and information about which segments have been verified against the recording.
+5. Once you have finished working on the text, click “Przejdź do eksportu” (Go to export for this transcript), then “Zapisz dokument Word…” (Save DOCX…). Open the saved document and check its content, speaker labels and information about which segments have been verified against the recording.
 
 ## 6. TRANSCRIPTION AND THE RECORDING QUEUE
 
@@ -320,7 +326,7 @@ Lewulis, P. (2026). Magister Verbatim: offline interview transcriptions (Version
 
 Citation metadata is available in [CITATION.cff](CITATION.cff).
 
-The OpenAI Codex assistant was used to write and modify code, automated checks and documentation for Magister Verbatim, including version 0.7.2. The author defined the requirements, made the design decisions, checked how the application works and is responsible for the release. The [build and test instructions](BUILDING.md) describe the automated checks.
+OpenAI Codex was used to write and revise code, automated tests and documentation for Magister Verbatim. The author defined the requirements, made design decisions, checked the software and is responsible for the release.
 
 ### Licensing documents
 
@@ -340,12 +346,12 @@ The project repository also contains the following documents:
 - [Install, build and test on macOS (Polish)](docs/MACOS.md)
 - [Support (Polish)](SUPPORT.md)
 
-The repository documentation also contains information about tests and automated code verification (CI, Continuous Integration).
+The [Windows](BUILDING.md#test-po-instalacji) and [macOS](docs/MACOS.md#zakres-prób) test instructions describe the scope of automated testing (Polish).
 
 ## 14. FEEDBACK
 
-Share feedback, report bugs and suggest changes in Polish or English through the repository's Issues section. If an issue already covers your feedback, add a comment. For a new issue, choose the relevant form. When reporting a bug, include the app version, operating system, expected and actual behaviour, and brief steps to reproduce it.
+Send feedback, bug reports and suggestions in Polish or English through [Issues](https://github.com/Magister-Verbatim/Mgr.Verbatim/issues), the project's public tracker. Add a comment if someone has already reported the issue. For a new bug, give the app version, operating system, expected and actual behaviour, and steps to reproduce it. [How to prepare a technical report (Polish)](SUPPORT.md#problem-w-działającej-aplikacji).
 
 Issues in a public repository are visible to everyone. Use synthetic examples. Leave out real recordings, transcripts, projects, personal data, tokens and unredacted logs.
 
-Report security vulnerabilities and other confidential matters by email to mgr.verbatim@pm.me. Use synthetic examples and leave out real recordings, transcripts and personal data.
+Report security vulnerabilities and other confidential matters by email to [mgr.verbatim@pm.me](mailto:mgr.verbatim@pm.me). Use a synthetic example in private correspondence too.

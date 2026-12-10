@@ -1,7 +1,10 @@
 Magister Verbatim 0.7.2
 on the record, off the cloud
 Oprogramowanie do lokalnej transkrypcji wywiadów w badaniach jakościowych
-Instrukcja dla Windows x64. Instrukcja dla Apple Silicon znajduje się w docs/MACOS.md.
+Instrukcja dla Windows x64. Wydanie przedpremierowe do testów funkcjonalnych.
+Pobieranie (sekcja Assets): https://github.com/Magister-Verbatim/Mgr.Verbatim/releases/tag/v0.7.2
+Instalacja jest opisana w części 3, a pierwsza transkrypcja w części 5.
+Aktualna instrukcja dla macOS jest dostępna online: https://github.com/Magister-Verbatim/Mgr.Verbatim/blob/main/docs/MACOS.md
 
 - Autor: Piotr Lewulis, Katedra Kryminalistyki, Wydział Prawa i Administracji Uniwersytetu Warszawskiego
 - System: Windows 10/11 (64-bit)
@@ -38,7 +41,7 @@ Konfiguracja do rozpoczęcia pracy
 - Dedykowana karta graficzna nie jest wymagana. Wystarczy grafika zintegrowana.
 
 Dostępna pamięć i wymagania wybranego modelu decydują o tym, które opcje można uruchomić.
-Modele wybierzesz po instalacji w oknie „Modele…”. Przy 8 GB RAM możesz spróbować uruchomić Whisper tiny na CPU bez redakcji i diaryzacji, jeśli masz dość wolnej pamięci.
+Modele wybierzesz po instalacji w oknie „Modele…”. Na Windows 8 GB RAM stanowi racjonalną granicę wymagań minimalnych. W takiej konfiguracji można spróbować uruchomić transkrypcję modelem Whisper tiny bez automatycznej redakcji. Powodzenie zależy od ilości rzeczywiście wolnej pamięci.
 Jeżeli zamierzasz korzystać z większych modeli rozpoznawania mowy, automatycznego rozróżniania głosów oraz redakcji tekstu za pomocą modelu językowego, zalecane jest przynajmniej 32 GB RAM. Kreator konfiguracji pokazuje rozmiary plików poszczególnych modeli oraz ich szacunkowe wymagania.
 
 Rekomendowane wymagania sprzętowe
@@ -55,31 +58,21 @@ Podane wymagania i rozmiary są orientacyjne. Czas transkrypcji i redakcji zale�
 
 3. INSTALACJA I PONOWNA INSTALACJA
 
-Do instalacji programu potrzebne są dostęp do Internetu i uprawnienia administratora systemu Windows. Po instalacji dostęp do Internetu będzie potrzebny ponownie na etapie pobierania wybranych modeli. Po zakończeniu ich konfiguracji można korzystać z programu bez połączenia z siecią.
+Instalacja wymaga Internetu i uprawnień administratora. Pobierz oba pliki z tego samego wydania. Suma SHA-256 pozwala sprawdzić, czy pobrany plik jest identyczny z udostępnionym. Jeśli suma się różni, przerwij instalację i pobierz plik ponownie ze strony wydania. Jeśli system zgłasza zagrożenie lub uszkodzenie pliku, przerwij instalację. Przy blokadzie na sprzęcie służbowym lub uczelnianym skontaktuj się z administratorem.
 
-Wersja 0.7.2 to wydanie przedpremierowe przeznaczone do testów. Pakiety instalacyjne powstają w GitHub Actions, a zatwierdzone pliki trafiają do sekcji Releases repozytorium.
+1. Pobierz pliki. Wybierz Magister-Verbatim-0.7.2-Setup-x64.exe i SHA256SUMS.txt.
+2. Sprawdź sumę. W Eksploratorze plików otwórz folder z pobranymi plikami. W pasku adresu wpisz powershell i naciśnij Enter. Uruchom polecenie i porównaj wynik z wierszem zawierającym nazwę EXE w pliku SHA256SUMS.txt.
 
-Instalator 0.7.2 nie ma podpisu certyfikatem wydawcy. Windows może ostrzec o reputacji pobranego pliku lub jego wydawcy. Pobieraj pliki z zaufanego źródła i porównaj sumę SHA-256 z sumą z tego samego wydania lub pakietu testowego.
+   Get-FileHash -Algorithm SHA256 -LiteralPath .\Magister-Verbatim-0.7.2-Setup-x64.exe
 
-Instalacja krok po kroku
+3. Uruchom instalator. Jeśli SmartScreen pokaże ostrzeżenie o reputacji pliku („System Windows ochronił ten komputer”), upewnij się, że plik pochodzi z oficjalnej strony wydania i że suma się zgadza. Wybierz Więcej informacji, sprawdź nazwę pliku i użyj Uruchom mimo to, jeśli system udostępnia tę opcję.
+4. Zainstaluj program. Przeczytaj warunki, zaznacz zgodę i kliknij „Pobierz i zainstaluj…”. Sprawdź folder programu i wybierz tryb obliczeń. Do pierwszej próby wybierz „Tylko CPU”. Kliknij „Rozpocznij instalację”. Jeśli potwierdzenia zażąda Kontrola konta użytkownika, udziel zgody lub podaj dane administratora. Instalator może również uruchomić instalator Microsoft Visual C++.
+5. Otwórz program. Wybierz „Uruchom Magister Verbatim”. Jeśli system poprosi o ponowne uruchomienie, zrestartuj komputer. W aplikacji kliknij „Modele…” i przejdź do części 5. Instrukcję znajdziesz także w menu Start pod „README i instrukcja”.
 
-1. Pobierz plik Magister-Verbatim-0.7.2-Setup-x64.exe oraz plik SHA256SUMS.txt z pakietu tego samego wydania (np. z sekcji Releases repozytorium, jeżeli wydanie jest tam udostępnione).
+Tryb „Automatycznie (CUDA lub CPU)” kończy instalację w trybie CPU po nieudanym pobraniu CUDA. Tryb „GPU (wymaga CUDA)” zatrzymuje instalację i podaje przyczynę błędu. CPU to główny procesor komputera. CUDA pozwala przyspieszyć część obliczeń na zgodnej karcie NVIDIA.
 
-2. Sprawdź, czy pobrany plik instalatora odpowiada sumie kontrolnej podanej w SHA256SUMS.txt. W tym celu otwórz PowerShell w folderze, w którym znajduje się pobrany instalator, i wykonaj polecenie:
-
-  Get-FileHash -Algorithm SHA256 -LiteralPath .\Magister-Verbatim-0.7.2-Setup-x64.exe
-
-   Porównaj otrzymaną wartość z sumą przypisaną do pliku EXE w SHA256SUMS.txt. Jeżeli wartości się różnią, nie uruchamiaj instalatora.
-
-3. Przeglądarka może poinformować, że ten plik jest rzadko pobierany. Po otwarciu pliku EXE filtr Microsoft Defender SmartScreen może wyświetlić komunikat „System Windows ochronił ten komputer”. Jeśli plik pochodzi z zaufanego źródła i suma SHA-256 się zgadza, wybierz Więcej informacji, sprawdź nazwę instalatora i wybierz Uruchom mimo to. W polu wydawcy może widnieć „Nieznany wydawca”. Jeśli system zgłasza wykrycie zagrożenia albo blokuje uruchomienie, nie oferując tej opcji, przerwij instalację. Na komputerze służbowym lub uczelnianym skontaktuj się z administratorem.
-
-   Karty instalatora pozwalają przeczytać licencję MIT i informacje o komponentach. Przyciskiem „Zapisz wykaz i teksty licencji…” możesz zachować te informacje w ZIP-ie. Zaznacz zgodę i kliknij „Pobierz i zainstaluj…”. Przed rozpoczęciem instalacji wybierz folder i tryb obliczeń. Tryb „Tylko CPU” pomija pobieranie CUDA. Tryb „GPU (wymaga CUDA)” informuje o błędzie pobierania i przerywa instalację. W trybie automatycznym instalator informuje o błędzie CUDA i dokańcza instalację w trybie CPU. Domyślny folder to C:\Program Files\MagisterVerbatim przy standardowej konfiguracji Windows.
-
-4. Instalator pobierze wymagane biblioteki w określonych wersjach z kanałów dystrybucji ich dostawców, sprawdzi sumy kontrolne i przygotuje program na Twoim komputerze. Kiedy instalator uruchomi Windows Installer (MSI), Kontrola konta użytkownika może zapytać o zgodę na wprowadzenie zmian na urządzeniu. Jeśli instalacja została rozpoczęta przez Ciebie, wybierz Tak lub podaj dane konta administratora, gdy system o nie poprosi. Jeżeli na komputerze brakuje wymaganych bibliotek Microsoft Visual C++ Runtime, może również zostać uruchomiony oryginalny instalator Microsoft.
-
-5. Po zakończeniu instalacji wybierz „Uruchom Magister Verbatim” lub „Otwórz instrukcję”. Do tej instrukcji możesz później wrócić za pomocą skrótu „README i instrukcja” w menu Start. Jeżeli instalator poprosi o ponowne uruchomienie systemu, zrestartuj komputer.
-
-Jeżeli nie udzielisz zgody na wykonanie czynności wymagających uprawnień administratora, możesz ponownie uruchomić instalator i powtórzyć próbę instalacji. Pliki pobrane wcześniej mogą zostać wykorzystane ponownie, jeżeli przejdą sprawdzenie integralności.
+Instalator sprawdza sumy pobieranych komponentów. Domyślna lokalizacja programu to C:\Program Files\MagisterVerbatim. Wykaz i teksty licencji zapiszesz przyciskiem „Zapisz wykaz i teksty licencji…”. Jeśli instalacja się przerwie, kolejne uruchomienie może wykorzystać pliki, których sumy się zgadzają.
+Pomoc online: https://github.com/Magister-Verbatim/Mgr.Verbatim/blob/main/SUPPORT.md
 
 Aktualizacja i ponowna instalacja 0.7.2
 Zamknij Magister Verbatim i wykonaj kopię zapasową ważnych projektów. Uruchom instalator 0.7.2 i potwierdź folder zarejestrowanej instalacji. Po instalacji możesz ponownie sprawdzić modele w oknie „Modele…”. Projekty i modele pozostają dostępne. Zapisany wynik otworzysz przez „Otwórz zapisany wynik…”. Gdy kolejki nie można wznowić od zapisanego miejsca, program może zaproponować nową próbę z tych samych nagrań.
@@ -89,7 +82,7 @@ Zamknij Magister Verbatim i wykonaj kopię zapasową ważnych projektów. Urucho
 Magister Verbatim wykorzystuje kilka rodzajów modeli. Każdy odpowiada za inny etap opracowania wywiadu. Przed pierwszą transkrypcją należy przygotować co najmniej jeden model rozpoznawania mowy. Pozostałe funkcje są opcjonalne.
 
 Model ASR (Automatic Speech Recognition) – rozpoznawanie mowy
-Przekształca dźwięk z nagrania w tekst. Dostępne są modele z rodziny Whisper oraz Wav2Vec2 PL. Mniejsze modele zajmują mniej miejsca na dysku, mają niższe wymagania sprzętowe i pozwalają szybciej rozpocząć pracę. Większe modele mogą zapewniać inną jakość rozpoznawania kosztem większego zapotrzebowania na pamięć i czas przetwarzania. Wynik zależy również od charakteru nagrania. Opcja „Pokaż więcej modeli rozpoznawania mowy” pozwala wyświetlić dodatkowe modele. Model Wav2Vec2 PL jest przeznaczony do rozpoznawania mowy w języku polskim i nie dodaje do tekstu interpunkcji.
+Przekształca dźwięk z nagrania w tekst. Dostępne są modele z rodziny Whisper oraz Wav2Vec2 PL. Mniejsze modele zajmują mniej miejsca na dysku, mają niższe wymagania sprzętowe i pozwalają szybciej rozpocząć pracę. Większy model może trafniej rozpoznawać mowę, ale zwykle potrzebuje więcej pamięci i czasu. Wyniki najlepiej porównać na krótkiej próbce własnego nagrania. Wynik zależy również od charakteru nagrania. Opcja „Pokaż więcej modeli rozpoznawania mowy” pozwala wyświetlić dodatkowe modele. Model Wav2Vec2 PL jest przeznaczony do rozpoznawania mowy w języku polskim i nie dodaje do tekstu interpunkcji.
 
 Model LLM (Large Language Model) – duży model językowy
 Służy do automatycznej redakcji tekstu uzyskanego za pomocą modelu ASR. W zależności od wybranego wariantu redakcji może np. poprawiać interpunkcję, porządkować zapis wypowiedzi lub usuwać zbędne wypełniacze. LLM otrzymuje tekst transkrypcji, a nie nagranie dźwiękowe, dlatego nie jest w stanie samodzielnie sprawdzić, czy jego zmiany odpowiadają temu, co rzeczywiście powiedział rozmówca.
@@ -113,7 +106,8 @@ Przycisk „Licencje i źródła modeli” otwiera informacje o warunkach korzys
 
 5. PIERWSZA TRANSKRYPCJA W PIĘCIU KROKACH
 
-Aby zacząć transkrypcję, otwórz projekt. Aby zacząć kontrolę, otwórz gotowy wynik z „Transkrypcji” lub z „Projektów”. Możesz też od razu otworzyć zapisany wynik z folderu. W „Eksporcie” możesz zapisać dokument Word z pełnym, częściowym lub zerowym potwierdzeniem odsłuchu. Dane diagnostyczne projektu są dostępne także po nieudanej transkrypcji.
+Na pierwszą próbę użyj syntetycznego nagrania. Plik do pobrania online: https://github.com/Magister-Verbatim/Mgr.Verbatim/blob/v0.7.2/fixtures/publication.wav
+Na GitHubie wybierz Download raw file. Poniższe kroki prowadzą do zapisu dokumentu Word.
 
 Whisper tiny i base pozwalają szybko wypróbować program, ale mogą pomijać lub zmieniać negacje, liczby i nazwy własne. Do pracy z wywiadem dobierz model do dostępnej pamięci i czasu przetwarzania. Jeśli sprzęt pozwala, porównaj większy model na krótkiej próbce z tekstem wzorcowym. Odsłuchaj każdy fragment, który zamierzasz cytować.
 
@@ -125,7 +119,7 @@ Whisper tiny i base pozwalają szybko wypróbować program, ale mogą pomijać l
 
 4. Wybierz nagranie i kliknij „Otwórz w Kontroli”. Jeśli przetwarzanie się nie powiodło, wybierz nagranie, przeczytaj komunikat, popraw ustawienia i kliknij „Ponów transkrypcję”.
 
-5. Po zakończeniu pracy nad tekstem kliknij „Przejdź do Eksportu”, a następnie „Zapisz dokument Word…”. Otwórz zapisany dokument i sprawdź jego treść, podpisy rozmówców oraz informacje o tym, które fragmenty zostały zweryfikowane z nagraniem.
+5. Po zakończeniu pracy nad tekstem kliknij „Przejdź do eksportu”, a następnie „Zapisz dokument Word…”. Otwórz zapisany dokument i sprawdź jego treść, podpisy rozmówców oraz informacje o tym, które fragmenty zostały zweryfikowane z nagraniem.
 
 6. TRANSKRYPCJA I KOLEJKA NAGRAŃ
 
@@ -301,6 +295,8 @@ Lewulis, P. (2026). Magister Verbatim: offline interview transcriptions (Version
 
 Metadane do cytowania są w CITATION.cff w repozytorium i archiwum źródeł.
 
+Przy rozwoju Magister Verbatim korzystano z asystenta OpenAI Codex do tworzenia i modyfikowania kodu, testów automatycznych i dokumentacji. Autor określał wymagania, podejmował decyzje projektowe, sprawdzał działanie programu i odpowiada za wydanie.
+
 Dokumenty dotyczące licencji
 - LICENSE – pełny, standardowy tekst licencji MIT w języku angielskim.
 - Licencja.txt – dwujęzyczna informacja dla użytkownika, zawierająca uwagi dotyczące licencji i działania programu, polskie tłumaczenie licencji MIT oraz jej oryginalny tekst angielski.
@@ -311,7 +307,7 @@ Pliki LICENSE, Licencja.txt i THIRD_PARTY.md oraz katalog docs znajdują się w 
 
 13. POZOSTAŁA DOKUMENTACJA
 
-W repozytorium projektu znajdują się również następujące dokumenty
+Dokumentacja online w repozytorium: https://github.com/Magister-Verbatim/Mgr.Verbatim/tree/v0.7.2
 
 - README.md – dokumentacja w języku polskim, w formacie Markdown.
 - README.en.md – dokumentacja w języku angielskim.
@@ -319,12 +315,14 @@ W repozytorium projektu znajdują się również następujące dokumenty
 - BUILDING.md – instrukcja budowania programu w systemie Windows.
 - SUPPORT.md – pomoc i diagnostyka.
 - docs/PRIVACY.md – informacje dotyczące prywatności i przetwarzania danych.
+- docs/USER_GUIDE.md – przewodnik od pobrania do pierwszego dokumentu Word.
 
 Dokumentacja repozytorium zawiera również informacje o testach i automatycznej weryfikacji kodu (CI, Continuous Integration).
 
 14. ZGŁOSZENIA
 
-Uwagi, błędy i propozycje zmian zgłaszaj po polsku lub angielsku w sekcji Issues repozytorium. Jeśli sprawa jest już zgłoszona, dopisz komentarz. W przypadku nowej sprawy wybierz odpowiedni formularz. Przy błędzie podaj wersję programu, system, oczekiwany i rzeczywisty wynik oraz krótki sposób odtworzenia.
+Uwagi, błędy i propozycje zmian zgłaszaj po polsku lub angielsku w publicznym rejestrze Issues: https://github.com/Magister-Verbatim/Mgr.Verbatim/issues
+Podaj wersję programu, system, kroki odtworzenia oraz oczekiwany i rzeczywisty wynik. Raport techniczny znajdziesz w karcie Eksport: „Więcej opcji eksportu” → „Zapisz raport techniczny (JSON)…”. Przejrzyj go przed wysłaniem.
 
 Zgłoszenia w publicznym repozytorium są widoczne dla wszystkich. Używaj przykładów syntetycznych. Pomiń prawdziwe nagrania, transkrypcje, projekty, dane osobowe, tokeny i nieoczyszczone logi.
 

@@ -17,7 +17,9 @@ Na Windows warunkiem przetwarzania w zainstalowanej aplikacji są reguły zapory
 
 Gdy wybierzesz bramkowany model, kreator może poprosić o token odczytu Hugging Face. Służy on do pobrania modelu z konta użytkownika; nie dołączaj go do zgłoszeń ani projektów przeznaczonych do publikacji.
 
-Eksport zapisuje pliki na komputerze. Przed udostępnieniem sprawdź treść wywiadu, metadane i załączniki. Do publicznych zgłoszeń używaj materiałów przygotowanych specjalnie do testów.
+Eksport zapisuje pliki na komputerze. Przed udostępnieniem sprawdź, co zawiera dany plik. W DOCX nazwa nagrania może pojawić się w tytule i metadanych. ZIP projektu może zawierać tekst rozmowy, nazwy nagrań i informacje przekazane modelowi językowemu.
+
+Do zgłoszenia użyj w pierwszej kolejności „Zapisz raport techniczny (JSON)…”. Raport zawiera informacje o wersji, sprzęcie i przebiegu próby. Program pomija w nim nagranie, transkrypcję, nazwę pliku źródłowego i jego ścieżkę. Przed udostępnieniem sprawdź raport i wszystkie inne załączniki. Do publicznych zgłoszeń używaj materiałów syntetycznych. [Pomoc przy zgłoszeniu](../SUPPORT.md#problem-w-działającej-aplikacji)
 
 Panel `05_KONTROLA.html` zawiera pełną ścieżkę nagrania, treść wywiadu i identyfikatory projektu. Przed przekazaniem panelu innej osobie sprawdź, czy może otrzymać te informacje.
 

@@ -1,12 +1,39 @@
 # Magister Verbatim na macOS Apple Silicon
 
-Magister Verbatim 0.7.2 wymaga Maca z Apple Silicon (M1 i nowsze) oraz macOS 14
-Sonoma lub nowszego. Uruchom instalator online z obrazu DMG. Pobierze Pythona
-od Astral, biblioteki z PyPI oraz programy FFmpeg i ffprobe bezpośrednio
-z wydania Jellyfin FFmpeg. Biblioteki FFmpeg odtwarzacza pobierze z PyPI.
-Instalator sprawdza sumy SHA-256 pobrań. Zapewnij miejsce na obraz DMG,
-pobierane pliki, pliki tymczasowe i aplikację instalowaną w `~/Applications`.
-Modele, nagrania i wyniki zajmują dodatkowe miejsce.
+Magister Verbatim 0.7.2 wymaga Maca z Apple Silicon (M1 lub nowszy) i co najmniej macOS 14 Sonoma. Na instalację przygotuj miejsce na obraz DMG, pobrania, pliki tymczasowe i aplikację w folderze `~/Applications`. Modele, nagrania i wyniki zajmują dodatkowe miejsce.
+
+[Pobranie i instalacja](#pobranie-i-instalacja) · [Modele](#modele) · [Pomoc i dzienniki](#próba-na-fizycznym-macu-i-zbieranie-dzienników) · [Budowa na Apple Silicon](#budowa-na-apple-silicon)
+
+## Pobranie i instalacja
+
+Wersja 0.7.2 jest wydaniem przedpremierowym do testów. Instalator i aplikacja mają podpis ad hoc i nie przeszły notaryzacji Apple.
+
+1. Na [stronie wydania 0.7.2](https://github.com/Magister-Verbatim/Mgr.Verbatim/releases/tag/v0.7.2) rozwiń **Assets**. Pobierz `Magister-Verbatim-0.7.2-macOS-arm64-Setup.dmg` oraz `SHA256SUMS-macOS.txt` z tego samego wydania.
+2. Otwórz Terminal, wpisz `shasum -a 256`, dodaj spację i przeciągnij pobrany DMG z Findera do Terminala. Naciśnij Return. Porównaj wynik z wierszem zawierającym nazwę DMG w `SHA256SUMS-macOS.txt`. Jeśli sumy się różnią, przerwij instalację i pobierz plik ponownie ze strony wydania.
+3. Zamknij działającą kopię programu, otwórz DMG w Finderze i kliknij **Install Magister Verbatim**. W oknie instalatora kliknij **Zainstaluj**. Instalacja wymaga Internetu. Zostaw obraz zamontowany do końca instalacji.
+4. Po instalacji w Finderze wybierz **Idź → Idź do folderu…**, wpisz `~/Applications` i otwórz **MagisterVerbatim**. Do pobrania modeli potrzebujesz Internetu. Potem możesz transkrybować, poprawiać tekst i eksportować dokumenty offline. [Pierwsza transkrypcja i eksport](https://github.com/Magister-Verbatim/Mgr.Verbatim/blob/main/docs/USER_GUIDE.md#modele-i-transkrypcja)
+
+### Komunikat ochrony macOS
+
+Jeśli macOS zgłosi, że nie może zweryfikować dewelopera lub sprawdzić aplikacji, najpierw sprawdź źródło pliku i jego sumę.
+
+- Przy takim ostrzeżeniu zamknij alert przyciskiem **Gotowe** lub **OK**. Przejdź do ** → Ustawienia systemowe → Prywatność i ochrona** i przewiń do sekcji **Zabezpieczenia**. Jeśli przy nazwie instalatora widzisz **Otwórz mimo to**, kliknij przycisk i potwierdź **Otwórz**. Gdy ten sam rodzaj komunikatu dotyczy zainstalowanego programu, sprawdź wpis **MagisterVerbatim**.
+- Jeśli system zgłasza zagrożenie lub uszkodzenie pliku, przerwij instalację i skorzystaj z [diagnostyki](#próba-na-fizycznym-macu-i-zbieranie-dzienników). Przy blokadzie na zarządzanym Macu skontaktuj się z administratorem.
+
+[Informacje Apple o komunikatach ochrony](https://support.apple.com/en-us/102445)
+
+### Aktualizacja i przerwana instalacja
+
+Zamknij program i zrób kopię ważnych projektów przed ponownym uruchomieniem instalatora.
+
+Dane aplikacji i domyślny magazyn modeli są w
+`~/Library/Application Support/MagisterVerbatim`. Folder wyników wybiera się
+w aplikacji. Instalator aktualizuje aplikację w `~/Applications` i zachowuje
+te dane. Projekty przeniesione
+z innego systemu ze starszymi ścieżkami bezwzględnymi mogą wymagać wskazania
+nagrania w nowym miejscu.
+
+Po przerwanej instalacji ponownie otwórz instalator z DMG. Jeśli inna instalacja jeszcze trwa, zaczekaj na jej zakończenie. Przy ponownej próbie instalator przywróci poprzednią aplikację, jeśli aktualizacja została przerwana w trakcie jej zastępowania. Pozostałe pliki robocze starszego instalatora zachowa osobno i zapisze ich lokalizację w dzienniku.
 
 ## Modele
 
@@ -20,51 +47,19 @@ w Hugging Face i podania własnego tokena odczytu w oknie konfiguracji.
   rozmówców i opcjonalną redakcję na CPU.
 - **Apple Metal (redakcja LLM)** wykorzystuje GPU Apple do redakcji tekstu.
   Rozpoznawanie mowy i rozróżnianie rozmówców nadal odbywają się na CPU.
-- Przy 8 GB pamięci możesz spróbować uruchomić Whisper tiny na CPU bez
-  redakcji i diaryzacji, jeśli masz dość wolnej pamięci. Przypisanie
-  rozmówców z dwóch oddzielnych kanałów pozostaje dostępne. Wymagania
-  w oknie modeli są szacunkowe.
+- 8 GB RAM stanowi racjonalną granicę wymagań minimalnych. W takiej
+  konfiguracji można spróbować uruchomić transkrypcję modelem Whisper tiny
+  bez automatycznej redakcji. Powodzenie zależy od ilości rzeczywiście
+  wolnej pamięci. Przypisanie rozmówców z dwóch oddzielnych kanałów pozostaje
+  dostępne. Wymagania w oknie modeli są szacunkowe.
 
 Whisper tiny i base pozwalają szybko wypróbować program, ale mogą pomijać lub zmieniać negacje, liczby i nazwy własne. Do pracy z wywiadem dobierz model do dostępnej pamięci i czasu przetwarzania. Jeśli sprzęt pozwala, porównaj większy model na krótkiej próbce z tekstem wzorcowym. Odsłuchaj każdy fragment, który zamierzasz cytować.
-
-## Pobranie i instalacja
-
-Wersja 0.7.2 to wydanie przedpremierowe przeznaczone do testów. Instalator i aplikacja mają podpis ad hoc, bez certyfikatu Apple Developer ID i notaryzacji Apple.
-
-1. Po opublikowaniu wydania pobierz DMG z przyrostkiem `-Setup.dmg` i plik `SHA256SUMS-macOS.txt`
-   z tego samego wydania. Do testów w GitHub Actions otwórz udany przebieg
-   **macOS Apple Silicon build**, pobierz artefakt o nazwie zaczynającej się od
-   **Magister-Verbatim-macOS-arm64-** i rozpakuj ZIP. Jeśli otrzymasz pakiet od
-   osoby prowadzącej test, rozpakuj przesłany ZIP w Finderze. Zawiera obraz DMG
-   i plik z sumą kontrolną.
-2. W Terminalu oblicz sumę przez `shasum -a 256 Magister-Verbatim-0.7.2-macOS-arm64-Setup.dmg`
-   i porównaj ją z wpisem w `SHA256SUMS-macOS.txt`. Gdy suma się zgadza,
-   zamknij działającą kopię programu, otwórz DMG w Finderze i kliknij
-   **Install Magister Verbatim**. Instalacja wymaga Internetu.
-3. Przy pierwszej próbie otwarcia instalatora macOS może poinformować, że Apple nie może sprawdzić, czy instalator zawiera złośliwe oprogramowanie, lub że nie można zweryfikować dewelopera. Jeśli ufasz źródłu i suma DMG się zgadza, wykonaj poniższe kroki.
-
-   - Zamknij alert przyciskiem **Gotowe** (lub **OK**).
-   - Z menu **** wybierz **Ustawienia systemowe → Prywatność i ochrona**. Przewiń do sekcji **Zabezpieczenia**.
-   - Przy nazwie **Install Magister Verbatim** kliknij **Otwórz mimo to** i potwierdź **Otwórz**. Opcja pojawia się po próbie uruchomienia. Na Macu zarządzanym przez uczelnię lub pracodawcę może być niedostępna. Wtedy skontaktuj się z administratorem. [Instrukcja Apple](https://support.apple.com/pl-pl/102445)
-
-4. Dokończ instalację i otwórz `~/Applications/MagisterVerbatim.app`. Jeśli macOS pokaże ten sam alert dla aplikacji, powtórz krok 3, tym razem wybierając **MagisterVerbatim** w sekcji **Zabezpieczenia**.
-5. W oknie **Modele…** przygotuj wybraną konfigurację przez Internet. Następnie
-   możesz odłączyć sieć i przetestować transkrypcję, kontrolę i eksport.
-
-Dane aplikacji i domyślny magazyn modeli są w
-`~/Library/Application Support/MagisterVerbatim`. Folder wyników wybiera się
-w aplikacji. Instalator aktualizuje aplikację w `~/Applications` i zachowuje
-te dane. Projekty przeniesione
-z innego systemu ze starszymi ścieżkami bezwzględnymi mogą wymagać wskazania
-nagrania w nowym miejscu.
-
-Po przerwanej instalacji ponownie otwórz instalator z DMG. Jeśli inna instalacja jeszcze trwa, zaczekaj na jej zakończenie. Przy ponownej próbie instalator przywróci poprzednią aplikację, jeśli aktualizacja została przerwana w trakcie jej zastępowania. Pozostałe pliki robocze starszego instalatora zachowa osobno i zapisze ich lokalizację w dzienniku.
 
 ## Próba na fizycznym Macu i zbieranie dzienników
 
 1. W menu Apple wybierz **Ten Mac** i zapisz wersję macOS oraz typ procesora.
-   Użyj świeżego DMG wraz z sumą z tego samego przebiegu Actions. Weryfikację
-   sumy i uruchomienie instalatora wykonaj według wcześniejszych kroków.
+   Użyj DMG i pliku sum z tego samego wydania albo z tego samego przebiegu Actions.
+   Weryfikację i uruchomienie wykonaj według wcześniejszych kroków.
 2. Po kliknięciu **Zainstaluj** zostaw DMG zamontowany do zakończenia instalacji.
    Instalator zapisuje osobny dziennik każdej próby w
    `~/Library/Logs/MagisterVerbatim`. Przycisk **Pokaż dziennik** w oknie błędu
@@ -80,8 +75,8 @@ Po przerwanej instalacji ponownie otwórz instalator z DMG. Jeśli inna instalac
 
 Jeśli po kliknięciu **Zainstaluj** macOS zgłosi, że „MagisterVerbatim” jest uszkodzony, wybierz **Anuluj** i w instalatorze kliknij **Pokaż dziennik**. Kod 137 zwykle oznacza przerwanie procesu sygnałem SIGKILL. Sam kod nie podaje przyczyny. Do zgłoszenia dołącz dziennik i raport diagnostyczny opisany poniżej. Opcja **Otwórz mimo to** z instrukcji instalacji dotyczy ostrzeżenia o nieweryfikowalnym wydawcy.
 
-Zaraz po błędzie otwórz Terminal w katalogu rozpakowanego ZIP-a artefaktu
-i wykonaj poniższą komendę. Skrypt jest dostępny też na zamontowanym DMG.
+Zaraz po błędzie otwórz Terminal w katalogu z pobranym DMG i skryptem diagnostycznym.
+Skrypt możesz pobrać z sekcji **Assets**. Jest dostępny także na zamontowanym DMG.
 
 ```sh
 /bin/sh ./Diagnostyka-macOS.sh ./Magister-Verbatim-0.7.2-macOS-arm64-Setup.dmg
@@ -94,15 +89,19 @@ jest niedostępny, uruchom skrypt bez ostatniego argumentu.
 Skrypt zapisuje lokalny raport `diagnostyka.*` i wypisuje jego ścieżkę.
 Raport zawiera informacje o systemie, wyniki sprawdzenia podpisu i polityki
 dystrybucji oraz ostatnie zdarzenia macOS związane z pakietem. Przejrzyj go
-przed udostępnieniem, bo może zawierać ścieżki z nazwą konta. Do zgłoszenia
-dołącz zrzut komunikatu, raport i plik `install.*` z godziny próby, jeśli
-powstał. Gdy macOS blokuje otwarcie samego instalatora, jego dziennik może
+przed udostępnieniem, bo może zawierać ścieżki z nazwą konta. Do zgłoszenia dołącz treść komunikatu lub oczyszczony zrzut i potrzebne fragmenty
+raportu oraz pliku `install.*` z godziny próby. Usuń prywatne ścieżki,
+nazwę konta, tokeny i dane osobowe. Gdy macOS blokuje otwarcie samego instalatora, jego dziennik może
 jeszcze nie istnieć. Oczekiwany podpis ad hoc może przejść sprawdzenie
 integralności i jednocześnie otrzymać odmowę oceny dystrybucji.
 
 Usunięcie aplikacji, projektów i danych nie obejmuje szkiców w profilu przeglądarki. Usuń je w panelu HTML lub wyczyść dane witryn w przeglądarce, jeśli używasz starszego panelu.
 
 ## Zakres prób
+
+Do prób z GitHub Actions otwórz udany przebieg **macOS Apple Silicon build**
+i pobierz końcowy artefakt **Magister-Verbatim-macOS-arm64-<SHA Git>**.
+Rozpakuj ZIP. Zawiera obraz DMG i plik z sumami kontrolnymi.
 
 GitHub Actions buduje paczkę na macOS 15 i sprawdza docelowe minimum macOS 14.0
 w nagłówkach binariów instalatora i aplikacji zainstalowanej z DMG.
@@ -151,7 +150,7 @@ Przed testem offline uruchom zainstalowaną aplikację z ustawionym świeżym
 --output <nowy-katalog>`. Następnie uruchom binarium tej samej aplikacji z
 `--macos-check --output <katalog-wyników> --llm-fixture <plik-GGUF>` jak w
 workflow. Test transkrypcji wykorzystuje [ten sam syntetyczny WAV i Whisper
-tiny](../fixtures/README.md) co Windows. Automatyczna próba na macOS 15 arm64
+tiny](https://github.com/Magister-Verbatim/Mgr.Verbatim/blob/v0.7.2/fixtures/README.md) co Windows. Automatyczna próba na macOS 15 arm64
 sprawdza nagłówki zgodności i zależności. Zgodność z macOS 14 wymaga
 potwierdzenia na Apple Silicon z Sonoma. Przed wydaniem użyj tego samego DMG
 o zapisanej sumie SHA-256 do prób instalacji, uruchomienia z kontroli
@@ -189,7 +188,7 @@ modeli nadal odbywa się przez HTTPS. Program przekazuje pyannote próbki
 w pamięci, więc instalacja pomija TorchCodec i PyAV. Wersje bibliotek,
 odnośniki do źródeł i noty są dostępne w paczce lub zasobach aplikacji.
 
-- [Noty i źródła dostawców w paczce macOS](../packaging/macos/THIRD-PARTY.txt)
+- Noty i źródła dostawców są w pliku `THIRD-PARTY-macOS.txt`, dostępnym obok DMG w plikach wydania i w obrazie instalatora. [Noty w repozytorium](https://github.com/Magister-Verbatim/Mgr.Verbatim/blob/v0.7.2/packaging/macos/THIRD-PARTY.txt)
 - [FFmpeg](https://ffmpeg.org/download.html)
 - [llama.cpp b11815](https://github.com/ggml-org/llama.cpp/releases/tag/b11815)
 - [Dystrybucja poza App Store](https://developer.apple.com/documentation/xcode/distributing-your-app-for-beta-testing-and-releases)

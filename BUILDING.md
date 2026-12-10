@@ -1,10 +1,15 @@
-# Budowa Magister Verbatim 0.7.2 na Windows
+# Budowa i testy Magister Verbatim 0.7.2 na Windows
 
-Buduj na Windows 10 lub 11 x64 z procesorem obsługującym AVX2. Zalecamy 16 GB RAM i około **40 GB wolnego miejsca** na czas przygotowania i instalacji, dodatkowo miejsce na modele i materiały. Skrypty korzystają z Windows PowerShell 5.1, .NET Framework 4.8, systemowych `curl.exe` i `tar.exe` oraz Internetu. Użyj krótkiego katalogu roboczego, np. `C:\mv-build`. Instalacja systemowa wymaga uprawnień administratora. Pakiet możesz przygotować na zwykłym koncie. Profile obliczeniowe i wymagania dla obu systemów opisuje [README](README.md).
+Ta instrukcja jest przeznaczona dla osób, które przygotowują paczki ze źródeł lub sprawdzają wydanie. Jeśli instalujesz gotowy program, zacznij od [instrukcji instalacji](README.md#3-instalacja-i-ponowna-instalacja).
 
-Około 40 GB to zapas na chwilowe współistnienie pobranych archiwów, środowiska budowy, gotowego programu, MSI/CAB i kopii w miejscu instalacji. Przestrzeń ta obejmuje również zapas na tworzenie i rozpakowanie MSI/CAB. Po usunięciu plików tymczasowych sam program zajmuje kilka gigabajtów. Dokładny rozmiar zależy od konfiguracji.
+- [Zbuduj program ze źródeł](#z-wydania-źródłowego) lub [przygotuj instalator EXE](#budowa-instalatora-exe).
+- [Sprawdź pakiet instalacyjny](#test-pakietu-przygotowanego-lokalnie) i [działanie po instalacji](#test-po-instalacji).
+- [Zweryfikuj sumy i wykaz składników](#sumy-i-wykaz-składników-kandydata).
+- [Zbuduj pakiet dla Apple Silicon](docs/MACOS.md#budowa-na-apple-silicon).
 
-Z tego samego repozytorium możesz zbudować pakiet dla Apple Silicon na Macu. [Instrukcja budowy na macOS](docs/MACOS.md#budowa-na-apple-silicon)
+Do budowy użyj Windows 10 lub 11 x64 z procesorem obsługującym AVX2. Zalecamy 16 GB RAM, dostęp do Internetu i krótki katalog roboczy, np. `C:\mv-build`. Skrypty korzystają z Windows PowerShell 5.1, .NET Framework 4.8, systemowych `curl.exe` i `tar.exe`. Pakiet możesz przygotować na zwykłym koncie. Instalacja systemowa wymaga uprawnień administratora.
+
+Zarezerwuj około 40 GB na pobrane archiwa, środowisko budowy, tymczasowe pliki instalacyjne i kopię programu w miejscu instalacji. Po sprzątnięciu plików roboczych aplikacja zajmuje kilka GB. Na modele i materiały potrzebujesz osobnego miejsca.
 
 ## Z wydania źródłowego
 
@@ -23,25 +28,19 @@ Przy ręcznej budowie wariant CPU korzysta ze środowiska `..\build-env-cpu`, a 
 
 ## Budowa instalatora EXE
 
-Instalator online jest budowany przez kompilator C# dostarczany z .NET Framework 4.8. Na Windows x64 z Pythonem 3.12 przejdź do katalogu ze źródłami, w którym jest podkatalog `tools`. Uruchom polecenie w PowerShell.
+EXE jest instalatorem online dla użytkownika. Pobiera przypięte pakiety i przygotowuje z nich pakiet Windows Installer (MSI) oraz pliki CAB z jego zawartością. Kompilację EXE wykonuje kompilator C# z .NET Framework 4.8. Na Windows x64 z Pythonem 3.12 przejdź w PowerShell do katalogu ze źródłami i wykonaj polecenie:
 
 ```powershell
 python .\tools\build_online_setup.py ..\release-assets
 ```
 
-Polecenie generuje EXE, osadzone w nim archiwa źródeł i licencji oraz `SHA256SUMS.txt`. Pliki trafiają do sąsiedniego katalogu. EXE pobiera przypięte pakiety i buduje lokalnie MSI oraz CAB. W GitHub Actions te same pliki trafiają do artefaktu **Magister-Verbatim-Windows-x64-<SHA Git>** w workflow **Windows source and installer integrity**.
+W sąsiednim katalogu `release-assets` znajdziesz EXE, kopie archiwów źródeł i licencji osadzonych w EXE oraz `SHA256SUMS.txt`. GitHub Actions umieszcza te pliki w artefakcie **Magister-Verbatim-Windows-x64-<SHA Git>** workflow **Windows source and installer integrity**.
 
-Środowisko budowy obsługuje głęboko zagnieżdżone pliki wheel na domyślnych ustawieniach Windows. W `_internal/resources/licenses/<składnik>/` archiwum `wheel-notices.zip` zawiera teksty licencji z kół, a `source-notices.zip` zawiera zarchiwizowane drzewa licencji z repozytorium. Oba zachowują oryginalne ścieżki wewnętrzne. Plik `_internal/resources/licenses/components.json` wskazuje archiwa i pozostałe teksty licencji.
+Aby przygotować samą aplikację z wcześniej uzupełnionym środowiskiem, uruchom `python .\tools\build_release.py --application-only`. Budowa porównuje skompilowane moduły graficzne i procesu roboczego ze źródłami. Polecenie bez `--application-only` tworzy również MSI i CAB. Przypięte wejścia i środowisko przygotujesz poleceniem z poprzedniej sekcji.
 
-Aby przygotować samą aplikację z wcześniej uzupełnionego środowiska, uruchom w nim `python .\tools\build_release.py --application-only`. Proces porównuje bytecode GUI i procesu roboczego ze źródłami. Wariant bez tej opcji tworzy również MSI/CAB. Przypięte wejścia i środowisko przygotujesz poleceniem PowerShell z poprzedniej sekcji.
+Środowisko budowy obsługuje głęboko zagnieżdżone koła Pythona na domyślnych ustawieniach Windows. W `_internal/resources/licenses/<składnik>/` plik `wheel-notices.zip` zawiera teksty licencji z kół, a `source-notices.zip` archiwizuje drzewa licencji z repozytorium. Oba archiwa zachowują oryginalne ścieżki wewnętrzne. Plik `_internal/resources/licenses/components.json` wskazuje archiwa i pozostałe teksty licencji.
 
-EXE pokazuje licencję MIT oraz wykazy licencji bibliotek i modeli przed pobraniem. Po akceptacji to samo okno pokazuje jeden pasek 0–100% dla przygotowania, pobierania, budowy, instalacji i sprzątania, z krótkim opisem bieżącego etapu. Łączny procent jest orientacyjny: etapy mają stałe udziały, a część narzędzi podaje tylko granice etapów. Pasek nie zeruje się między etapami; 100% oznacza również ukończone sprzątanie. Windows prosi o uprawnienia do zapisania programu i ustawienia reguł zapory. Osobne okno Microsoft może się pojawić przy uzupełnianiu środowiska Visual C++. Po zakończeniu możesz wyświetlić README albo uruchomić Magister Verbatim z ekranu instalatora.
-
-Po udanej instalacji z EXE usuwane są wyłącznie katalog roboczy tej instalacji oraz znane zależności pobrane dla bieżącego wydania. Małe dzienniki pozostają w `%LOCALAPPDATA%\MagisterVerbatimSetup\logs\install-<identyfikator>`. Starsze katalogi robocze, archiwa i nieznane pliki cache nie są usuwane. Przy błędzie lub anulowaniu pliki pozostają do diagnostyki i ponowienia pobrań; brak możliwości posprzątania po sukcesie jest wyraźnie komunikowany. Tryb `--prepare-only` i ręczne przygotowanie ze źródeł zachowują wynik, środowisko i cache do dalszej budowy.
-
-W głównym oknie EXE jest również przycisk „Odinstaluj”. Jest aktywny po wykryciu zainstalowanego Magister Verbatim. Prowadzi bezpośrednio do ustalenia zakresu usuwania z dotychczasowego MSI, z pominięciem powtórnego menu instalacji/naprawy. Modele i projekty są domyślnie zachowywane. Po potwierdzeniu widać tylko postęp Windows Installer; główne okno EXE pokazuje stan trwającej operacji. Ta ścieżka nie pobiera bibliotek, nie buduje programu i nie wymaga zaznaczenia zgody na instalację. Jeżeli program nie jest zainstalowany, przycisk pozostaje widoczny i nieaktywny.
-
-Przed pobieraniem plików instalator EXE wyświetla folder programu do potwierdzenia. Przy pierwszej instalacji możesz zmienić ścieżkę. Przy ponownej instalacji 0.7.2 i naprawie instalator używa folderu zarejestrowanej instalacji.
+Program sprząta własny katalog roboczy i znane zależności po udanej instalacji. Zachowuje dzienniki w `%LOCALAPPDATA%\MagisterVerbatimSetup\logs\install-<identyfikator>`. Po błędzie lub anulowaniu pozostawia pliki potrzebne do diagnostyki i ponowienia próby. Tryby przygotowania zachowują środowisko budowy, pobrane pliki i wynik. [Postęp instalacji i dzienniki](SUPPORT.md#problem-z-instalacją) · [Instalacja i odinstalowanie](README.md#3-instalacja-i-ponowna-instalacja)
 
 ## Test pakietu przygotowanego lokalnie
 
@@ -54,6 +53,9 @@ z commita wskazanego w `BUILD-COMMIT.txt`. Końcowe artefakty kandydatów mają 
 i sprawdź jego SHA. Artefakt `windows-test-candidate-*` jest wejściem do prób.
 Artefakt **Magister-Verbatim-Windows-x64-<SHA Git>** jest dostępny po sprawdzeniu
 osadzonych archiwów, przygotowaniu MSI/CAB, instalacji i teście CPU.
+Jeśli publikujesz paczki obu platform z jednego wydania, porównaj SHA w ich
+plikach `BUILD-COMMIT.txt` z commitem wskazywanym przez tag wydania. Dołącz
+sumy kontrolne z tych samych przebiegów.
 
 Tryb `--prepare-release <katalog-roboczy> <cache> cpu` przygotowuje z EXE
 MSI o identyfikatorach wersji produkcyjnej. Do prób instalacji użyj
